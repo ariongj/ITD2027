@@ -317,6 +317,8 @@ for l,t in T.items():
   (OUT/route(page,l)).write_text(finalize(html,page,l),encoding='utf-8')
 (OUT/'site.webmanifest').write_text(json.dumps({'name':'IT Department','short_name':'IT Department','start_url':'./','display':'browser','background_color':'#f4f4f2','theme_color':'#0b0d10','icons':[{'src':'assets/brand/logo-shield.png','sizes':'512x512','type':'image/png'}]},indent=1),encoding='utf-8')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\n'+('Sitemap: '+PUBLIC_BASE+'/sitemap.xml\n' if INDEXABLE else ''),encoding='utf-8')
+if PRODUCTION and THEME!='m':
+ (OUT/'robots.txt').write_text(f'# Public content guide: {PUBLIC_BASE}/llms.txt\nUser-agent: *\nAllow: /\nDisallow: /stats/\n'+(f'Sitemap: {PUBLIC_BASE}/sitemap.xml\n' if INDEXABLE else ''),encoding='utf-8',newline='\n')
 # llms.txt (developer report of 24 October): the main pages as Markdown links, one section per language, each
 # name with the URL of its own language. It does not replace the sitemap, robots.txt or hreflang.
 LLMS=[('index','Kreu','Home','Startseite'),('services','Shërbimet','Services','Leistungen'),('web-software','Web dhe softuer','Web and software','Web und Software'),
@@ -327,6 +329,9 @@ LLMS=[('index','Kreu','Home','Startseite'),('services','Shërbimet','Services','
 if THEME!='m': LLMS.append(('articles',*ARTICLE_LABEL))
 (OUT/'llms.txt').write_text('# IT Department\n\n> Web development, software and AI automation, with IT support, security and creative services. In Albanian, English and German.\n'
  +''.join(f'\n## {head} ({l})\n\n'+''.join(f'- [{tr(l,sq,en,de)}]({PUBLIC_BASE}/{public_path(p,l)})\n' for p,sq,en,de in LLMS) for l,head in (('sq','Shqip'),('en','English'),('de','Deutsch'))),encoding='utf-8')
+if THEME!='m':
+ exec(compile((BASE/'crawler_guides.py').read_text(encoding='utf-8'),str(BASE/'crawler_guides.py'),'exec'))
+ write_crawler_guides()
 if PRODUCTION:
  # RFC 9116: where to report a security problem (audit of 25 October, SEC-02); renewed by every build.
  import datetime

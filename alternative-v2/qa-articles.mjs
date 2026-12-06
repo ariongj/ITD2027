@@ -20,6 +20,8 @@ try {
       await page.locator('.journal-jumps a[href="#branding"]').click();
       assert.equal(new URL(page.url()).hash,'#branding');
       await page.locator('#branding h3 a').first().click();
+      await page.locator('.journal-cover img').evaluate(img => img.decode());
+      assert.equal(await page.locator('.journal-crumb .journal-icon').count(),1);
       assert.equal(await page.locator('.journal-story p').count(),3);
       assert.equal(await page.locator('.journal-related a').count(),4);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
@@ -30,7 +32,11 @@ try {
       await page.locator('.languages a[lang="' + (lang === 'en' ? 'de' : 'en') + '"]').click();
       assert.ok(new URL(page.url()).pathname.includes('article-brand-positioning-'));
       await page.locator('.journal-crumb a').first().click();
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await page.locator('.journal-topic img').first().evaluate(img => img.decode());
+      assert.equal(await page.locator('.journal-topic img').count(),4);
+      assert.equal(await page.locator('.journal-jumps .journal-icon').count(),4);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      assert.ok(overflow <= 0, width + 'px ' + lang + ': index overflows by ' + overflow);
       if (lang === 'sq' && [360,1440].includes(width)) {
         await page.screenshot({path:fileURLToPath(new URL('index-'+width+'.png',directory))});
       }

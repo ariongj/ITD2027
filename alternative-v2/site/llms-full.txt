@@ -1,0 +1,5145 @@
+# IT Department
+
+Public page headings and text, grouped by language. Each section links to its source.
+
+## Shqip
+
+<https://ariongj.github.io/ITD2027/itd-labs.html>
+
+ITD LABS / PRODUKTET TONA
+
+## Ide që bëhen produkte.
+
+Produkte të zhvilluara brenda IT Department për të lidhur komunikimin, informacionin dhe punën e ekipit.
+
+NJË EKIP / TRE PRODUKTE
+
+### Produktet tona
+
+Platforma, komunikimi dhe asistenti me zë. Gjej produktin që lidhet me mënyrën si punon.
+
+PLATFORMË
+
+#### Kraken OS
+
+Klientë, projekte dhe financa në një platformë të përbashkët pune.
+
+KOMUNIKIM
+
+#### Kraken Assistant
+
+Bisedat dhe kanalet e ekipit në një kuti të përbashkët, me asistencë nga AI.
+
+ASISTENT
+
+#### AURA
+
+Asistent me zë për kërkesa, detyra dhe takime, i menduar për mënyrën si punon.
+
+Pamje nga prezantimi i produktit. Modulet dhe kanalet e disponueshme varen nga konfigurimi, lejet dhe integrimet e miratuara.
+
+AURA / ITD LABS
+
+### Thuaje. Ktheje në veprim.
+
+AURA është një asistent me zë për të organizuar kërkesa, detyra dhe takime në një rrjedhë pune.
+
+Pamje paraprake. Linku publik do të shtohet kur të jetë gati.
+
+Say it.Consider it handled.Consider it handled.Consider it handled.
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/kraken-communications.html>
+
+ITD LABS / KRAKEN ASSISTANT
+
+## Çdo bisedë. Një kuti hyrëse.
+
+Lidh kanalet e komunikimit në një kuti të përbashkët. AI ndihmon me draftet; ekipi yt kontrollon përgjigjet dhe hapat e radhës.
+
+Hap Kraken Assistant (hapet në një skedë të re)
+
+KRAKEN ASSISTANT
+
+### Bisedat e ekipit, në një vend.
+
+### Inbox i përbashkët
+
+Website chat, Instagram dhe Messenger në një rrjedhë, me kanalet e lidhura për demonstrimin tuaj.
+
+### Kalimi te ekipi
+
+AI dhe ekipi punojnë me të njëjtën histori. Përcaktohen pronësia, miratimet dhe momenti i ndërhyrjes.
+
+### Kontakte dhe oferta
+
+Kontakti, ndjekja dhe oferta qëndrojnë pranë bisedës, pa humbur kontekstin.
+
+Pamje nga prezantimi i produktit. Modulet dhe kanalet e disponueshme varen nga konfigurimi, lejet dhe integrimet e miratuara.
+
+<https://ariongj.github.io/ITD2027/aura.html>
+
+ITD LABS / AURA
+
+## Thuaje. Ktheje në veprim.
+
+AURA është një asistent me zë për të organizuar kërkesa, detyra dhe takime në një rrjedhë pune.
+
+Say it. Consider it handled.
+
+AURA
+
+### Nga kërkesa te veprimi.
+
+#### Me zë
+
+E thua kërkesën me zë, ashtu siç do t’ia thoje dikujt nga ekipi.
+
+#### Detyra
+
+Kërkesat kthehen në detyra konkrete.
+
+#### Takime
+
+Nga kërkesa te organizimi i takimit.
+
+Pamje paraprake e produktit.
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/web-software.html>
+
+Faqe interneti & softuer
+
+## Një faqe për klientët. Një sistem për ekipin.
+
+Ndërtojmë faqe interneti dhe softuer rreth ofertës, klientëve dhe mënyrës si punon biznesi yt, nga struktura fillestare te dorëzimi dhe mirëmbajtja.
+
+### Faqe që shpjegojnë ofertën
+
+Strukturë e qartë, përmbajtje në gjuhët e projektit, përvojë në telefon dhe rrugë e drejtpërdrejtë drejt kontaktit.
+
+### Softuer për procesin tënd
+
+Portale, aplikacione dhe mjete që lidhin kërkesat, detyrat, dokumentet dhe rolet e ekipit.
+
+### Dorëzim dhe mbështetje
+
+Testim i rrjedhave kryesore, udhëzime për ekipin dhe plan mirëmbajtjeje i përcaktuar në ofertë.
+
+ITD THEMES
+
+### Gjej një model për biznesin tënd.
+
+Zgjidh një pikënisje nga koleksioni ynë. Ne përshtatim markën, përmbajtjen dhe funksionet sipas projektit.
+
+220 modele · 20 industri · Personalizim sipas projektit
+
+PËR KË
+
+### Nga nevoja reale.
+
+Për biznese që duan prezencë më të qartë në internet ose që puna e tyre ka kaluar kufijtë e tabelave, emailit dhe sistemeve të shkëputura.
+
+SI PUNOJMË
+
+Para zhvillimit përcaktojmë përmbajtjen, gjuhët, funksionet, pronësinë dhe afatet. Integrimet dhe mirëmbajtja përfshihen vetëm sipas marrëveshjes. Dorëzimi përfshin shpjegimin e zgjidhjes dhe kontrollin e përdorimit në telefon e desktop.
+
+SI PUNOJMË
+
+### Qartë, nga biseda e parë.
+
+ZBULIMI
+
+#### Kuptojmë
+
+Nisim nga pengesat që has sot në punë.
+
+PLANI
+
+#### Planifikojmë
+
+Përcaktojmë punën, afatet dhe përgjegjësitë.
+
+ZBATIMI
+
+#### Realizojmë
+
+Ndërtojmë, testojmë dhe ia dorëzojmë ekipit.
+
+ZHVILLIMI
+
+#### Përmirësojmë
+
+Mbledhim reagime, mësojmë dhe vazhdojmë përmirësimet.
+
+SKENAR DEMONSTRUES
+
+### Nga kërkesa te hapi i radhës.
+
+Shembull ilustrues: një portal i lidh kërkesat, dokumentet dhe miratimet në një rrjedhë. Stafi sheh hapin e radhës dhe përgjegjësin. Ky është skenar demonstrues, jo rezultat i verifikuar i një klienti.
+
+PROJEKTET
+
+### Projekte të realizuara
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/ai-automation.html>
+
+Automatizim me AI
+
+## Më pak rutinë. Më shumë kontroll.
+
+Automatizim me AI për kërkesa, dokumente dhe ndjekje detyrash. Zgjedhim një proces të qartë, e testojmë me ekipin tënd dhe përcaktojmë kufijtë para përdorimit.
+
+### Kërkesat e klientëve
+
+Klasifikim i kërkesave dhe përgatitje e përgjigjeve nga burime të miratuara. Ekipi kontrollon dërgimin.
+
+### Dokumentet dhe raportet
+
+Nxjerrje dhe përmbledhje informacioni, me dokumentin burimor pranë rezultatit për verifikim.
+
+### Ndjekja e punës
+
+Përgatitje detyrash dhe kujtesash. Ndryshimet me ndikim kalojnë përmes miratimit të përcaktuar.
+
+PËR KË
+
+### Nga nevoja reale.
+
+Për ekipe që përsërisin të njëjtat hapa në email, CRM, tabela ose dokumente dhe duan t’i lehtësojnë pa humbur mbikëqyrjen.
+
+SI PUNOJMË
+
+Burimet, qasjet dhe miratimet caktohen për çdo projekt. Integrimet me CRM, email dhe kanale të tjera kërkojnë qasjet përkatëse. Fillojmë me një pilot të kontrolluar dhe testojmë edhe përgjigjet e pasakta, mungesën e të dhënave dhe kalimin te njeriu.
+
+SI PUNOJMË
+
+### Qartë, nga biseda e parë.
+
+ZBULIMI
+
+#### Kuptojmë
+
+Nisim nga pengesat që has sot në punë.
+
+PLANI
+
+#### Planifikojmë
+
+Përcaktojmë punën, afatet dhe përgjegjësitë.
+
+ZBATIMI
+
+#### Realizojmë
+
+Ndërtojmë, testojmë dhe ia dorëzojmë ekipit.
+
+ZHVILLIMI
+
+#### Përmirësojmë
+
+Mbledhim reagime, mësojmë dhe vazhdojmë përmirësimet.
+
+SKENAR DEMONSTRUES
+
+### Nga kërkesa te hapi i radhës.
+
+Shembull ilustrues: një kërkesë hyn nga formulari. Agjenti propozon kategorinë dhe një draft përgjigjeje nga dokumentet e miratuara. Një person e kontrollon dhe miraton përpara dërgimit. Pa burim të qartë, kërkesa kalon te ekipi.
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/index.html>
+
+WEB / SOFTWARE / AI / IT
+
+## Teknologji që ta lehtëson punën.
+
+Faqe interneti, softuer dhe automatizim me AI, të ndërtuara rreth nevojave të biznesit dhe mënyrës si punon ekipi yt.
+
+Web & Software
+
+DY PIKA NISJEJE
+
+### Çfarë e çon biznesin përpara?
+
+### Faqe interneti & softuer
+
+Një faqe që shpjegon ofertën. Një sistem që lidh punën.
+
+### Automatizim me AI
+
+Nga kërkesa te ndjekja, me rregulla dhe kontroll njerëzor.
+
+Shërbimet
+
+### Katër fusha. Një ekip që i lidh.
+
+#### Web & softuer
+
+Prezencë dhe procese.
+
+#### IT & siguri
+
+Sisteme që mbajnë.
+
+#### AI Agents
+
+Rutina më të lehta.
+
+#### Kreativa
+
+Markë e qartë.
+
+ITD THEMES
+
+### Website-i yt fillon me një ide.
+
+Eksploro 220 modele nga 20 industri. Zgjidh një drejtim dhe ne e përshtatim sipas biznesit tënd.
+
+220 modele · 20 industri
+
+Vazhdo poshtë për dy pamje të tjera
+
+ITD THEMES
+
+#### Një drejtim për çdo biznes.
+
+Modele demonstrimi, të personalizueshme për biznesin tënd.
+
+NGA STUDIOJA
+
+### Pak nga puna jonë.
+
+Shiko disa nga faqet dhe zgjidhjet që kemi realizuar.
+
+#### verkaufeimmobilie.de
+
+#### RATA Solar
+
+#### KoBags Group
+
+Partnerët
+
+### Njerëzit dhe platformat me të cilat ndërtojmë.
+
+Partnerë dhe teknologji që mbështesin punën tonë.
+
+#### Cisco
+
+Rrjete dhe infrastrukturë.
+
+#### Hostinger
+
+Hostim dhe prani online.
+
+#### MikroTik
+
+Pajisje dhe zgjidhje rrjeti.
+
+#### Adobe
+
+Dizajn dhe krijimtari.
+
+#### KoBags Group
+
+Prodhim dhe personalizim.
+
+#### Paysera
+
+Pagesa dhe integrime.
+
+#### Optika Miftari
+
+Optikë, laborator dhe klinikë.
+
+#### Raiffeisen Bank
+
+Zgjidhje bankare për biznesin.
+
+#### Human+
+
+Qendër diagnostike.
+
+IT SUPPORT
+
+### Mbështetje mujore IT
+
+Oferta përfundimtare dhe përfshirjet konfirmohen pas analizës së nevojës.
+
+Starter
+
+#### Mbështetje bazike IT
+
+€99/ muaj
+
+Business
+
+#### Menaxhim i plotë operacional
+
+€299/ muaj
+
+Enterprise
+
+#### Infrastrukturë e dedikuar
+
+€779/ muaj
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/services.html>
+
+Shërbimet
+
+## Çfarë do të rregullojmë sot?
+
+Zgjidh fushën që të duhet. E sqarojmë nevojën dhe propozojmë një zgjidhje me punë, afate dhe përgjegjësi të përcaktuara.
+
+DY PIKA NISJEJE
+
+### Çfarë e çon biznesin përpara?
+
+### Faqe interneti & softuer
+
+Një faqe që shpjegon ofertën. Një sistem që lidh punën.
+
+### Automatizim me AI
+
+Nga kërkesa te ndjekja, me rregulla dhe kontroll njerëzor.
+
+### Web & softuer
+
+Faqe interneti dhe mjete digjitale që lidhin klientët, dokumentet dhe punën e ekipit.
+
+#### Zhvillim dhe dizajn i faqeve web
+
+Faqe web për biznese në Prishtinë dhe Kosovë: prezantim kompanie, shërbime dhe landing pages. Dizajn për telefon e desktop, SEO teknik dhe formularë kontakti.
+
+Rezultat: strukturë e qartë, përmbajtje e lexueshme dhe rrugë e thjeshtë drejt kontaktit.
+
+#### Sisteme administrimi & softuer biznesi
+
+Sisteme për administrimin e klientëve, porosive, rezervimeve, stokut dhe raporteve. Panele me role dhe leje, automatizim procesesh dhe integrime me mjetet e biznesit.
+
+Rezultat: kërkesa, dokumente dhe përgjegjësi të organizuara në një rrjedhë të përbashkët pune.
+
+#### Aplikacione për klientë dhe staf
+
+Kur shërbimi yt duhet të jetë në dorën e klientit ose ekipit, aplikacioni duhet të jetë i shpejtë, i qartë dhe i përdorshëm.
+
+Rezultat: funksione të përcaktuara sipas proceseve dhe përdoruesve të biznesit.
+
+### IT & siguri
+
+Mbështetje teknike, sisteme të mirëmbajtura dhe masa sigurie sipas nevojave të biznesit.
+
+#### Mbështetje IT & departament i jashtëm
+
+Mbështetje IT për biznese në Prishtinë dhe Kosovë: rrjete, pajisje, email, serverë, përdorues dhe qasje, me mirëmbajtje, backup dhe dokumentim.
+
+Rezultat: një pikë kontakti për pajisjet, përdoruesit dhe mirëmbajtjen e sistemeve.
+
+#### Siguri kibernetike
+
+Masa sigurie për qasje, pajisje, rrjete, email dhe të dhëna: firewall, menaxhim privilegjesh, mbrojtje nga malware dhe plan rikuperimi.
+
+Rezultat: masa për mbrojtjen e qasjes, të dhënave dhe vazhdimësisë së punës.
+
+#### Audit IT & plan përmirësimi
+
+Vlerësim i infrastrukturës IT, konfigurimeve, sigurisë dhe backup-it. Merr një raport me rreziqet, prioritetet dhe hapat e përmirësimit për biznesin.
+
+Rezultat: pamje e gjendjes aktuale dhe plan përmirësimi me prioritete të qarta.
+
+### AI Agents
+
+Agjentë për kërkesa, dokumente dhe detyra të përsëritura, me rregulla të qarta dhe miratim nga ekipi.
+
+### Kreativa
+
+Identitet vizual, përmbajtje dhe fushata që e paraqesin markën me qartësi.
+
+#### Branding & identitet vizual
+
+Logo, ngjyra, tipografi dhe materiale biznesi për një identitet të qëndrueshëm. Dizajn grafik për web, prezantime, print dhe social media.
+
+Rezultat: një identitet vizual i qëndrueshëm në materialet dhe kanalet e markës.
+
+#### Marketing digjital
+
+Marketing digjital për biznese në Kosovë: fushata, përmbajtje, mesazhe reklamuese dhe raporte performance. Lidhim komunikimin me faqen web dhe kërkesat e klientëve.
+
+Rezultat: përmbajtje dhe fushata të organizuara sipas audiencës, kanaleve dhe objektivave.
+
+IT SUPPORT
+
+### Mbështetje mujore IT
+
+Oferta përfundimtare dhe përfshirjet konfirmohen pas analizës së nevojës.
+
+Starter
+
+#### Mbështetje bazike IT
+
+€99/ muaj
+
+Business
+
+#### Menaxhim i plotë operacional
+
+€299/ muaj
+
+Enterprise
+
+#### Infrastrukturë e dedikuar
+
+€779/ muaj
+
+SI PUNOJMË
+
+### Qartë, nga biseda e parë.
+
+ZBULIMI
+
+#### Kuptojmë
+
+Nisim nga pengesat që has sot në punë.
+
+PLANI
+
+#### Planifikojmë
+
+Përcaktojmë punën, afatet dhe përgjegjësitë.
+
+ZBATIMI
+
+#### Realizojmë
+
+Ndërtojmë, testojmë dhe ia dorëzojmë ekipit.
+
+ZHVILLIMI
+
+#### Përmirësojmë
+
+Mbledhim reagime, mësojmë dhe vazhdojmë përmirësimet.
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/projects.html>
+
+PROJEKTET / PUNË E PUBLIKUAR
+
+## Projekte që kemi realizuar.
+
+Një përzgjedhje e faqeve dhe zgjidhjeve tona. Hap secilin projekt për ta parë nga afër.
+
+### verkaufeimmobilie.de
+
+### RATA Solar
+
+### KoBags Group
+
+### Paketoje
+
+### Optika Miftari
+
+### Kalkulatori
+
+KAPACITETET
+
+### Forma e duhur për punën tënde.
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/partners.html>
+
+Partnerët
+
+## Partnerë me të cilët ndërtojmë.
+
+Njih partnerët dhe teknologjitë që përdorim në projektet tona, nga infrastruktura te shërbimet digjitale.
+
+PARTNER
+
+### Cisco
+
+Rrjete dhe infrastrukturë.
+
+PARTNER
+
+### Hostinger
+
+Hostim dhe prani online.
+
+PARTNER
+
+### MikroTik
+
+Pajisje dhe zgjidhje rrjeti.
+
+PARTNER
+
+### Adobe
+
+Dizajn dhe krijimtari.
+
+PARTNER
+
+### KoBags Group
+
+Prodhim dhe personalizim.
+
+PARTNER
+
+### Paysera
+
+Pagesa dhe integrime.
+
+PARTNER
+
+### Optika Miftari
+
+Optikë, laborator dhe klinikë.
+
+PARTNER
+
+### Raiffeisen Bank
+
+Zgjidhje bankare për biznesin.
+
+PARTNER
+
+### Human+
+
+Qendër diagnostike.
+
+Listimi nuk nënkupton certifikim apo status zyrtar partneri.
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/creative.html>
+
+IT DEPARTMENT / CREATIVE STUDIO
+
+## Ide që duken. Mesazhe që mbeten.
+
+Identitet vizual, përmbajtje dhe fushata digjitale, nga koncepti te materialet që marka jote përdor çdo ditë.
+
+Koncept vizual · NEXUS / HYPERLINK
+
+NGA STUDIOJA
+
+### Identitete me karakter.
+
+Koncept vizual
+
+#### NEXUS
+
+Koncept vizual
+
+#### HYPERLINK
+
+Kreativa
+
+### Nga ideja te materiali i gatshëm.
+
+#### Branding & identitet vizual
+
+Logo, ngjyra, tipografi dhe rregulla që e bëjnë biznesin të duket i besueshëm në çdo pikë kontakti.
+
+#### Social media
+
+Postime, story, reels dhe kalendar publikimi që nuk mbushin vetëm feed-in, por e shpjegojnë ofertën.
+
+#### Animacion & motion
+
+Video të shkurtra, lëvizje grafike, intro, reklama dhe animacione për prezantim.
+
+#### Marketing digjital
+
+Fushata, mesazhe reklamuese, landing pages dhe matje që lidhin vëmendjen me kërkesat reale.
+
+#### Foto & video për përmbajtje
+
+Koncept, drejtim vizual dhe hapësirë për materiale reale nga biznesi.
+
+#### Materiale promocionale
+
+Posterë, prezantime, katalogë, banerë dhe materiale për evente ose shitje.
+
+#### Drejtimi
+
+#### Dizajni
+
+#### Lëvizja
+
+#### Publikimi
+
+#### Matja
+
+### Një gjuhë. Në çdo pikë kontakti.
+
+Identiteti lidhet me faqen, sistemin dhe fushatën. Kështu, marka jote ndihet e njëjtë kudo.
+
+HAPI I PARË
+
+### Na trego idenë.
+
+Një brief i shkurtër është një fillim i mirë.
+
+Me dërgimin, të dhënat e kërkesës kalojnë përmes Formspree te IT Department. Privatësia
+
+<https://ariongj.github.io/ITD2027/ai-agents.html>
+
+IT DEPARTMENT / AI AGENTS
+
+## Zgjidh punën. Ne lidhim agjentin.
+
+Agjentë AI për kërkesa, mbështetje, dokumente dhe raporte. Të lidhur me proceset e tua, me rregulla të qarta dhe kontroll nga ekipi.
+
+Pamje demonstrimi
+
+Pamje demonstrimi: agjenti merr kërkesën, e përpunon dhe e përcjell për miratim; veprimi vjen pas kontrollit njerëzor.
+
+AI AGENTS
+
+### Secili me një rol të qartë.
+
+Telefonatë
+
+Kërkesa u shënua.
+
+Pamje demonstrimi: Ari merr një telefonatë dhe e shënon kërkesën për ekipin.
+
+Ari
+
+#### Kërkesa
+
+Përgjigjet në interesime, mbledh detajet dhe përgatit hapat e radhës për ekipin.
+
+Vetëm burimet dhe qasjet e miratuara për pilotin.
+
+Burimet, qasjet dhe veprimet përcaktohen për secilin projekt. Dërgimi i përgjigjeve dhe ndryshimet me ndikim ndjekin miratimin e caktuar nga ekipi.
+
+Të dhëna
+
+Përmbledhja është gati.
+
+Pamje demonstrimi: Dita shkruan në tastierë, organizon të dhënat dhe përgatit përmbledhjen.
+
+Dita
+
+#### Të dhëna
+
+Lexon tabela, CRM dhe dokumente, pastaj përgatit përmbledhje të qarta për ekipin.
+
+Vetëm burimet dhe qasjet e miratuara për pilotin.
+
+Burimet, qasjet dhe veprimet përcaktohen për secilin projekt. Dërgimi i përgjigjeve dhe ndryshimet me ndikim ndjekin miratimin e caktuar nga ekipi.
+
+Mbështetje
+
+Ju dërgova hapat.
+
+Pamje demonstrimi: Nora lexon mesazhin e klientit dhe i dërgon hapat.
+
+Nora
+
+#### Mbështetje
+
+Përgjigjet në pyetjet e zakonshme dhe ia kalon ekipit rastet që kërkojnë vendim.
+
+Vetëm burimet dhe qasjet e miratuara për pilotin.
+
+Burimet, qasjet dhe veprimet përcaktohen për secilin projekt. Dërgimi i përgjigjeve dhe ndryshimet me ndikim ndjekin miratimin e caktuar nga ekipi.
+
+Detyra
+
+Gati për miratim.
+
+Pamje demonstrimi: Leo e vendos detyrën në rrjedhë dhe e përcjell për miratim.
+
+Leo
+
+#### Operacione
+
+Ndjek detyrat, afatet dhe miratimet, që puna të mbetet e organizuar.
+
+Vetëm burimet dhe qasjet e miratuara për pilotin.
+
+Burimet, qasjet dhe veprimet përcaktohen për secilin projekt. Dërgimi i përgjigjeve dhe ndryshimet me ndikim ndjekin miratimin e caktuar nga ekipi.
+
+Dokumente
+
+E gjeta pjesën.
+
+Pamje demonstrimi: Mira kërkon në dokument dhe gjen pjesën e duhur.
+
+Mira
+
+#### Informacion
+
+I kthen dokumentet dhe procedurat në përgjigje që ekipi i gjen më lehtë.
+
+Vetëm burimet dhe qasjet e miratuara për pilotin.
+
+Burimet, qasjet dhe veprimet përcaktohen për secilin projekt. Dërgimi i përgjigjeve dhe ndryshimet me ndikim ndjekin miratimin e caktuar nga ekipi.
+
+Raport
+
+Raporti është përgatitur.
+
+Pamje demonstrimi: Fin llogarit shifrat dhe përgatit raportin.
+
+Fin
+
+#### Raporte
+
+Mbledh shifrat, pagesat dhe gjendjen e projekteve në raporte të lexueshme.
+
+Vetëm burimet dhe qasjet e miratuara për pilotin.
+
+Burimet, qasjet dhe veprimet përcaktohen për secilin projekt. Dërgimi i përgjigjeve dhe ndryshimet me ndikim ndjekin miratimin e caktuar nga ekipi.
+
+### Lidhet me mënyrën si punon.
+
+Integrimet konfigurohen për çdo projekt, me qasjet dhe miratimet përkatëse.
+
+#### Auditim
+
+#### Rasti i përdorimit
+
+#### Pilot
+
+#### Integrim
+
+#### Monitorim
+
+### Kontrolli mbetet te ekipi yt.
+
+Përcaktojmë burimet e të dhënave, qasjet, miratimet dhe historikun e veprimeve. Fillojmë me një pilot të kontrolluar.
+
+HAPI I PARË
+
+### Cilën punë ta lehtësojmë?
+
+Zgjedhim një rast të qartë dhe e provojmë me ekipin tënd.
+
+Me dërgimin, të dhënat e kërkesës kalojnë përmes Formspree te IT Department. Privatësia
+
+<https://ariongj.github.io/ITD2027/about.html>
+
+IT DEPARTMENT / Rreth nesh
+
+## Një ekip pranë biznesit tënd.
+
+Jemi IT Department, një ekip teknologjie në Prishtinë. Lidhim faqet e internetit, softuerin, kreativën dhe mbështetjen IT me nevojat e biznesit tënd.
+
+### Qartësi
+
+E shpjegojmë çfarë po ndërtojmë, pse dhe çfarë vjen më pas.
+
+### Përgjegjësi
+
+Përcaktojmë pronësinë, afatet dhe mënyrën si kujdesemi për punën.
+
+### Bashkëpunim
+
+Punojmë me ekipin tënd, afër nevojës reale të biznesit.
+
+### Qartë, nga biseda e parë.
+
+ZBULIMI
+
+#### Kuptojmë
+
+Nisim nga pengesat që has sot në punë.
+
+PLANI
+
+#### Planifikojmë
+
+Përcaktojmë punën, afatet dhe përgjegjësitë.
+
+ZBATIMI
+
+#### Realizojmë
+
+Ndërtojmë, testojmë dhe ia dorëzojmë ekipit.
+
+ZHVILLIMI
+
+#### Përmirësojmë
+
+Mbledhim reagime, mësojmë dhe vazhdojmë përmirësimet.
+
+IT DEPARTMENT
+
+### Për njerëzit pas çdo procesi.
+
+Ekipi, klientët, të dhënat dhe puna e përditshme — të menduara si pjesë të një sistemi.
+
+FAQ
+
+### Pyetje të shpeshta
+
+#### Bashkëpunimi
+
+#### Shërbimet
+
+#### Procesi
+
+#### Mbështetja
+
+Le të flasim
+
+### Nisemi nga ajo që të duhet.
+
+Na trego çfarë dëshiron të përmirësosh. Hapim një bisedë dhe përcaktojmë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/contact.html>
+
+Kontakt
+
+## Flasim për projektin tënd.
+
+Zgjidh mënyrën që të përshtatet. Pjesën tjetër e sqarojmë bashkë.
+
+### Takim 30-minutësh
+
+Zgjidh orarin që të përshtatet.
+
+### WhatsApp
+
+Një bisedë e drejtpërdrejtë.
+
+### Kërkesë me shkrim
+
+Na jep pak kontekst për nevojën.
+
+### Na trego pak për projektin.
+
+Pak kontekst na ndihmon të nisim nga pika e duhur.
+
+Me dërgimin, të dhënat e kërkesës kalojnë përmes Formspree te IT Department. Privatësia
+
+### Preferon të shkruash?
+
+Na kontakto drejtpërdrejt me email ose telefon.
+
+Prishtinë, Kosovë / E hënë–E premte, 09:00–18:00
+
+### Na gjen në Prishtinë.
+
+#### Prishtinë, Kosovë
+
+Vendndodhje orientuese në Prishtinë, Kosovë. Për vizitë, na kontakto që ta konfirmojmë adresën.
+
+<https://ariongj.github.io/ITD2027/krakenos.html>
+
+ITD LABS / KRAKEN OS
+
+## Shumë procese. Një sistem.
+
+Lidh klientët, projektet dhe financat në një platformë, me role dhe informacion të përbashkët për ekipin.
+
+Faqja zyrtare: krakenos.cloud
+
+KRAKENOS
+
+### Një sistem. Pjesët që të duhen.
+
+#### CRM & shitje
+
+Nga kontakti te marrëdhënia me klientin.
+
+#### Workspace
+
+Projektet dhe detyrat në një rrjedhë pune.
+
+#### Financa & kontabilitet
+
+Financat në një pamje të përbashkët.
+
+#### Dokumente & komunikim
+
+Informacioni pranë procesit.
+
+#### Inventari
+
+Pamje e inventarit pranë proceseve të kompanisë. Fushat, qasjet dhe lidhjet me modulet e tjera përcaktohen në konfigurim.
+
+SIPAS BIZNESIT
+
+### Hapësirë për mënyrën tënde të punës.
+
+Modulet, administrimi, rolet dhe përshtatjet sektoriale përcaktohen sipas projektit dhe verifikohen në demo.
+
+Pamje nga prezantimi i produktit
+
+### Shiko si lidhen pjesët.
+
+#### Përmbledhje
+
+#### Workspace
+
+#### Financat
+
+### Ta shohim në kontekstin tënd.
+
+Na trego ekipin dhe procesin. E nisim demonstrimin nga ajo që ka rëndësi për ty.
+
+Pamje nga prezantimi i produktit. Modulet dhe kanalet e disponueshme varen nga konfigurimi, lejet dhe integrimet e miratuara.
+
+<https://ariongj.github.io/ITD2027/terms.html>
+
+IT DEPARTMENT
+
+## Kushtet e përdorimit
+
+Rregullat për përdorimin e faqes itdks.tech dhe si nisin shërbimet tona.
+
+Përditësuar më 21 tetor 2026
+
+### Në këtë faqe
+
+### Kush jemi dhe fusha
+
+IT Department, me seli në Prishtinë, Kosovë · info@itdks.tech · +383 49 573 570
+
+Faqja itdks.tech prezanton shërbimet tona për web, softuer, IT, siguri, AI dhe kreativë dhe ju mundëson të na kontaktoni. Këto kushte vlejnë për këdo që e përdor faqen; për shërbimet që porositni vlen oferta ose kontrata përkatëse. Përmbajtja e faqes shërben për informim.
+
+### Ofertat dhe shërbimet
+
+Bashkëpunimi nis me kërkesën tuaj: e shqyrtojmë nevojën, ju dërgojmë ofertë dhe puna fillon pas marrëveshjes. Çdo bashkëpunim nis me një marrëveshje të qartë për punën, afatet dhe përgjegjësitë.
+
+Çmimi, afati, pagesa, dorëzimi dhe ndryshimet përcaktohen në ofertë ose kontratë. Çmimet dhe paketat në faqe janë orientuese; çmimet, afatet dhe zgjidhja përfundimtare konfirmohen pas shqyrtimit të kërkesës. Ndryshimet konfirmohen para zbatimit.
+
+### Përmbajtja dhe pronësia
+
+Përpiqemi që informacioni të jetë i saktë dhe i përditësuar dhe mund ta ndryshojmë kur është e nevojshme. Shembujt e shënuar si demonstrues janë ilustrime, jo projekte të realizuara.
+
+Tekstet, dizajni dhe materialet grafike të faqes janë të IT Department, përveç kur shënohet ndryshe; mos i kopjoni pa miratimin tonë. Logot dhe emrat e palëve të treta u përkasin pronarëve të tyre; listimi i partnerëve nuk nënkupton certifikim apo status zyrtar partneri.
+
+### Përdorimi dhe lidhjet
+
+Lidhjet e jashtme (p.sh. Calendly, WhatsApp, Google Maps dhe rrjetet sociale) hapin shërbime me kushte dhe politika të veçanta, të cilat ne nuk i kontrollojmë. Për të dhënat personale shihni Politikën e privatësisë.
+
+### Përgjegjësia
+
+Informacioni në faqe është i përgjithshëm dhe nuk zëvendëson ofertën ose këshillën për rastin tuaj. Përgjegjësia për punën e porositur përcaktohet në ofertë ose kontratë.
+
+Bëjmë kujdes që faqja të funksionojë, por nuk mund të garantojmë qasje pa ndërprerje. Asgjë në këto kushte nuk e kufizon përgjegjësinë që ligji nuk lejon të kufizohet, as të drejtat tuaja të detyrueshme.
+
+### Pyetje, ankesa dhe ndryshime
+
+Për pyetje ose ankesa na shkruani në info@itdks.tech; mosmarrëveshjet përpiqemi t’i zgjidhim fillimisht me marrëveshje.
+
+Kur i ndryshojmë këto kushte, versionin e ri e publikojmë në këtë faqe me datën e përditësimit.
+
+<https://ariongj.github.io/ITD2027/project/verkaufeimmobilie.html>
+
+Pasuri të paluajtshme
+
+## verkaufe­immobilie.de
+
+Platformë pronash
+
+### Hyrja
+
+verkaufeimmobilie.de është një platformë për pronarët që duan të nisin shitjen e një prone në Gjermani. Ajo lidh një vlerësim fillestar orientues me mbledhjen e të dhënave të pronës dhe një kërkesë për konsultë personale.
+
+### Qëllimi
+
+Qëllimi është ta bëjë të kuptueshëm hapin e parë: çfarë prone ka përdoruesi, çfarë informacioni duhet të japë dhe si mund të kërkojë ndihmë nga një ekspert.
+
+### Zgjidhja
+
+Ndërfaqja organizon udhëtimin nga zgjedhja e llojit të pronës te formulari i detajuar dhe kërkesa për takim. Informacioni shpjegues, pyetjet e shpeshta dhe navigimi DE/EN e mbështesin këtë proces.
+
+### Çfarë përfshin
+
+Drejtimi vizual: Pamje të pronave, ngjyra të qeta dhe formularë me hapa të qartë.
+
+Website-i shfaq një parapamje për klientin (Kundenvorschau): shembujt e vlerësimeve dhe pronave janë ilustrues, jo të dhëna reale.
+
+### Pamje nga projekti
+
+TË GJITHA PROJEKTET
+
+### Projekte të ngjashme
+
+#### RATA Solar
+
+#### Kalkulatori
+
+#### KoBags Group
+
+### Ke një projekt të ngjashëm?
+
+Na trego për idenë tënde dhe e përcaktojmë bashkë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/project/rata-solar.html>
+
+Energji solare
+
+## RATA Solar
+
+Website & mjet llogaritjeje
+
+### Hyrja
+
+RATA Solar prezanton zgjidhje fotovoltaike për shtëpi, biznese dhe industri. Website-i ndërthur shpjegimin e sistemeve solare me projektet, pajisjet dhe një mjet orientues që nis nga konsumi ose fatura e energjisë.
+
+### Qëllimi
+
+Oferta teknike duhet të kuptohet edhe nga vizitori pa njohuri të specializuara. Qëllimi është ta ndihmojë të krahasojë zgjidhjet dhe të përgatitet për një kërkesë të përshtatshme për objektin e tij.
+
+### Zgjidhja
+
+Faqja i ndan sistemet në on-grid, hybrid dhe off-grid, paraqet punët e realizuara dhe shpjegon lidhjen mes paneleve, inverterit, baterisë dhe objektit. Kalkulatori e kthen konsumin në një pikënisje për bisedën me ekipin.
+
+### Çfarë përfshin
+
+Drejtimi vizual: Fotografi solare, kontrast i errët me të verdhë dhe skema shpjeguese.
+
+### Pamje nga projekti
+
+TË GJITHA PROJEKTET
+
+### Projekte të ngjashme
+
+#### verkaufeimmobilie.de
+
+#### KoBags Group
+
+#### Kalkulatori
+
+### Ke një projekt të ngjashëm?
+
+Na trego për idenë tënde dhe e përcaktojmë bashkë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/project/kobags-group.html>
+
+Prodhim & ambalazh B2B
+
+## KoBags Group
+
+Website B2B & katalog
+
+### Hyrja
+
+KoBags Group prezanton prodhimin e qeseve non-woven për biznese. Website-i e organizon ofertën sipas formës së qeses, përdorimit dhe specifikimeve, duke e udhëhequr blerësin drejt kërkesës për ofertë ose mostrës.
+
+### Qëllimi
+
+Blerësi duhet të kuptojë produktin përpara se të diskutojë porosinë: materialin, madhësinë, printimin dhe përdorimin. Kërkesa duhet të nisë me informacion të strukturuar, jo vetëm me një mesazh të përgjithshëm.
+
+### Zgjidhja
+
+Katalogu ndan familjet e produkteve dhe paraqet dimensionet, peshën e materialit dhe mundësitë e printimit. Përmbajtja mbi prodhimin, përgjegjësinë dhe dokumentet e kompanisë e plotëson prezantimin komercial në SQ/EN.
+
+### Çfarë përfshin
+
+Drejtimi vizual: Pamje të prodhimit dhe produkteve, me identitet industrial të pastër.
+
+### Pamje nga projekti
+
+TË GJITHA PROJEKTET
+
+### Projekte të ngjashme
+
+#### Paketoje
+
+#### RATA Solar
+
+#### Optika Miftari
+
+### Ke një projekt të ngjashëm?
+
+Na trego për idenë tënde dhe e përcaktojmë bashkë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/project/paketoje.html>
+
+Ambalazh për ushqim & pije
+
+## Paketoje
+
+Ndërfaqe e-commerce
+
+### Hyrja
+
+Paketoje është një përvojë e-commerce për bizneset e ushqimit dhe pijeve. Katalogu organizon gota, kapakë, enë dhe materiale paketimi, ndërsa faqja lidh zgjedhjen e produktit me sasitë, çmimet dhe kërkesat për personalizim.
+
+### Qëllimi
+
+Biznesi duhet ta gjejë shpejt produktin që i përshtatet porosisë: kategorinë, madhësinë, përputhjen me kapakun dhe sasinë për pako ose karton. Personalizimi kërkon një rrugë të veçantë komunikimi.
+
+### Zgjidhja
+
+Ndërfaqja bashkon kategori produktesh, kërkim, të preferuara dhe shportë. Seksionet për printim me logo, oferta shumice dhe mostra e bëjnë të qartë dallimin mes blerjes së produkteve dhe kërkesës për zgjidhje të personalizuar.
+
+### Çfarë përfshin
+
+Drejtimi vizual: Ngjyra të gjalla, fotografi produktesh dhe kompozim i qartë komercial.
+
+Projekt demonstrues: porositë dhe pagesat në këtë website janë të simuluara.
+
+### Pamje nga projekti
+
+TË GJITHA PROJEKTET
+
+### Projekte të ngjashme
+
+#### KoBags Group
+
+#### Optika Miftari
+
+#### RATA Solar
+
+### Ke një projekt të ngjashëm?
+
+Na trego për idenë tënde dhe e përcaktojmë bashkë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/project/optika-miftari.html>
+
+Optikë, laborator & klinikë
+
+## Optika Miftari
+
+Katalog & shërbime optike
+
+### Hyrja
+
+Optika Miftari bashkon koleksionet e syzeve me shërbimet e laboratorit dhe klinikës. Përvoja digjitale e ndihmon vizitorin të eksplorojë stilin, të gjejë informacion për lentet dhe të vazhdojë drejt kontaktit ose rezervimit.
+
+### Qëllimi
+
+Një ofertë me disa specializime kërkon navigim të qartë: produktet për konsumatorin, informacioni i lenteve dhe bashkëpunimi profesional nuk duhet të përzihen në të njëjtën rrugë.
+
+### Zgjidhja
+
+Platforma i ndan koleksionet, Optical Lab dhe klinikën në hyrje të dallueshme. Prova virtuale dhe Lens Focus e pasurojnë eksplorimin e produktit, ndërsa faqet e kontaktit dhe partneritetit B2B ofrojnë hapa të qartë të mëtejshëm.
+
+### Çfarë përfshin
+
+Drejtimi vizual: Fotografi editoriale, hapësirë e bollshme dhe identitet i përmbajtur.
+
+### Pamje nga projekti
+
+TË GJITHA PROJEKTET
+
+### Projekte të ngjashme
+
+#### Paketoje
+
+#### Kalkulatori
+
+#### KoBags Group
+
+### Ke një projekt të ngjashëm?
+
+Na trego për idenë tënde dhe e përcaktojmë bashkë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/project/kalkulatori.html>
+
+Shërbime profesionale & financa
+
+## Kalkulatori
+
+Website & kalkulator page
+
+### Hyrja
+
+Kalkulatori prezanton shërbime për regjistrimin e biznesit, kontabilitetin, financat dhe prokurimin publik. Website-i i lidh këto fusha me përmbajtje këshilluese, partnerë profesionalë dhe një mënyrë të drejtpërdrejtë për të kërkuar konsultë.
+
+### Qëllimi
+
+Vizitori duhet të kuptojë cilin shërbim kërkon dhe si të kontaktojë ekipin, pa humbur mes termave profesionalë. Qëllimi është një prezantim i organizuar dhe një kërkesë që nis me kontekstin e duhur.
+
+### Zgjidhja
+
+Faqja ndërtohet rreth tri shtyllave të shërbimit dhe faqeve të tyre shpjeguese. Formulari ndan lokacionin dhe shërbimin e kërkuar; artikujt, rrjeti i partnerëve dhe kalkulatori i pagës i japin vizitorit pika të tjera hyrjeje.
+
+### Çfarë përfshin
+
+Drejtimi vizual: Identitet blu e gjelbër, ilustrime të qarta dhe hierarki profesionale.
+
+### Pamje nga projekti
+
+TË GJITHA PROJEKTET
+
+### Projekte të ngjashme
+
+#### verkaufeimmobilie.de
+
+#### RATA Solar
+
+#### Optika Miftari
+
+### Ke një projekt të ngjashëm?
+
+Na trego për idenë tënde dhe e përcaktojmë bashkë hapin e parë.
+
+<https://ariongj.github.io/ITD2027/articles.html>
+
+## Artikuj
+
+Udhëzues praktikë për automatizimin me AI, marketingun, punën krijuese dhe identitetin e markës.
+
+### Automatizim me AI
+
+#### Si të organizoni kërkesat që vijnë në një inbox të përbashkët
+
+Një kërkesë për ofertë, një faturë dhe një ankesë mund të kenë të njëjtin subjekt: “Përshëndetje”. Për të vendosur kush përgjigjet, lexoni çfarë kërkon dërguesi.
+
+#### Nga kërkesa me email te një ofertë e përgatitur mirë
+
+“Na duhen 500 qese për fundjavë” jep një sasi dhe një afat. Para se të llogaritet çmimi, duhen kuptuar përmasat, materiali dhe vendi i dorëzimit.
+
+#### Si të kontrolloni një faturë të lexuar nga AI
+
+Një PDF mund të ketë disa shuma të sakta: nëntotalin, tatimin dhe totalin për pagesë. Gabimi ndodh kur shuma e duhur vendoset në fushën e gabuar.
+
+#### Çfarë duhet të marrë kolegu kur ndërhyn në një bisedë me AI
+
+Klienti shkruan për herë të tretë se porosia ka ardhur gabim. Nëse kolegu që merr bisedën duhet të pyesë sërish për numrin e porosisë, dorëzimi ka humbur informacionin më të dobishëm.
+
+#### Si vendosni nëse një automatizim ia vlen të zgjerohet
+
+Një demonstrim i shpejtë tregon se procesi mund të kryhet. Për të vendosur nëse ia vlen të përdoret çdo ditë, matni punën që i mbetet ekipit.
+
+### Marketing
+
+#### Si ta mbani premtimin e reklamës në faqen e ofertës
+
+Dikush që klikon “Shiko mostrat e materialit” pret të shohë mostra. Nëse e pret një prezantim i përgjithshëm i kompanisë, duhet ta nisë kërkimin nga e para.
+
+#### Një mënyrë e thjeshtë për të emërtuar lidhjet e fushatave
+
+Nëse i njëjti buletin shënohet herë si “newsletter” dhe herë si “email-list”, raporti mund ta ndajë një burim në dy rreshta.
+
+#### Çfarë ju tregon cilësia e kërkesave pas një fushate
+
+Dy reklama mund të sjellin të njëjtin numër formularësh. Vetëm gjatë bisedës kuptohet se sa prej tyre kanë lidhje me ofertën.
+
+#### Ndërtoni kalendarin editorial nga pyetjet e shitjeve
+
+Pyetja “A mund të porosis vetëm një mostër?” është një temë më e dobishme për blerësin sesa një tjetër postim i përgjithshëm për cilësinë.
+
+#### Si të provoni një ofertë pa ndryshuar gjithçka njëherësh
+
+Nëse ndryshoni njëkohësisht çmimin, fotografinë dhe audiencën, është e vështirë të kuptoni pse ndryshuan kërkesat.
+
+### Kreativë
+
+#### Një udhëzim krijues që i jep dizajnerit drejtim
+
+Dyqani kërkon një poster “modern”. Një dizajner mendon për germa të mëdha, tjetri për fotografi minimaliste. Asnjëri ende nuk di çfarë duhet të bëjë kalimtari.
+
+#### Planifikoni një video 15-sekondëshe para xhirimit
+
+Një video e shkurtër për një çantë mund të tregojë shumë pa lexuar një listë veçorish. Mjafton të zgjedhë një gjë për ta dëshmuar.
+
+#### Si të fotografoni teksturën e një produkti të bardhë
+
+Në një sfond të bardhë, skajet dhe palosjet e një kutie të bardhë mund të zhduken. Një vijë e hollë hijeje shpesh e bën formën të lexueshme.
+
+#### Përshtateni një dizajn horizontal për ekran vertikal
+
+Prerja në mes e një fotografie të gjerë mund të ndajë dorën nga produkti që ajo po tregon. Formati i ri kërkon një kompozim më vete.
+
+#### Jepni komente që e çojnë përpara një koncept
+
+“Bëjeni më të fortë” mund të nënkuptojë kontrast më të lartë, titull më të qartë ose fotografi tjetër. Dizajneri ka nevojë ta dijë ku humbet mesazhi.
+
+### Identiteti i markës
+
+#### Pozicionimi i markës fillon me një provë konkrete
+
+“Partner i besueshëm” mund të shkruhet në faqen e pothuajse çdo kompanie. Blerësi ka nevojë të kuptojë për cilin problem ia vlen t’ju zgjedhë.
+
+#### Përcaktoni zërin e markës me tri përgjigje reale
+
+Një listë me fjalët “miqësor” dhe “profesional” rrallë i tregon një kolegu të ri si t’i përgjigjet një klienti të zhgënjyer.
+
+#### Testojeni logon aty ku do të përdoret
+
+Një logo që duket mirë në prezantim mund të humbasë detajet në një vulë, ikonë ose etiketë të vogël.
+
+#### Si ta ruani identitetin e markës në tri gjuhë
+
+Një titull që përshtatet në një buton shqip mund të zërë dy rreshta gjermanisht. Shkurtimi i verbër mund të heqë pikërisht fjalën që ndihmon blerësin.
+
+#### Planifikoni kalimin te marka e re sipas pikave të kontaktit
+
+Publikimi i logos së re në faqen kryesore është vetëm një nga momentet kur klienti e sheh ndryshimin. Oferta e dërguar të njëjtën ditë mund të mbajë ende emrin e vjetër.
+
+<https://ariongj.github.io/ITD2027/article-inbox-triage.html>
+
+## Si të organizoni kërkesat që vijnë në një inbox të përbashkët
+
+Një kërkesë për ofertë, një faturë dhe një ankesë mund të kenë të njëjtin subjekt: “Përshëndetje”. Për të vendosur kush përgjigjet, lexoni çfarë kërkon dërguesi.
+
+Merrni një grup mesazhesh të anonimizuara nga një javë pune. Kërkojini dy kolegëve t’i ndajnë sipas veprimit të radhës. Nëse njëri zgjedh “shitje” dhe tjetri “mbështetje” për të njëjtin mesazh, shkruani rregullin që mungon. Një kërkesë për çmim nga një klient me porosi të hapur, për shembull, mund t’i takojë personit që po merret me porosinë.
+
+Provojeni klasifikimin me AI në heshtje për disa ditë. Krahasoni sugjerimin me vendimin e stafit dhe numëroni transferimet e gabuara. Mesazhet me dy kërkesa ose pa pronar të qartë duhen të mbeten të dukshme për ekipin. Aktivizoni caktimin automatik vetëm për kategoritë ku ekipi bie dakord.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-quote-intake.html>
+
+## Nga kërkesa me email te një ofertë e përgatitur mirë
+
+“Na duhen 500 qese për fundjavë” jep një sasi dhe një afat. Para se të llogaritet çmimi, duhen kuptuar përmasat, materiali dhe vendi i dorëzimit.
+
+Ndajeni emailin në fusha dhe ruani pranë secilës shprehjen nga mesazhi origjinal. Për “fundjavë” mbani tekstin e klientit derisa të sqarohet data. Një fushë bosh i tregon shitësit çfarë të pyesë; një vlerë e hamendësuar mund të përfundojë në ofertë.
+
+Le të përgatisë sistemi një draft me të dhënat e njohura dhe një pyetje të shkurtër për pjesën që mungon. Çmimi dhe afati i premtuar merren nga lista e miratuar dhe kapaciteti real. Gjatë provës kontrolloni sa kërkesa kanë nevojë për një email të dytë dhe cilat pyetje mund të përfshihen që në formular.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-invoice-extraction.html>
+
+## Si të kontrolloni një faturë të lexuar nga AI
+
+Një PDF mund të ketë disa shuma të sakta: nëntotalin, tatimin dhe totalin për pagesë. Gabimi ndodh kur shuma e duhur vendoset në fushën e gabuar.
+
+Për çdo furnitor provoni një faturë të zakonshme dhe një shembull me zbritje ose notë krediti. Krahasoni monedhën, numrin e dokumentit dhe totalin me burimin. Nëse rezultati nuk përputhet me rreshtat dhe rrumbullakimin e faturës, kalojeni dokumentin te një person dhe shënoni arsyen.
+
+Ruani lidhjen me skedarin origjinal dhe kontrolloni dublikatat sipas furnitorit dhe numrit të faturës. Kështu, një faturë e ridërguar plotëson të njëjtën dosje. Leximi i dokumentit mund të përgatisë regjistrimin; miratimi i pagesës mbetet një veprim më vete.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-human-handover.html>
+
+## Çfarë duhet të marrë kolegu kur ndërhyn në një bisedë me AI
+
+Klienti shkruan për herë të tretë se porosia ka ardhur gabim. Nëse kolegu që merr bisedën duhet të pyesë sërish për numrin e porosisë, dorëzimi ka humbur informacionin më të dobishëm.
+
+Përgatitni një përmbledhje me kërkesën, faktet e verifikuara, çfarë është premtuar dhe pyetjen ende të hapur. Lidhni mesazhin burimor me numrin e porosisë. Shënoni qartë kur një pohim vjen nga klienti dhe kur është kontrolluar në sistem.
+
+Kur punonjësi merr përgjegjësinë, ndaloni përgjigjet automatike për atë bisedë. Provojeni me dy mesazhe të shpejta, pastaj hapeni bisedën nga telefoni i një kolegu tjetër. Ai duhet të shohë të njëjtin pronar dhe të kuptojë menjëherë cili është hapi i radhës.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-automation-pilot.html>
+
+## Si vendosni nëse një automatizim ia vlen të zgjerohet
+
+Një demonstrim i shpejtë tregon se procesi mund të kryhet. Për të vendosur nëse ia vlen të përdoret çdo ditë, matni punën që i mbetet ekipit.
+
+Zgjidhni një proces dhe matni një javë pune me mënyrën e tanishme. Për secilin rast shënoni kohën aktive, pritjen dhe korrigjimet. Gjatë pilotit përfshini edhe kohën për leximin e draftit, ndërhyrjet kur ka gabime dhe mirëmbajtjen. Dhjetë minuta të kursyera në shkrim mund të humbasin gjatë kontrollit.
+
+Vendosni paraprakisht kush mund ta ndalë pilotin dhe si i rikthehet puna ekipit. Në fund krahasoni raste me vështirësi të ngjashme. Nëse fitimi vjen vetëm nga kërkesat e zakonshme, zgjeroni pikërisht atë kategori dhe mbajini përjashtimet në rrugën e tyre ekzistuese.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-landing-page-promise.html>
+
+## Si ta mbani premtimin e reklamës në faqen e ofertës
+
+Dikush që klikon “Shiko mostrat e materialit” pret të shohë mostra. Nëse e pret një prezantim i përgjithshëm i kompanisë, duhet ta nisë kërkimin nga e para.
+
+Vendosni reklamën pranë pamjes së parë të faqes në telefon. Nënvizoni objektin e premtuar, kushtet dhe veprimin në të dyja. Për një katalog paketimi, tregoni mostrat, madhësitë dhe mënyrën e porositjes së një mostre para historisë së fabrikës. Përdorni në buton të njëjtin emër që përdor klienti.
+
+Jepjani telefonin një kolegu që nuk e ka parë fushatën. Pas klikimit, kërkojini të tregojë çfarë mund të marrë dhe si. Nëse pyet ku është katalogu, ndryshoni renditjen e përmbajtjes para se ta rrisni buxhetin e reklamës.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-campaign-links.html>
+
+## Një mënyrë e thjeshtë për të emërtuar lidhjet e fushatave
+
+Nëse i njëjti buletin shënohet herë si “newsletter” dhe herë si “email-list”, raporti mund ta ndajë një burim në dy rreshta.
+
+Mbani një tabelë me destinacionin, burimin, llojin e kanalit dhe emrin e fushatës. Për shembull, për një dërgesë dhjetori përdorni utm_source=customer_newsletter, utm_medium=email dhe utm_campaign=winter_samples. Për dy butona në të njëjtin email, shtoni vlera të ndryshme te utm_content. Emrat dhe adresat e klientëve nuk kanë vend në këto fusha.
+
+Hapni lidhjen e përfunduar në telefon. Ndiqni çdo ridrejtim dhe kontrolloni nëse mbërrini te oferta e saktë. Ruajeni lidhjen e aprovuar në tabelë që ekipi të kopjojë të njëjtën strukturë në fushatën tjetër.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-lead-quality.html>
+
+## Çfarë ju tregon cilësia e kërkesave pas një fushate
+
+Dy reklama mund të sjellin të njëjtin numër formularësh. Vetëm gjatë bisedës kuptohet se sa prej tyre kanë lidhje me ofertën.
+
+Përpara nisjes, caktoni kriteret me ekipin e shitjeve. Për një furnizues ambalazhi mund të jenë lloji i produktit, sasia e përafërt dhe tregu ku dërgohet. Shënoni veçmas dublikatat, kërkesat jashtë ofertës dhe kontaktet që ende presin përgjigje. Një telefonatë pa përgjigje nuk mjafton për ta quajtur kërkesën të pavlefshme.
+
+Krahasoni shpenzimin për kërkesë të përshtatshme pasi të dy grupet të kenë pasur të njëjtën kohë për ndjekje. Lexoni edhe disa kërkesa të papërshtatshme. Një fjali e paqartë në reklamë mund t’u ketë krijuar njerëzve pritjen e gabuar.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-editorial-calendar.html>
+
+## Ndërtoni kalendarin editorial nga pyetjet e shitjeve
+
+Pyetja “A mund të porosis vetëm një mostër?” është një temë më e dobishme për blerësin sesa një tjetër postim i përgjithshëm për cilësinë.
+
+Mblidhni pyetjet e përsëritura të javës, hiqni të dhënat personale dhe grupojini sipas vendimit që duhet të marrë klienti. Një përgjigje për materialin mund të bëhet video krahasuese. Afatet e prodhimit mund të shpjegohen me një shembull porosie dhe me kushtet që ndikojnë në datën e dorëzimit.
+
+Për secilën temë caktoni një person që verifikon informacionin dhe një datë për rishikim. Pyetni shitësit cilin artikull e kanë dërguar gjatë një bisede reale. Kjo ju ndihmon të dalloni përmbajtjen praktike nga temat që vetëm mbushin kalendarin.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-offer-experiment.html>
+
+## Si të provoni një ofertë pa ndryshuar gjithçka njëherësh
+
+Nëse ndryshoni njëkohësisht çmimin, fotografinë dhe audiencën, është e vështirë të kuptoni pse ndryshuan kërkesat.
+
+Formuloni një pyetje të vetme. Për shembull, a e ndihmon blerësin mundësia për të kërkuar një mostër përpara një oferte me shumicë? Përgatisni dy variante me të njëjtën fotografi, përshkrim dhe audiencë. Ndryshoni vetëm hapin e ofruar dhe caktoni paraprakisht se çfarë quhet kërkesë e dobishme.
+
+Lëruni të dy grupeve kohë të njëjtë për t’u përgjigjur. Nëse ka shumë pak raste, ruani rezultatin si sinjal paraprak. Shënoni çfarë mësuat, sa mostra kërkuan punë shtesë dhe cilën pyetje ia vlen ta provoni më pas.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-creative-brief.html>
+
+## Një udhëzim krijues që i jep dizajnerit drejtim
+
+Dyqani kërkon një poster “modern”. Një dizajner mendon për germa të mëdha, tjetri për fotografi minimaliste. Asnjëri ende nuk di çfarë duhet të bëjë kalimtari.
+
+Shkruani fillimisht ku shihet posteri, nga çfarë largësie dhe çfarë veprimi prisni. Për një mostër në panair, kërkoni që vizitori ta kuptojë materialin nga korridori dhe ta gjejë tavolinën ku mund ta prekë. Jepni përmasat, fotografinë e miratuar dhe tekstin që duhet të mbetet i lexueshëm.
+
+Në vlerësimin e skicës kthehuni tek i njëjti skenar. Printojeni në shkallë dhe largohuni disa hapa. Nëse materiali nuk dallohet, tani ekipi ka një arsye konkrete për ta ndryshuar kompozimin.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-short-film.html>
+
+## Planifikoni një video 15-sekondëshe para xhirimit
+
+Një video e shkurtër për një çantë mund të tregojë shumë pa lexuar një listë veçorish. Mjafton të zgjedhë një gjë për ta dëshmuar.
+
+Për të treguar si hapet një çantë kuti, vizatoni tri kuadro. Në të parin shihet forma e mbyllur. Në të dytin, një dorë hap kapakun në profil. Në të tretin vendoset një produkt brenda, që të kuptohet madhësia. Shënoni pranë secilit kuadër çfarë duhet të mbetet brenda pamjes vertikale.
+
+Xhirojeni provën me telefon dhe shikojeni pa zë. Nëse hapja duket si prerje montazhi, zgjateni lëvizjen para se të rezervoni xhirimin final. Lini kohë që emri i produktit të lexohet.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-material-photography.html>
+
+## Si të fotografoni teksturën e një produkti të bardhë
+
+Në një sfond të bardhë, skajet dhe palosjet e një kutie të bardhë mund të zhduken. Një vijë e hollë hijeje shpesh e bën formën të lexueshme.
+
+Mbajeni kamerën në të njëjtën pikë dhe lëvizni vetëm burimin e dritës. Provoni dritë nga përpara dhe pastaj nga anash. Vendosni një karton të errët jashtë kuadrit, pranë skajit që po humbet. Krahasoni si duken relievi, ngjyra e letrës dhe skajet, pranë mostrës fizike.
+
+Zgjidhni një pamje të plotë dhe një detaj nga i njëjti produkt. Kontrollojini në madhësinë e kartelës së katalogut në telefon. Nëse tekstura dallohet vetëm gjatë zmadhimit, ndryshoni këndin ose përfshini fotografinë e detajit.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-vertical-crop.html>
+
+## Përshtateni një dizajn horizontal për ekran vertikal
+
+Prerja në mes e një fotografie të gjerë mund të ndajë dorën nga produkti që ajo po tregon. Formati i ri kërkon një kompozim më vete.
+
+Përcaktoni tri elementet që duhet të mbijetojnë në ekranin e vogël, për shembull fytyra, objekti dhe çmimi. Vendosini sipas rendit në të cilin duhet të lexohen. Nëse fotografia nuk ka hapësirë, përdorni një pamje tjetër nga e njëjta seancë dhe vendoseni tekstin në një zonë të qetë.
+
+Shikojeni materialin brenda ndërfaqes reale të publikimit. Titulli i aplikacionit, titrat dhe butonat e mbulojnë një pjesë të kuadrit. Provoni si pamjen e parë ashtu edhe kuadrin ku shfaqet thirrja për veprim.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-design-feedback.html>
+
+## Jepni komente që e çojnë përpara një koncept
+
+“Bëjeni më të fortë” mund të nënkuptojë kontrast më të lartë, titull më të qartë ose fotografi tjetër. Dizajneri ka nevojë ta dijë ku humbet mesazhi.
+
+Gjatë prezantimit, kërkojini secilit ta përshkruajë veçmas atë që pa së pari dhe çfarë mendoi se ofrohej. Krahasojini përgjigjet me udhëzimin fillestar. Nëse shumica mbajnë mend modelin por jo produktin, diskutoni marrëdhënien mes tyre në pamje.
+
+Ndajini korrigjimet faktike nga sugjerimet për stilin. Një çmim i gabuar duhet rregulluar drejtpërdrejt. Për një hierarki të paqartë, kërkoni dy zgjidhje dhe caktoni kush merr vendimin final. Kështu raundi tjetër fillon nga një pyetje e qartë.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-brand-positioning.html>
+
+## Pozicionimi i markës fillon me një provë konkrete
+
+“Partner i besueshëm” mund të shkruhet në faqen e pothuajse çdo kompanie. Blerësi ka nevojë të kuptojë për cilin problem ia vlen t’ju zgjedhë.
+
+Merrni një vendim real blerjeje. Për një restorant që porosit ambalazh, mund të ketë rëndësi nëse kapaku mbyllet mirë gjatë dërgesës. Shkruani një fjali që lidh këtë situatë me ofertën tuaj. Pastaj gjeni provën që mund ta tregoni, si një mostër reale ose një demonstrim me kushtet e shënuara.
+
+Lexojani fjalinë një personi të shitjeve. Nëse nuk mund të përmendë një rast kur pohimi vlen dhe një rast kur ka kufizime, ngushtojeni formulimin. Një premtim i saktë është më i lehtë për ekipin ta mbajë.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-brand-voice.html>
+
+## Përcaktoni zërin e markës me tri përgjigje reale
+
+Një listë me fjalët “miqësor” dhe “profesional” rrallë i tregon një kolegu të ri si t’i përgjigjet një klienti të zhgënjyer.
+
+Zgjidhni një pyetje për çmim, një vonesë dhe një falënderim. Shkruani nga një përgjigje shembull për secilën. Te vonesa, niseni me atë që dini, shpjegoni hapin që po ndërmerrni dhe tregoni kur do të ketë lajm tjetër. Mos premtoni një datë dorëzimi që ende nuk e keni verifikuar.
+
+Lexojini përgjigjet me zë. Nënvizoni shprehjet që stafi do t’i përdorte natyrshëm dhe hiqni ato që tingëllojnë si njoftim i përgjithshëm. Tre shembuj të komentuar e bëjnë udhëzuesin më të lehtë për t’u përdorur gjatë punës.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-logo-tests.html>
+
+## Testojeni logon aty ku do të përdoret
+
+Një logo që duket mirë në prezantim mund të humbasë detajet në një vulë, ikonë ose etiketë të vogël.
+
+Merrni tri përdorime reale nga biznesi. Vendoseni logon në madhësinë e ikonës në telefon, printojeni në gjerësinë e etiketës dhe provojeni në një ngjyrë mbi materialin e paketimit. Shikoni hapësirat mes shkronjave, vijat e holla dhe lexueshmërinë e emrit. Për prodhim, kërkoni një provë nga furnizuesi.
+
+Nëse shenja e vogël ka nevojë për më pak detaje, ruajeni si variant të përcaktuar. Shënoni emrin e skedarit dhe përdorimin e tij pranë shembullit. Kështu punonjësi i radhës e zgjedh variantin e duhur pa e rindërtuar logon vetë.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-multilingual-brand.html>
+
+## Si ta ruani identitetin e markës në tri gjuhë
+
+Një titull që përshtatet në një buton shqip mund të zërë dy rreshta gjermanisht. Shkurtimi i verbër mund të heqë pikërisht fjalën që ndihmon blerësin.
+
+Bëni një listë të emrave të produkteve që mbeten të pandryshuar dhe të shprehjeve që duhen përkthyer sipas kuptimit. Për “Kërko mostër”, secili përkthyes duhet ta dijë se klienti po kërkon dërgimin e një mostre fizike. Jepini edhe ekranin ku do të shfaqet teksti.
+
+Kontrolloni të tri versionet në telefon, përfshirë mesazhin pas klikimit. Kërkojini një folësi të secilës gjuhë të përshkruajë çfarë mendon se do të ndodhë. Përgjigjet duhet të tregojnë të njëjtin hap praktik, edhe kur fjalitë kanë gjatësi të ndryshme.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/article-brand-rollout.html>
+
+## Planifikoni kalimin te marka e re sipas pikave të kontaktit
+
+Publikimi i logos së re në faqen kryesore është vetëm një nga momentet kur klienti e sheh ndryshimin. Oferta e dërguar të njëjtën ditë mund të mbajë ende emrin e vjetër.
+
+Ndiqni rrugën e një porosie nga reklama te fatura. Shënoni çdo material që klienti sheh, personin që e kontrollon dhe kohën e zëvendësimit. Ndajini skedarët që ndryshohen menjëherë nga paketimet e shtypura që përdoren sipas një plani kalimi.
+
+Bëni një porosi provë dhe hapni çdo mesazh e dokument si klient. Nëse nënshkrimi i emailit dhe oferta tregojnë dy identitete të ndryshme, caktoni pronar dhe afat. Përfundojeni listën me datën kur u pa versioni i ri në përdorim real.
+
+### Nga e njëjta temë
+
+<https://ariongj.github.io/ITD2027/privacy.html>
+
+IT DEPARTMENT
+
+## Politika e privatësisë
+
+Si i përdorim dhe i mbrojmë të dhënat tuaja kur vizitoni itdks.tech dhe kur na kontaktoni.
+
+Përditësuar më 21 tetor 2026
+
+### Në këtë faqe
+
+### Kush jemi
+
+Kontrolluesi i të dhënave për këtë faqe është:
+
+IT Department, me seli në Prishtinë, Kosovë · info@itdks.tech · +383 49 573 570
+
+Kjo politikë vlen për faqen itdks.tech dhe për kërkesat që na dërgoni përmes saj. Baza ligjore është Ligji nr. 06/L-082 për mbrojtjen e të dhënave personale.
+
+### Të dhënat, qëllimet dhe ruajtja
+
+Përpunojmë vetëm të dhënat që duhen për qëllimin përkatës. Për secilën rrjedhë:
+
+#### Formulari i kërkesës
+
+#### Drafti në shfletues
+
+#### Email, telefon dhe WhatsApp
+
+#### Rezervimi i takimit
+
+#### Të dhëna teknike të serverit
+
+#### Harta dhe shkronjat
+
+Në këtë version të faqes Google Analytics nuk është aktiv dhe nuk vendosen cookies matjeje.
+
+Mos na dërgoni fjalëkalime ose të dhëna të ndjeshme, p.sh. shëndetësore, përmes formularit ose mesazheve.
+
+### Shërbimet e jashtme
+
+Për disa funksione përdorim ofrues të jashtëm. Secili merr vetëm të dhënat që i duhen për shërbimin e vet dhe ka politikën e vet të privatësisë:
+
+Rrjetet sociale në fund të faqes hapen vetëm kur i klikoni. Disa nga këta ofrues i përpunojnë të dhënat jashtë Kosovës, përfshirë Bashkimin Evropian dhe Shtetet e Bashkuara, sipas kushteve dhe masave të tyre mbrojtëse.
+
+### Të drejtat tuaja
+
+Sipas Ligjit nr. 06/L-082 mund të kërkoni qasje në të dhënat tuaja, korrigjimin ose fshirjen e tyre, kufizimin e përpunimit dhe, kur zbatohet, bartjen e tyre, si dhe të kundërshtoni përpunimin që bazohet në interes të ligjshëm.
+
+Për t’i ushtruar këto të drejta, na shkruani në info@itdks.tech. Nëse mendoni se të drejtat tuaja janë shkelur, mund të paraqisni ankesë te Agjencia për Informim dhe Privatësi (AIP).
+
+### Cookies dhe matja
+
+Në këtë version të faqes nuk vendosen cookies matjeje.
+
+Calendly dhe Google Maps mund të vendosin cookies të veta vetëm kur i hapni.
+
+### Kontakt dhe ndryshime
+
+Për pyetje rreth privatësisë: info@itdks.tech ose +383 49 573 570. Kur e ndryshojmë këtë politikë, versionin e ri e publikojmë në këtë faqe me datën e përditësimit.
+
+## English
+
+<https://ariongj.github.io/ITD2027/itd-labs-en.html>
+
+ITD LABS / OUR PRODUCTS
+
+## Ideas that become products.
+
+Products developed within IT Department to connect communication, information and team workflows.
+
+ONE TEAM / THREE PRODUCTS
+
+### Our products
+
+A platform, communication and a voice assistant. Find the product that fits the way you work.
+
+PLATFORM
+
+#### Kraken OS
+
+Clients, projects and finance in one shared workspace.
+
+COMMUNICATION
+
+#### Kraken Assistant
+
+Team conversations and channels in one shared inbox, with AI assistance.
+
+ASSISTANT
+
+#### AURA
+
+A voice assistant for requests, tasks and meetings, designed around the way you work.
+
+Images from the product presentation. Available modules and channels depend on configuration, permissions and approved integrations.
+
+AURA / ITD LABS
+
+### Say it. Put it in motion.
+
+AURA is a voice assistant for organising requests, tasks and meetings in one workflow.
+
+Preview. A public link will be added when available.
+
+Say it.Consider it handled.Consider it handled.Consider it handled.
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/kraken-communications-en.html>
+
+ITD LABS / KRAKEN ASSISTANT
+
+## Every conversation. One inbox.
+
+Bring communication channels into a shared inbox. AI helps draft replies; your team controls responses and next steps.
+
+Open Kraken Assistant (opens in a new tab)
+
+KRAKEN ASSISTANT
+
+### Your team’s conversations in one place.
+
+### Shared inbox
+
+Website chat, Instagram and Messenger in one flow, with channels connected for your demonstration.
+
+### Handoff to the team
+
+AI and your team share the same history. Ownership, approvals and intervention points are defined.
+
+### Contacts and offers
+
+Contacts, follow-up and offers stay close to the conversation, without losing context.
+
+Images from the product presentation. Available modules and channels depend on configuration, permissions and approved integrations.
+
+<https://ariongj.github.io/ITD2027/aura-en.html>
+
+ITD LABS / AURA
+
+## Say it. Put it in motion.
+
+AURA is a voice assistant for organising requests, tasks and meetings in one workflow.
+
+Say it. Consider it handled.
+
+AURA
+
+### From request to action.
+
+#### Voice input
+
+You say the request out loud, the way you would tell someone on your team.
+
+#### Tasks
+
+Requests become concrete tasks.
+
+#### Meetings
+
+From a request to a scheduled meeting.
+
+Product preview.
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/web-software-en.html>
+
+Websites & software
+
+## A website for customers. A system for your team.
+
+We build websites and software around your offer, customers and the way your business works, from initial structure to handover and maintenance.
+
+### Websites that explain your offer
+
+Clear structure, content in the project’s languages, a considered mobile experience and a direct path to contact.
+
+### Software for your process
+
+Portals, applications and tools connecting enquiries, tasks, documents and team roles.
+
+### Handover and support
+
+Testing of key journeys, guidance for your team and a maintenance plan defined in the proposal.
+
+ITD THEMES
+
+### Find a model for your business.
+
+Choose a starting point from our collection. We adapt the branding, content and features to your project.
+
+220 models · 20 industries · Tailored to your project
+
+WHO IT IS FOR
+
+### Start with a real need.
+
+For businesses that need a clearer online presence or whose work has outgrown spreadsheets, email and disconnected systems.
+
+HOW WE WORK
+
+Before development, we agree content, languages, functions, ownership and timing. Integrations and maintenance follow the agreed scope. Handover includes an explanation of the solution and checks on mobile and desktop.
+
+HOW WE WORK
+
+### Clear, from the first conversation.
+
+DISCOVERY
+
+#### Understand
+
+We start with what gets in the way of your work today.
+
+PLANNING
+
+#### Plan
+
+We define the scope, timeline and responsibilities.
+
+DELIVERY
+
+#### Deliver
+
+We build, test and hand over to your team.
+
+IMPROVEMENT
+
+#### Improve
+
+We gather feedback, learn and continue improving.
+
+ILLUSTRATIVE EXAMPLE
+
+### From an enquiry to the next step.
+
+Illustrative example: a portal connects requests, documents and approvals in one flow. Staff can see the next step and its owner. This is a demonstration scenario, not a verified client result.
+
+PROJECTS
+
+### Completed projects
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/ai-automation-en.html>
+
+AI automation
+
+## Less routine. More control.
+
+AI automation for enquiries, documents and follow-up tasks. We choose a clear workflow, test it with your team and define its limits before use.
+
+### Customer enquiries
+
+Classify enquiries and draft answers from approved sources. Your team controls sending.
+
+### Documents and reports
+
+Extract and summarise information, keeping the source document alongside the result for verification.
+
+### Work follow-up
+
+Prepare tasks and reminders. Consequential changes pass through the agreed approval step.
+
+WHO IT IS FOR
+
+### Start with a real need.
+
+For teams repeating the same steps across email, CRM, spreadsheets or documents who want to reduce that work while retaining oversight.
+
+HOW WE WORK
+
+Sources, access and approvals are defined per project. Connections to CRM, email and other channels need the corresponding permissions. We begin with a controlled pilot and also test incorrect answers, missing data and handoff to a person.
+
+HOW WE WORK
+
+### Clear, from the first conversation.
+
+DISCOVERY
+
+#### Understand
+
+We start with what gets in the way of your work today.
+
+PLANNING
+
+#### Plan
+
+We define the scope, timeline and responsibilities.
+
+DELIVERY
+
+#### Deliver
+
+We build, test and hand over to your team.
+
+IMPROVEMENT
+
+#### Improve
+
+We gather feedback, learn and continue improving.
+
+ILLUSTRATIVE EXAMPLE
+
+### From an enquiry to the next step.
+
+Illustrative example: an enquiry arrives through a form. The agent suggests a category and drafts a response from approved documents. A person checks and approves it before sending. Without a clear source, the enquiry goes to the team.
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/index-en.html>
+
+WEB / SOFTWARE / AI / IT
+
+## Technology that makes work easier.
+
+Websites, software and AI automation built around your business needs and the way your team works.
+
+Web & Software
+
+TWO WAYS TO START
+
+### What moves your business forward?
+
+### Websites & software
+
+A website that explains your offer. A system that connects your work.
+
+### AI automation
+
+From enquiry to follow-up, with clear rules and human oversight.
+
+Services
+
+### Four areas. One team to connect them.
+
+#### Web & software
+
+Presence and processes.
+
+#### IT & security
+
+Systems you rely on.
+
+#### AI Agents
+
+Lighter routines.
+
+#### Creative
+
+A clearer brand.
+
+ITD THEMES
+
+### Your website starts with an idea.
+
+Explore 220 website models across 20 industries. Choose a direction and we tailor it to your business.
+
+220 models · 20 industries
+
+Scroll for two more ideas
+
+ITD THEMES
+
+#### A direction for every business.
+
+Demo models, ready to be tailored to your business.
+
+FROM THE STUDIO
+
+### A closer look at our work.
+
+Explore selected websites and solutions we have built.
+
+#### verkaufeimmobilie.de
+
+#### RATA Solar
+
+#### KoBags Group
+
+Partners
+
+### The people and platforms we build with.
+
+Partners and technologies that support our work.
+
+#### Cisco
+
+Networks and infrastructure.
+
+#### Hostinger
+
+Hosting and online presence.
+
+#### MikroTik
+
+Network equipment and solutions.
+
+#### Adobe
+
+Design and creativity.
+
+#### KoBags Group
+
+Production and personalisation.
+
+#### Paysera
+
+Payments and integrations.
+
+#### Optika Miftari
+
+Optician, laboratory and clinic.
+
+#### Raiffeisen Bank
+
+Banking solutions for business.
+
+#### Human+
+
+Diagnostic centre.
+
+IT SUPPORT
+
+### Monthly IT support
+
+The final offer and inclusions are confirmed after assessing your needs.
+
+Starter
+
+#### Basic IT support
+
+€99/ month
+
+Business
+
+#### Full operational management
+
+€299/ month
+
+Enterprise
+
+#### Dedicated infrastructure
+
+€779/ month
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/services-en.html>
+
+Services
+
+## What can we improve today?
+
+Choose the area you need. We’ll clarify the requirement and propose a solution with a defined scope, timeline and responsibilities.
+
+TWO WAYS TO START
+
+### What moves your business forward?
+
+### Websites & software
+
+A website that explains your offer. A system that connects your work.
+
+### AI automation
+
+From enquiry to follow-up, with clear rules and human oversight.
+
+### Web & software
+
+Websites and digital tools connecting customers, documents and your team’s work.
+
+#### Website design & development
+
+Business websites in Prishtina and Kosovo: company profiles, service pages and landing pages. Mobile and desktop design, technical SEO and contact forms.
+
+Result: clear structure, readable content and a straightforward path to contact.
+
+#### Business management systems & software
+
+Systems for managing clients, orders, bookings, inventory and reporting. Administrative panels with roles and permissions, workflow automation and business tool integrations.
+
+Result: enquiries, documents and responsibilities organised in a shared workflow.
+
+#### Applications (mobile & web)
+
+Applications that staff or clients can use easily, without unnecessary complexity.
+
+Result: functions defined around your business processes and users.
+
+### IT & security
+
+Technical support, maintained systems and security measures suited to your business.
+
+#### IT support & outsourced IT department
+
+Business IT support in Prishtina and Kosovo: networks, devices, email, servers, users and access, with maintenance, backups and documentation.
+
+Result: one point of contact for devices, users and system maintenance.
+
+#### Cybersecurity
+
+Security measures for access, devices, networks, email and data: firewalls, privilege management, malware protection and recovery planning.
+
+Result: measures to protect access, data and business continuity.
+
+#### IT audit & improvement plan
+
+An assessment of IT infrastructure, configurations, security and backups. Get a report with risks, priorities and practical improvement steps for your business.
+
+Result: a review of the current setup and an improvement plan with clear priorities.
+
+### AI Agents
+
+Agents for enquiries, documents and recurring tasks, with clear rules and team approval.
+
+### Creative
+
+Visual identity, content and campaigns that communicate your brand clearly.
+
+#### Branding & visual identity
+
+Logos, colors, typography and business materials for a consistent identity. Graphic design for websites, presentations, print and social media.
+
+Result: a consistent visual identity across your brand’s materials and channels.
+
+#### Digital marketing
+
+Digital marketing for businesses in Kosovo: campaigns, content, ad messaging and performance reports. We connect communication with your website and customer inquiries.
+
+Result: content and campaigns organised around your audience, channels and objectives.
+
+IT SUPPORT
+
+### Monthly IT support
+
+The final offer and inclusions are confirmed after assessing your needs.
+
+Starter
+
+#### Basic IT support
+
+€99/ month
+
+Business
+
+#### Full operational management
+
+€299/ month
+
+Enterprise
+
+#### Dedicated infrastructure
+
+€779/ month
+
+HOW WE WORK
+
+### Clear, from the first conversation.
+
+DISCOVERY
+
+#### Understand
+
+We start with what gets in the way of your work today.
+
+PLANNING
+
+#### Plan
+
+We define the scope, timeline and responsibilities.
+
+DELIVERY
+
+#### Deliver
+
+We build, test and hand over to your team.
+
+IMPROVEMENT
+
+#### Improve
+
+We gather feedback, learn and continue improving.
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/projects-en.html>
+
+PROJECTS / PUBLISHED WORK
+
+## Projects we have delivered.
+
+A selection of our websites and solutions. Open each project to explore it.
+
+### verkaufeimmobilie.de
+
+### RATA Solar
+
+### KoBags Group
+
+### Paketoje
+
+### Optika Miftari
+
+### Kalkulatori
+
+CAPABILITIES
+
+### The right shape for your work.
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/partners-en.html>
+
+Partners
+
+## Partners we build with.
+
+Meet the partners and technologies we work with, from infrastructure to digital services.
+
+PARTNER
+
+### Cisco
+
+Networks and infrastructure.
+
+PARTNER
+
+### Hostinger
+
+Hosting and online presence.
+
+PARTNER
+
+### MikroTik
+
+Network equipment and solutions.
+
+PARTNER
+
+### Adobe
+
+Design and creativity.
+
+PARTNER
+
+### KoBags Group
+
+Production and personalisation.
+
+PARTNER
+
+### Paysera
+
+Payments and integrations.
+
+PARTNER
+
+### Optika Miftari
+
+Optician, laboratory and clinic.
+
+PARTNER
+
+### Raiffeisen Bank
+
+Banking solutions for business.
+
+PARTNER
+
+### Human+
+
+Diagnostic centre.
+
+Listing does not imply certification or official partner status.
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/creative-en.html>
+
+IT DEPARTMENT / CREATIVE STUDIO
+
+## Ideas that stand out. Messages that stay.
+
+Visual identity, content and digital campaigns, from the concept to the materials your brand uses every day.
+
+Visual concept · NEXUS / HYPERLINK
+
+FROM THE STUDIO
+
+### Identities with character.
+
+Visual concept
+
+#### NEXUS
+
+Visual concept
+
+#### HYPERLINK
+
+Creative
+
+### From the idea to the finished work.
+
+#### Branding & visual identity
+
+Logo, colors, typography, usage rules, and core materials for the brand.
+
+#### Social media
+
+Posts, stories, reels, publishing calendar, and consistent visuals for social channels.
+
+#### Animation & motion
+
+Short videos, motion graphics, intros, ads, and animated presentation material.
+
+#### Digital marketing
+
+Campaigns, ad messaging, landing pages, and clear performance measurement.
+
+#### Photo & video content
+
+Concept, visual direction, and a place for real business content.
+
+#### Promotional material
+
+Posters, presentations, catalogs, banners, and assets for events or sales.
+
+#### Direction
+
+#### Design
+
+#### Motion
+
+#### Publish
+
+#### Measure
+
+### One language. Every touchpoint.
+
+Your identity connects with the website, system and campaign. Your brand feels consistent everywhere.
+
+THE FIRST STEP
+
+### Tell us your idea.
+
+A short brief is a good place to start.
+
+When you submit, your enquiry details are sent through Formspree to IT Department. Privacy
+
+<https://ariongj.github.io/ITD2027/ai-agents-en.html>
+
+IT DEPARTMENT / AI AGENTS
+
+## Choose the task. We connect the agent.
+
+AI agents for enquiries, support, documents and reports, connected to your workflows with clear rules and team control.
+
+Demo view
+
+Demo view: the agent takes the request, works on it and passes it on for approval; the action follows human review.
+
+AI AGENTS
+
+### Each with a clear role.
+
+Phone call
+
+Request recorded.
+
+Demo view: Ari takes a phone call and records the request for the team.
+
+Ari
+
+#### Enquiries
+
+Responds to enquiries, collects details and prepares the next steps for your team.
+
+Only sources and access approved for the pilot.
+
+Sources, access and actions are defined for each project. Sending replies and making consequential changes follow the approval process set by your team.
+
+Data
+
+The summary is ready.
+
+Demo view: Dita types, organises the data and prepares the summary.
+
+Dita
+
+#### Data
+
+Reads spreadsheets, CRM data and documents, then prepares clear summaries for your team.
+
+Only sources and access approved for the pilot.
+
+Sources, access and actions are defined for each project. Sending replies and making consequential changes follow the approval process set by your team.
+
+Support
+
+I sent you the steps.
+
+Demo view: Nora reads the customer’s message and sends the steps.
+
+Nora
+
+#### Support
+
+Answers common questions and passes cases requiring a decision to your team.
+
+Only sources and access approved for the pilot.
+
+Sources, access and actions are defined for each project. Sending replies and making consequential changes follow the approval process set by your team.
+
+Tasks
+
+Ready for approval.
+
+Demo view: Leo moves the task through the board and passes it on for approval.
+
+Leo
+
+#### Operations
+
+Tracks tasks, deadlines and approvals to keep work organised.
+
+Only sources and access approved for the pilot.
+
+Sources, access and actions are defined for each project. Sending replies and making consequential changes follow the approval process set by your team.
+
+Documents
+
+I found the section.
+
+Demo view: Mira searches the document and finds the right section.
+
+Mira
+
+#### Info
+
+Turns documents and procedures into answers your team can find more easily.
+
+Only sources and access approved for the pilot.
+
+Sources, access and actions are defined for each project. Sending replies and making consequential changes follow the approval process set by your team.
+
+Report
+
+The report is prepared.
+
+Demo view: Fin calculates the figures and prepares the report.
+
+Fin
+
+#### Reports
+
+Brings figures, payments and project status together in readable reports.
+
+Only sources and access approved for the pilot.
+
+Sources, access and actions are defined for each project. Sending replies and making consequential changes follow the approval process set by your team.
+
+### Connects with how you work.
+
+Integrations are configured per project, with the required access and approvals.
+
+#### Audit
+
+#### Use case
+
+#### Pilot
+
+#### Integration
+
+#### Monitoring
+
+### Your team stays in control.
+
+We define data sources, permissions, approvals and activity history. We start with a controlled pilot.
+
+THE FIRST STEP
+
+### Which task can we make easier?
+
+We choose a clear use case and test it with your team.
+
+When you submit, your enquiry details are sent through Formspree to IT Department. Privacy
+
+<https://ariongj.github.io/ITD2027/about-en.html>
+
+IT DEPARTMENT / About us
+
+## A team working alongside your business.
+
+We are IT Department, a technology team in Prishtina. We connect websites, software, creative work and IT support with your business needs.
+
+### Clarity
+
+We explain what we are building, why and what comes next.
+
+### Responsibility
+
+We define ownership, timing and how the work will be supported.
+
+### Collaboration
+
+We work with your team, close to the needs of the business.
+
+### Clear, from the first conversation.
+
+DISCOVERY
+
+#### Understand
+
+We start with what gets in the way of your work today.
+
+PLANNING
+
+#### Plan
+
+We define the scope, timeline and responsibilities.
+
+DELIVERY
+
+#### Deliver
+
+We build, test and hand over to your team.
+
+IMPROVEMENT
+
+#### Improve
+
+We gather feedback, learn and continue improving.
+
+IT DEPARTMENT
+
+### For the people behind every process.
+
+Your team, customers, data and everyday work — considered as parts of one system.
+
+FAQ
+
+### Frequently asked questions
+
+#### Working together
+
+#### Services
+
+#### Process
+
+#### Support
+
+Let’s talk
+
+### Let’s start with what you need.
+
+Tell us what you want to improve. We’ll discuss it and agree on a first step.
+
+<https://ariongj.github.io/ITD2027/contact-en.html>
+
+Contact
+
+## Let’s discuss your project.
+
+Choose the way that suits you. We’ll work through the rest together.
+
+### 30-minute meeting
+
+Choose a time that suits you.
+
+### WhatsApp
+
+A direct conversation.
+
+### Written enquiry
+
+Give us some context about your needs.
+
+### Tell us about your project.
+
+A little context helps us start in the right place.
+
+When you submit, your enquiry details are sent through Formspree to IT Department. Privacy
+
+### Prefer to write?
+
+Contact us directly by email or phone.
+
+Prishtina, Kosovo / Monday–Friday, 09:00–18:00
+
+### Find us in Prishtina.
+
+#### Prishtina, Kosovo
+
+Approximate location in Prishtina, Kosovo. Contact us to confirm the address before visiting.
+
+<https://ariongj.github.io/ITD2027/krakenos-en.html>
+
+ITD LABS / KRAKEN OS
+
+## Many workflows. One system.
+
+Connect clients, projects and finance in one platform, with shared information and defined team roles.
+
+Official website: krakenos.cloud
+
+KRAKENOS
+
+### One system. The parts you need.
+
+#### CRM & sales
+
+From first contact to customer relationship.
+
+#### Workspace
+
+Projects and tasks in one workflow.
+
+#### Finance & accounting
+
+Your finances in one view.
+
+#### Documents & communication
+
+Information close to the process.
+
+#### Inventory
+
+Inventory alongside your company processes. Fields, access and connections to other modules are defined during configuration.
+
+BUILT AROUND YOUR BUSINESS
+
+### Room for the way you work.
+
+Modules, administration, roles and sector-specific adaptations are scoped per project and reviewed in the demo.
+
+Image from the product presentation
+
+### See how the pieces connect.
+
+#### Overview
+
+#### Workspace
+
+#### Finance
+
+### Let’s see it in your context.
+
+Tell us about the team and process. We’ll start the demonstration with what matters to you.
+
+Images from the product presentation. Available modules and channels depend on configuration, permissions and approved integrations.
+
+<https://ariongj.github.io/ITD2027/terms-en.html>
+
+IT DEPARTMENT
+
+## Terms of use
+
+The rules for using itdks.tech and how our services begin.
+
+Updated 21 October 2026
+
+### On this page
+
+### Who we are and scope
+
+IT Department, based in Prishtina, Kosovo · info@itdks.tech · +383 49 573 570
+
+itdks.tech presents our web, software, IT, security, AI and creative services and lets you contact us. These terms apply to everyone who uses the site; services you order are governed by the corresponding offer or contract. Website content is provided for information.
+
+### Offers and services
+
+Each collaboration starts with your enquiry: we review the need, send you an offer, and work begins once we agree. Every collaboration rests on a clear agreement on scope, timeline and responsibilities.
+
+Price, timeline, payment, delivery and changes are set in the offer or contract. Prices and packages on the site are a guide; prices, timelines and the final solution are confirmed after we review the enquiry. Changes are confirmed before implementation.
+
+### Content and ownership
+
+We aim to keep the information accurate and up to date, and may update it when needed. Examples marked as illustrative are demonstrations, not delivered projects.
+
+Texts, design and graphics on this site belong to IT Department unless stated otherwise; do not copy them without our approval. Third-party logos and names belong to their owners; listing a partner does not imply certification or official partner status.
+
+### Use and links
+
+External links (such as Calendly, WhatsApp, Google Maps and social networks) open services with their own terms and policies, which we do not control. For personal data, see our Privacy policy.
+
+### Liability
+
+Information on the site is general and does not replace an offer or advice for your case. Liability for ordered work is set out in the offer or contract.
+
+We take care to keep the site working but cannot guarantee uninterrupted access. Nothing in these terms limits liability that cannot be limited by law, or your mandatory rights.
+
+### Questions, complaints and changes
+
+For questions or complaints, write to info@itdks.tech; we aim to resolve any disagreement amicably first.
+
+When we change these terms, we publish the new version on this page with its update date.
+
+<https://ariongj.github.io/ITD2027/project/verkaufeimmobilie-en.html>
+
+Real estate
+
+## verkaufe­immobilie.de
+
+Property platform
+
+### Overview
+
+A property platform for owners in Germany, combining an indicative valuation, property information and a clear route to an expert enquiry.
+
+### Goal
+
+The aim is to make the first step easy to understand: what kind of property the user has, what information to provide and how to ask an expert for help.
+
+### Solution
+
+The interface guides the journey from choosing the property type to the detailed form and the appointment request. Explanatory content, FAQs and DE/EN navigation support the process.
+
+### What it includes
+
+Visual direction: Property photography, calm colours and forms with clear steps.
+
+The website shows a customer preview (Kundenvorschau): the example valuations and properties are illustrative, not real data.
+
+### Views of the project
+
+ALL PROJECTS
+
+### Similar projects
+
+#### RATA Solar
+
+#### Kalkulatori
+
+#### KoBags Group
+
+### Have a similar project?
+
+Tell us about your idea and we’ll work out the first step together.
+
+<https://ariongj.github.io/ITD2027/project/rata-solar-en.html>
+
+Solar energy
+
+## RATA Solar
+
+Website & calculation tool
+
+### Overview
+
+A solar energy website connecting system information, equipment and completed installations with an indicative calculator and quotation enquiries.
+
+### Goal
+
+A technical offer has to make sense to visitors without specialist knowledge. The aim is to help them compare solutions and prepare a request that fits their building.
+
+### Solution
+
+The site separates on-grid, hybrid and off-grid systems, presents completed installations and explains how panels, inverter, battery and building fit together. The calculator turns consumption into a starting point for the conversation with the team.
+
+### What it includes
+
+Visual direction: Solar photography, dark contrast with yellow, and explanatory diagrams.
+
+### Views of the project
+
+ALL PROJECTS
+
+### Similar projects
+
+#### verkaufeimmobilie.de
+
+#### KoBags Group
+
+#### Kalkulatori
+
+### Have a similar project?
+
+Tell us about your idea and we’ll work out the first step together.
+
+<https://ariongj.github.io/ITD2027/project/kobags-group-en.html>
+
+B2B manufacturing & packaging
+
+## KoBags Group
+
+B2B website & catalogue
+
+### Overview
+
+A B2B website for custom non-woven bags, bringing product families, specifications and manufacturing information into a clear quotation journey.
+
+### Goal
+
+Buyers need to understand the product before discussing an order: material, size, printing and use. An enquiry should start with structured information, not just a general message.
+
+### Solution
+
+The catalogue separates the product families and shows dimensions, fabric weight and printing options. Content on manufacturing, responsibility and company documents completes the commercial presentation in Albanian and English.
+
+### What it includes
+
+Visual direction: Production and product imagery with a clean industrial identity.
+
+### Views of the project
+
+ALL PROJECTS
+
+### Similar projects
+
+#### Paketoje
+
+#### RATA Solar
+
+#### Optika Miftari
+
+### Have a similar project?
+
+Tell us about your idea and we’ll work out the first step together.
+
+<https://ariongj.github.io/ITD2027/project/paketoje-en.html>
+
+Food & beverage packaging
+
+## Paketoje
+
+E-commerce interface
+
+### Overview
+
+An e-commerce interface for food and beverage packaging, combining a product catalogue, quantity selection, cart and custom branding enquiries.
+
+### Goal
+
+A business has to find the right product quickly: category, size, the matching lid and the quantity per pack or carton. Custom branding needs its own line of communication.
+
+### Solution
+
+The interface brings together product categories, search, favourites and a cart. Sections on logo printing, wholesale offers and samples make the difference between buying products and asking for a custom solution clear.
+
+### What it includes
+
+Visual direction: Vivid colours, product photography and a clear commercial layout.
+
+Demo project: orders and payments on this website are simulated.
+
+### Views of the project
+
+ALL PROJECTS
+
+### Similar projects
+
+#### KoBags Group
+
+#### Optika Miftari
+
+#### RATA Solar
+
+### Have a similar project?
+
+Tell us about your idea and we’ll work out the first step together.
+
+<https://ariongj.github.io/ITD2027/project/optika-miftari-en.html>
+
+Optician, laboratory & clinic
+
+## Optika Miftari
+
+Catalogue & optical services
+
+### Overview
+
+An optical website connecting eyewear collections, virtual try-on and lens information with laboratory services, clinical information and booking routes.
+
+### Goal
+
+An offer with several specialisations needs clear navigation: consumer products, lens information and professional partnerships should not share the same path.
+
+### Solution
+
+The platform gives the collections, the Optical Lab and the clinic their own entry points. Virtual try-on and Lens Focus enrich product exploration, while the contact and B2B partnership pages offer clear next steps.
+
+### What it includes
+
+Visual direction: Editorial photography, generous space and a restrained identity.
+
+### Views of the project
+
+ALL PROJECTS
+
+### Similar projects
+
+#### Paketoje
+
+#### Kalkulatori
+
+#### KoBags Group
+
+### Have a similar project?
+
+Tell us about your idea and we’ll work out the first step together.
+
+<https://ariongj.github.io/ITD2027/project/kalkulatori-en.html>
+
+Professional services & finance
+
+## Kalkulatori
+
+Website & salary calculator
+
+### Overview
+
+A professional services website for accounting, business registration and public procurement, supported by articles, consultation enquiries and a salary calculator.
+
+### Goal
+
+Visitors should understand which service they need and how to contact the team without getting lost in professional terms. The aim is an organised presentation and an enquiry that starts with the right context.
+
+### Solution
+
+The site is built around three service pillars and their explanatory pages. The form separates location and the requested service; articles, the partner network and the salary calculator give visitors further ways in.
+
+### What it includes
+
+Visual direction: A blue and green identity, clear illustrations and a professional hierarchy.
+
+### Views of the project
+
+ALL PROJECTS
+
+### Similar projects
+
+#### verkaufeimmobilie.de
+
+#### RATA Solar
+
+#### Optika Miftari
+
+### Have a similar project?
+
+Tell us about your idea and we’ll work out the first step together.
+
+<https://ariongj.github.io/ITD2027/articles-en.html>
+
+## Articles
+
+Practical guides to AI automation, marketing, creative work and brand identity.
+
+### AI automation
+
+#### How to route requests from a shared inbox
+
+A quote request, an invoice and a complaint can all arrive with “Hello” as their subject. Routing starts with the action the sender needs someone to take.
+
+#### Turn a quote request into a usable brief
+
+“We need 500 bags by the weekend” gives you a quantity and a deadline. Dimensions, material and delivery destination still determine what the team can quote.
+
+#### How to check an invoice read by AI
+
+A PDF can contain several correct amounts: subtotal, tax and amount due. Extraction goes wrong when the right number lands in the wrong field.
+
+#### What a colleague needs when taking over an AI conversation
+
+A customer says for the third time that the wrong item arrived. If the colleague taking over must ask for the order number again, the handover has lost its most useful detail.
+
+#### Deciding whether an automation pilot deserves a rollout
+
+A quick demo shows that a workflow can run. The rollout decision depends on how much work is left for the team after it runs.
+
+### Marketing
+
+#### Carry the promise of an ad onto its landing page
+
+Someone who taps “See material samples” expects samples. A company introduction makes that person start the search all over again.
+
+#### Name campaign links so the report makes sense
+
+If one newsletter appears as both “newsletter” and “email-list”, a report can split a single source across two rows.
+
+#### Read lead quality alongside the cost per enquiry
+
+Two ads can deliver the same number of forms. The difference often becomes visible only when sales reads the requests.
+
+#### Build an editorial calendar from sales questions
+
+“Can I order a single sample?” is a more useful starting point for a buyer than another post about a company's commitment to quality.
+
+#### Test an offer without changing everything at once
+
+When price, photography and audience all change together, a rise in enquiries is difficult to explain.
+
+### Creative work
+
+#### Write a creative brief a designer can act on
+
+A shop asks for a “modern” poster. One designer pictures large type, another imagines minimal photography. Neither knows what the passer-by should do.
+
+#### Storyboard a fifteen-second product film before shooting
+
+A short film about a bag can demonstrate more than a spoken list of features. First choose one thing the viewer should be able to see for themselves.
+
+#### Photograph texture on a white product
+
+On a white background the folds and edges of a white carton can disappear. A thin line of shadow often makes the shape readable again.
+
+#### Recompose a landscape design for a vertical screen
+
+A centre crop can cut a hand away from the object it is pointing to. A vertical placement needs its own composition.
+
+#### Give feedback that moves a creative concept forward
+
+“Make it stronger” might mean more contrast, a clearer headline or a different photograph. The designer needs to know where the message gets lost.
+
+### Branding
+
+#### Give a brand position something concrete to stand on
+
+“Trusted partner” could sit on almost any company's homepage. A buyer needs to understand which problem makes this supplier worth choosing.
+
+#### Define a brand voice through three real replies
+
+A list of adjectives such as “friendly” and “professional” rarely tells a new colleague how to answer a disappointed customer.
+
+#### Test a logo where people will actually see it
+
+A logo that works on a presentation slide can lose its detail on a stamp, a phone icon or a narrow label.
+
+#### Keep a brand recognisable across three languages
+
+A label that fits an Albanian button may take two lines in German. Cutting words to fit can remove exactly the clue a buyer needs.
+
+#### Roll out a new identity along the customer journey
+
+Publishing a new homepage logo is one moment in a customer's experience. A quotation sent the same afternoon might still carry the previous name.
+
+<https://ariongj.github.io/ITD2027/article-inbox-triage-en.html>
+
+## How to route requests from a shared inbox
+
+A quote request, an invoice and a complaint can all arrive with “Hello” as their subject. Routing starts with the action the sender needs someone to take.
+
+Take a week of anonymised messages and ask two colleagues to assign the next action independently. Where one picks sales and the other picks support, write down the rule that would settle it. A price question from someone with an open order, for example, may belong to the person already handling that order.
+
+Run the AI classifier silently for a few days. Compare its suggestions with staff decisions and count incorrect handoffs. Keep messages with two requests or no clear owner visible to the team. Switch on automatic assignment only for categories where people agree on who should act.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-quote-intake-en.html>
+
+## Turn a quote request into a usable brief
+
+“We need 500 bags by the weekend” gives you a quantity and a deadline. Dimensions, material and delivery destination still determine what the team can quote.
+
+Extract the email into fields and keep the original phrase alongside each value. Preserve “the weekend” until the customer gives a date. An empty field tells the salesperson what to ask next. A plausible guess can travel unnoticed into the quote.
+
+Have the system prepare a draft with the known details and one short question covering the gap. Pull prices from the approved price list and delivery commitments from actual capacity. During a trial, count how often a second clarification email is needed. Repeat questions are good candidates for the enquiry form.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-invoice-extraction-en.html>
+
+## How to check an invoice read by AI
+
+A PDF can contain several correct amounts: subtotal, tax and amount due. Extraction goes wrong when the right number lands in the wrong field.
+
+Test an ordinary invoice and one with a discount or credit note for each supplier. Check the currency, document number and final amount against the original. If the line items and documented rounding do not explain the total, send the invoice to a reviewer with the reason for the exception.
+
+Keep a link to the source file and check for duplicates using supplier and invoice number together. A resent invoice should reopen the same record. Reading the document can prepare a bookkeeping entry; approving a payment is a separate action with its own owner.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-human-handover-en.html>
+
+## What a colleague needs when taking over an AI conversation
+
+A customer says for the third time that the wrong item arrived. If the colleague taking over must ask for the order number again, the handover has lost its most useful detail.
+
+Prepare a short note with the request, verified facts, promises already made and the outstanding question. Link the original message to the order reference. Make it clear which statements came from the customer and which have been checked against the order system.
+
+Pause automatic replies as soon as a person takes ownership. Test with two messages arriving close together, then open the conversation on a colleague’s phone. The same owner should be visible, and the colleague should know the next action without reading the entire exchange.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-automation-pilot-en.html>
+
+## Deciding whether an automation pilot deserves a rollout
+
+A quick demo shows that a workflow can run. The rollout decision depends on how much work is left for the team after it runs.
+
+Choose one process and measure a week of the current workflow. For each case, separate active time, waiting and corrections. During the pilot include time spent reading drafts, resolving errors and maintaining the system. Ten minutes saved on drafting can easily disappear during review.
+
+Agree beforehand who can pause the pilot and how queued work returns to the team. Compare cases of similar difficulty at the end. If routine requests account for the improvement, roll out that category first and keep exceptions on their existing path.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-landing-page-promise-en.html>
+
+## Carry the promise of an ad onto its landing page
+
+Someone who taps “See material samples” expects samples. A company introduction makes that person start the search all over again.
+
+Place the ad beside the first phone screen of its destination. Underline the promised item, conditions and action in both. For a packaging catalogue, show the swatches, sizes and sample request before the factory story. Give the button the same name a buyer would use when asking for that item.
+
+Hand the phone to a colleague who has never seen the campaign. After the click, ask what they can get and how. If they have to ask where the catalogue went, change the order of the page before increasing the ad budget.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-campaign-links-en.html>
+
+## Name campaign links so the report makes sense
+
+If one newsletter appears as both “newsletter” and “email-list”, a report can split a single source across two rows.
+
+Keep a sheet with the destination, source, channel type and campaign name. A December mailing might use utm_source=customer_newsletter, utm_medium=email and utm_campaign=winter_samples. Distinguish the two buttons within the email using utm_content. Keep customer names and email addresses out of these fields.
+
+Open the finished link on a phone, follow any redirects and check that the promised offer appears. Keep the approved link in the sheet. When a colleague prepares the next mailing, they can reuse the naming convention and compare two campaigns without first cleaning the report.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-lead-quality-en.html>
+
+## Read lead quality alongside the cost per enquiry
+
+Two ads can deliver the same number of forms. The difference often becomes visible only when sales reads the requests.
+
+Agree on qualification criteria before launch. For a packaging supplier these might include product type, approximate quantity and delivery market. Count duplicates, out-of-scope requests and people still awaiting a reply separately. One unanswered call gives you very little evidence about whether an enquiry fits.
+
+Compare spend per qualified enquiry after giving both groups the same follow-up window. Read a few mismatches, too. A line that suggests individual gift wrapping when the business sells wholesale boxes can explain poor fit and point directly to the wording that needs to change.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-editorial-calendar-en.html>
+
+## Build an editorial calendar from sales questions
+
+“Can I order a single sample?” is a more useful starting point for a buyer than another post about a company's commitment to quality.
+
+Collect recurring questions from the week, remove personal details and group them by the decision the buyer faces. A question about materials could become a comparison video. Production lead times might need a worked order example showing which choices affect the delivery date.
+
+Give each topic an owner who checks the answer and a date for revisiting it. Ask sales which article they actually sent during a conversation. That small piece of feedback helps distinguish material customers use from topics that merely fill the calendar.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-offer-experiment-en.html>
+
+## Test an offer without changing everything at once
+
+When price, photography and audience all change together, a rise in enquiries is difficult to explain.
+
+Write down one question. For instance, does offering a sample before a wholesale quotation help a buyer take the next step? Prepare two versions using the same photograph, description and audience. Change the offered next step and decide in advance what a useful enquiry looks like.
+
+Give both groups the same time to respond. If there are only a handful of cases, keep the result as an early signal. Record what you learned, how much extra work the sample requests created and which question is worth testing next.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-creative-brief-en.html>
+
+## Write a creative brief a designer can act on
+
+A shop asks for a “modern” poster. One designer pictures large type, another imagines minimal photography. Neither knows what the passer-by should do.
+
+Start with where the poster will appear, the viewing distance and the action you want. At a trade fair you might need visitors to recognise the material from the aisle and find the table where they can touch it. Supply dimensions, approved photography and the words that must stay legible.
+
+Use that same scene when reviewing the sketch. Print it to scale and step back. If the material is hard to identify, everyone now has a concrete reason to revisit the composition.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-short-film-en.html>
+
+## Storyboard a fifteen-second product film before shooting
+
+A short film about a bag can demonstrate more than a spoken list of features. First choose one thing the viewer should be able to see for themselves.
+
+To show how a box bag opens, sketch three frames. The first shows its closed silhouette. In the second, a hand lifts the lid in profile. In the third, an item goes inside to establish scale. Beside each frame, mark what must remain inside the vertical crop.
+
+Shoot the rehearsal on a phone and watch it muted. If the opening looks like a jump cut, hold the movement longer before booking the final shoot. Leave enough time to read the product name.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-material-photography-en.html>
+
+## Photograph texture on a white product
+
+On a white background the folds and edges of a white carton can disappear. A thin line of shadow often makes the shape readable again.
+
+Fix the camera position and move only the light. Try frontal light, then side light. Place a dark card just outside the frame beside the disappearing edge. Compare the surface relief, paper colour and outline against the physical sample before choosing a setup.
+
+Select a full view and a detail of the same item. Review both at the size of a catalogue card on a phone. If the texture is visible only when zoomed in, adjust the angle or include the detail shot alongside the main image.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-vertical-crop-en.html>
+
+## Recompose a landscape design for a vertical screen
+
+A centre crop can cut a hand away from the object it is pointing to. A vertical placement needs its own composition.
+
+List the three elements that must survive on a small screen, such as a face, the product and its price. Place them in the order the viewer should read them. If the original photograph has no room, use another frame from the same shoot and give the words a quiet area of their own.
+
+Preview the result inside the actual publishing interface. Captions, buttons and the account name can cover parts of the frame. Check the opening image and the moment the call to action appears.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-design-feedback-en.html>
+
+## Give feedback that moves a creative concept forward
+
+“Make it stronger” might mean more contrast, a clearer headline or a different photograph. The designer needs to know where the message gets lost.
+
+During a review, ask each person to write down what they saw first and what they thought was on offer. Compare the answers with the brief. If everyone remembers the model but few recall the product, discuss their relationship in the composition.
+
+Separate factual corrections from matters of judgement. An incorrect price has a direct fix. For an unclear hierarchy, ask for two possible solutions and agree who will choose. The next round then begins with a question the designer can actually answer.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-brand-positioning-en.html>
+
+## Give a brand position something concrete to stand on
+
+“Trusted partner” could sit on almost any company's homepage. A buyer needs to understand which problem makes this supplier worth choosing.
+
+Take a real purchase decision. A restaurant ordering packaging might care most about whether a lid stays closed during delivery. Write a sentence connecting that situation to the offer. Then find the evidence you can show, such as a physical sample or a demonstration with its conditions stated.
+
+Read the sentence to someone in sales. If they cannot name a situation where the claim holds and one where it has limits, narrow the wording. A precise promise is easier for the whole team to keep.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-brand-voice-en.html>
+
+## Define a brand voice through three real replies
+
+A list of adjectives such as “friendly” and “professional” rarely tells a new colleague how to answer a disappointed customer.
+
+Choose a price question, a delay and a thank-you. Write one example reply for each. For the delay, start with what is known, explain the next action and say when another update will come. Leave out delivery promises that the team cannot yet verify.
+
+Read the replies aloud. Underline phrases staff would use naturally and replace passages that sound like a general announcement. Three annotated examples give a new colleague something they can use during a real conversation.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-logo-tests-en.html>
+
+## Test a logo where people will actually see it
+
+A logo that works on a presentation slide can lose its detail on a stamp, a phone icon or a narrow label.
+
+Take three real applications from the business. Render the logo at phone-icon size, print it at label width and try a single colour on the packaging material. Look at counters in the letters, fine strokes and how easily the name can be read. Ask the supplier for a physical proof before production.
+
+If a small mark needs fewer details, keep it as a named variant. Put its filename and intended use beside the approved example. The next person can select the correct artwork without rebuilding the logo themselves.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-multilingual-brand-en.html>
+
+## Keep a brand recognisable across three languages
+
+A label that fits an Albanian button may take two lines in German. Cutting words to fit can remove exactly the clue a buyer needs.
+
+List product names that stay fixed and expressions that should be translated by meaning. For “Request a sample”, every translator needs to know the customer is asking for a physical item to be sent. Provide the screen where the words will appear, alongside the source text.
+
+Review all three versions on a phone, including the confirmation after the click. Ask a speaker of each language to describe what they expect to happen. Their answers should point to the same practical next step even when the sentences have different lengths.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/article-brand-rollout-en.html>
+
+## Roll out a new identity along the customer journey
+
+Publishing a new homepage logo is one moment in a customer's experience. A quotation sent the same afternoon might still carry the previous name.
+
+Follow an order from advertisement to invoice. Record every item the customer sees, who controls it and how long replacement takes. Separate files that can change immediately from printed stock that needs a planned transition.
+
+Place a test order and open each message and document as a customer would. If the email signature and quotation show two different identities, assign an owner and a deadline. Finish the inventory by recording when someone actually saw each new version in use.
+
+### More on this topic
+
+<https://ariongj.github.io/ITD2027/privacy-en.html>
+
+IT DEPARTMENT
+
+## Privacy policy
+
+How we use and protect your data when you visit itdks.tech and contact us.
+
+Updated 21 October 2026
+
+### On this page
+
+### Who we are
+
+The controller of the data for this website is:
+
+IT Department, based in Prishtina, Kosovo · info@itdks.tech · +383 49 573 570
+
+This policy applies to itdks.tech and to the enquiries you send us through it. The legal framework is Law No. 06/L-082 on the Protection of Personal Data.
+
+### Data, purposes and retention
+
+We process only the data needed for each purpose. For each flow:
+
+#### Enquiry form
+
+#### Draft in your browser
+
+#### Email, phone and WhatsApp
+
+#### Booking a meeting
+
+#### Technical server data
+
+#### Map and fonts
+
+In this version of the site Google Analytics is not active and no measurement cookies are set.
+
+Please do not send passwords or sensitive data, such as health information, through the form or messages.
+
+### External services
+
+For some functions we use external providers. Each receives only the data its service needs and has its own privacy policy:
+
+The social networks at the bottom of the page open only when you click them. Some of these providers process data outside Kosovo, including in the European Union and the United States, under their own terms and safeguards.
+
+### Your rights
+
+Under Law No. 06/L-082 you can request access to your data, its correction or deletion, restriction of processing and, where applicable, data portability, and you can object to processing based on legitimate interest.
+
+To exercise these rights, write to info@itdks.tech. If you believe your rights have been infringed, you can lodge a complaint with the Information and Privacy Agency (AIP).
+
+### Cookies and measurement
+
+This version of the site sets no measurement cookies.
+
+Calendly and Google Maps may set their own cookies only when you open them.
+
+### Contact and changes
+
+Privacy questions: info@itdks.tech or +383 49 573 570. When we change this policy, we publish the new version on this page with its update date.
+
+## Deutsch
+
+<https://ariongj.github.io/ITD2027/itd-labs-de.html>
+
+ITD LABS / UNSERE PRODUKTE
+
+## Ideen, aus denen Produkte werden.
+
+Produkte von IT Department, die Kommunikation, Informationen und die Arbeit Ihres Teams verbinden.
+
+EIN TEAM / DREI PRODUKTE
+
+### Unsere Produkte
+
+Plattform, Kommunikation und Sprachassistent. Finden Sie das Produkt, das zu Ihrer Arbeitsweise passt.
+
+PLATTFORM
+
+#### Kraken OS
+
+Kunden, Projekte und Finanzen auf einer gemeinsamen Arbeitsplattform.
+
+KOMMUNIKATION
+
+#### Kraken Assistant
+
+Gespräche und Kanäle Ihres Teams in einem gemeinsamen Posteingang, mit KI-Unterstützung.
+
+ASSISTENT
+
+#### AURA
+
+Ein Sprachassistent für Anfragen, Aufgaben und Termine, abgestimmt auf Ihre Arbeitsweise.
+
+Ansichten aus der Produktpräsentation. Verfügbare Module und Kanäle hängen von Konfiguration, Berechtigungen und freigegebenen Integrationen ab.
+
+AURA / ITD LABS
+
+### Ausgesprochen. In die Wege geleitet.
+
+AURA ist ein Sprachassistent, der Anfragen, Aufgaben und Termine in einem Arbeitsablauf organisiert.
+
+Vorschau. Ein öffentlicher Link wird ergänzt, sobald er verfügbar ist.
+
+Say it.Consider it handled.Consider it handled.Consider it handled.
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/kraken-communications-de.html>
+
+ITD LABS / KRAKEN ASSISTANT
+
+## Jedes Gespräch. Ein Posteingang.
+
+Bündeln Sie Ihre Kommunikationskanäle in einem gemeinsamen Posteingang. KI unterstützt bei Entwürfen; Ihr Team kontrolliert Antworten und nächste Schritte.
+
+Kraken Assistant öffnen (öffnet in einem neuen Tab)
+
+KRAKEN ASSISTANT
+
+### Die Gespräche Ihres Teams an einem Ort.
+
+### Gemeinsamer Posteingang
+
+Website-Chat, Instagram und Messenger in einem Ablauf, mit den für Ihre Demo verbundenen Kanälen.
+
+### Übergabe an das Team
+
+KI und Team nutzen denselben Verlauf. Zuständigkeit, Freigaben und Übergabepunkte werden festgelegt.
+
+### Kontakte und Angebote
+
+Kontakte, Nachverfolgung und Angebote bleiben direkt beim Gespräch – der Kontext bleibt erhalten.
+
+Ansichten aus der Produktpräsentation. Verfügbare Module und Kanäle hängen von Konfiguration, Berechtigungen und freigegebenen Integrationen ab.
+
+<https://ariongj.github.io/ITD2027/aura-de.html>
+
+ITD LABS / AURA
+
+## Ausgesprochen. In die Wege geleitet.
+
+AURA ist ein Sprachassistent, der Anfragen, Aufgaben und Termine in einem Arbeitsablauf organisiert.
+
+Say it. Consider it handled.
+
+AURA
+
+### Von der Anfrage zur Umsetzung.
+
+#### Per Sprachbefehl
+
+Sie sprechen die Anfrage aus, so wie Sie es jemandem aus dem Team sagen würden.
+
+#### Aufgaben
+
+Anfragen werden zu konkreten Aufgaben.
+
+#### Termine
+
+Von der Anfrage zur Terminplanung.
+
+Produktvorschau.
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/web-software-de.html>
+
+Websites & Software
+
+## Eine Website für Kunden. Ein System für Ihr Team.
+
+Wir entwickeln Websites und Software passend zu Ihrem Angebot, Ihren Kunden und Ihren Abläufen, von der ersten Struktur bis zur Übergabe und Wartung.
+
+### Websites, die Ihr Angebot erklären
+
+Klare Struktur, Inhalte in den Projektsprachen, eine durchdachte mobile Nutzung und ein direkter Kontaktweg.
+
+### Software für Ihre Abläufe
+
+Portale, Anwendungen und Werkzeuge verbinden Anfragen, Aufgaben, Dokumente und Teamrollen.
+
+### Übergabe und Betreuung
+
+Prüfung der zentralen Abläufe, Anleitung für Ihr Team und ein im Angebot festgelegter Wartungsplan.
+
+ITD THEMES
+
+### Finden Sie eine Vorlage für Ihr Unternehmen.
+
+Wählen Sie einen Ausgangspunkt aus unserer Kollektion. Wir passen Design, Inhalte und Funktionen an Ihr Projekt an.
+
+220 Vorlagen · 20 Branchen · Anpassung an Ihr Projekt
+
+FÜR WEN
+
+### Vom tatsächlichen Bedarf ausgehen.
+
+Für Unternehmen, die online klarer auftreten möchten oder deren Abläufe über Tabellen, E-Mails und voneinander getrennte Systeme hinausgewachsen sind.
+
+SO ARBEITEN WIR
+
+Vor der Entwicklung stimmen wir Inhalte, Sprachen, Funktionen, Zuständigkeiten und Termine ab. Integrationen und Wartung richten sich nach dem vereinbarten Umfang. Zur Übergabe gehören eine Erklärung der Lösung sowie Prüfungen auf Mobilgeräten und Desktop.
+
+SO ARBEITEN WIR
+
+### Klar, vom ersten Gespräch an.
+
+ANALYSE
+
+#### Verstehen
+
+Wir beginnen mit den Hindernissen in Ihrem Arbeitsalltag.
+
+PLANUNG
+
+#### Planen
+
+Wir legen Umfang, Zeitplan und Zuständigkeiten fest.
+
+UMSETZUNG
+
+#### Umsetzen
+
+Wir entwickeln, testen und übergeben die Lösung an Ihr Team.
+
+WEITERENTWICKLUNG
+
+#### Verbessern
+
+Wir sammeln Rückmeldungen, lernen daraus und entwickeln die Lösung weiter.
+
+BEISPIELSZENARIO
+
+### Von der Anfrage zum nächsten Schritt.
+
+Beispielszenario: Ein Portal verbindet Anfragen, Dokumente und Freigaben. Mitarbeitende sehen den nächsten Schritt und die zuständige Person. Dies ist ein Demonstrationsszenario, kein belegtes Kundenergebnis.
+
+PRISHTINA → DEUTSCHLAND
+
+### Zusammenarbeit mit klarer Übergabe.
+
+Unser Team sitzt in Prishtina, Kosovo. Für Ihr Projekt vereinbaren wir Kommunikationssprache, Ansprechperson, Besprechungen und schriftliche Meilensteine. Zugänge, Dokumentation, Übergabe und der Umfang des anschließenden Supports werden vorab festgelegt. So ist klar, wer wofür verantwortlich ist.
+
+PROJEKTE
+
+### Realisierte Projekte
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/ai-automation-de.html>
+
+KI-Automatisierung
+
+## Weniger Routine. Mehr Kontrolle.
+
+KI-Automatisierung für Anfragen, Dokumente und Folgeaufgaben. Wir wählen einen klaren Ablauf, testen ihn mit Ihrem Team und legen vor dem Einsatz seine Grenzen fest.
+
+### Kundenanfragen
+
+Anfragen einordnen und Antworten aus freigegebenen Quellen vorbereiten. Ihr Team kontrolliert den Versand.
+
+### Dokumente und Berichte
+
+Informationen extrahieren und zusammenfassen. Das Original bleibt zur Prüfung beim Ergebnis.
+
+### Nachverfolgung
+
+Aufgaben und Erinnerungen vorbereiten. Änderungen mit Auswirkungen durchlaufen die vereinbarte Freigabe.
+
+FÜR WEN
+
+### Vom tatsächlichen Bedarf ausgehen.
+
+Für Teams, die dieselben Schritte in E-Mail, CRM, Tabellen oder Dokumenten wiederholen und ihren Aufwand reduzieren möchten, ohne die Kontrolle abzugeben.
+
+SO ARBEITEN WIR
+
+Quellen, Zugänge und Freigaben werden je Projekt festgelegt. CRM-, E-Mail- und weitere Anbindungen benötigen entsprechende Berechtigungen. Wir beginnen mit einem kontrollierten Pilotprojekt und testen auch falsche Antworten, fehlende Daten und die Übergabe an Menschen.
+
+SO ARBEITEN WIR
+
+### Klar, vom ersten Gespräch an.
+
+ANALYSE
+
+#### Verstehen
+
+Wir beginnen mit den Hindernissen in Ihrem Arbeitsalltag.
+
+PLANUNG
+
+#### Planen
+
+Wir legen Umfang, Zeitplan und Zuständigkeiten fest.
+
+UMSETZUNG
+
+#### Umsetzen
+
+Wir entwickeln, testen und übergeben die Lösung an Ihr Team.
+
+WEITERENTWICKLUNG
+
+#### Verbessern
+
+Wir sammeln Rückmeldungen, lernen daraus und entwickeln die Lösung weiter.
+
+BEISPIELSZENARIO
+
+### Von der Anfrage zum nächsten Schritt.
+
+Beispielszenario: Eine Anfrage trifft über das Formular ein. Der Agent schlägt eine Kategorie vor und entwirft eine Antwort aus freigegebenen Dokumenten. Eine Person prüft und genehmigt sie vor dem Versand. Ohne eindeutige Quelle übernimmt das Team.
+
+PRISHTINA → DEUTSCHLAND
+
+### Zusammenarbeit mit klarer Übergabe.
+
+Unser Team sitzt in Prishtina, Kosovo. Für Ihr Projekt vereinbaren wir Kommunikationssprache, Ansprechperson, Besprechungen und schriftliche Meilensteine. Zugänge, Dokumentation, Übergabe und der Umfang des anschließenden Supports werden vorab festgelegt. So ist klar, wer wofür verantwortlich ist.
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/index-de.html>
+
+WEB / SOFTWARE / AI / IT
+
+## Technologie, die Ihre Arbeit erleichtert.
+
+Websites, Software und KI-Automatisierung, abgestimmt auf Ihr Unternehmen und die Arbeitsweise Ihres Teams.
+
+Web & Software
+
+ZWEI AUSGANGSPUNKTE
+
+### Was bringt Ihr Unternehmen weiter?
+
+### Websites & Software
+
+Eine Website, die Ihr Angebot erklärt. Software, die Ihre Abläufe verbindet.
+
+### KI-Automatisierung
+
+Von der Anfrage bis zur Nachverfolgung – mit klaren Regeln und menschlicher Kontrolle.
+
+Leistungen
+
+### Vier Bereiche. Ein Team, das sie verbindet.
+
+#### Web & Software
+
+Auftritt und Abläufe.
+
+#### IT & Sicherheit
+
+Systeme, die tragen.
+
+#### KI-Agenten
+
+Leichtere Routinen.
+
+#### Kreativ
+
+Eine klare Marke.
+
+ITD THEMES
+
+### Ihre Website beginnt mit einer Idee.
+
+Entdecken Sie 220 Website-Vorlagen für 20 Branchen. Wählen Sie eine Richtung, die wir an Ihr Unternehmen anpassen.
+
+220 Vorlagen · 20 Branchen
+
+Weitere Ideen beim Scrollen entdecken
+
+ITD THEMES
+
+#### Eine Richtung für jedes Unternehmen.
+
+Demo-Vorlagen, individuell an Ihr Unternehmen anpassbar.
+
+AUS DEM STUDIO
+
+### Ein Einblick in unsere Arbeit.
+
+Entdecken Sie ausgewählte Websites und Lösungen, die wir umgesetzt haben.
+
+#### verkaufeimmobilie.de
+
+#### RATA Solar
+
+#### KoBags Group
+
+Partner
+
+### Menschen und Plattformen, mit denen wir Lösungen entwickeln.
+
+Partner und Technologien, die unsere Arbeit unterstützen.
+
+#### Cisco
+
+Netzwerke und Infrastruktur.
+
+#### Hostinger
+
+Hosting und Online-Präsenz.
+
+#### MikroTik
+
+Netzwerkgeräte und -lösungen.
+
+#### Adobe
+
+Design und Kreativität.
+
+#### KoBags Group
+
+Produktion und Personalisierung.
+
+#### Paysera
+
+Zahlungen und Integrationen.
+
+#### Optika Miftari
+
+Optik, Labor und Klinik.
+
+#### Raiffeisen Bank
+
+Banklösungen für Unternehmen.
+
+#### Human+
+
+Diagnosezentrum.
+
+IT SUPPORT
+
+### Monatlicher IT-Support
+
+Das endgültige Angebot und der Leistungsumfang werden nach der Bedarfsanalyse bestätigt.
+
+Starter
+
+#### Basis-IT-Support
+
+€99/ Monat
+
+Business
+
+#### Vollständige operative Betreuung
+
+€299/ Monat
+
+Enterprise
+
+#### Dedizierte Infrastruktur
+
+€779/ Monat
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/services-de.html>
+
+Leistungen
+
+## Was können wir für Sie verbessern?
+
+Wählen Sie den passenden Bereich. Wir klären Ihren Bedarf und schlagen eine Lösung mit festgelegtem Umfang, Zeitplan und Verantwortlichkeiten vor.
+
+ZWEI AUSGANGSPUNKTE
+
+### Was bringt Ihr Unternehmen weiter?
+
+### Websites & Software
+
+Eine Website, die Ihr Angebot erklärt. Software, die Ihre Abläufe verbindet.
+
+### KI-Automatisierung
+
+Von der Anfrage bis zur Nachverfolgung – mit klaren Regeln und menschlicher Kontrolle.
+
+### Web & Software
+
+Websites und digitale Werkzeuge, die Kunden, Dokumente und die Arbeit Ihres Teams verbinden.
+
+#### Webdesign & Webentwicklung
+
+Websites für Unternehmen in Prishtina und Kosovo: Firmenprofile, Leistungsseiten und Landingpages. Design für Mobilgeräte und Desktop, technisches SEO und Kontaktformulare.
+
+Ergebnis: klare Struktur, gut lesbare Inhalte und ein einfacher Weg zur Kontaktaufnahme.
+
+#### Verwaltungssoftware & Geschäftssysteme
+
+Systeme für Kunden, Aufträge, Buchungen, Lagerbestand und Berichte. Verwaltungspanels mit Rollen und Berechtigungen, automatisierten Abläufen und Schnittstellen zu Ihren Geschäftstools.
+
+Ergebnis: Anfragen, Dokumente und Zuständigkeiten in einem gemeinsamen Arbeitsablauf.
+
+#### Applikationen (Mobile & Web)
+
+Applikationen, die Mitarbeitende oder Kunden einfach nutzen können, ohne unnötige Komplexität.
+
+Ergebnis: Funktionen, die sich an Ihren Geschäftsprozessen und Nutzern orientieren.
+
+### IT & Sicherheit
+
+Technischer Support, gepflegte Systeme und Sicherheitsmaßnahmen passend zu Ihrem Unternehmen.
+
+#### IT-Support & externe IT-Abteilung
+
+IT-Support für Unternehmen in Prishtina und Kosovo: Netzwerke, Geräte, E-Mail, Server, Benutzer und Zugriffe, mit Wartung, Backups und Dokumentation.
+
+Ergebnis: eine Anlaufstelle für Geräte, Nutzer und die Wartung Ihrer Systeme.
+
+#### Cybersicherheit
+
+Sicherheitsmaßnahmen für Zugriffe, Geräte, Netzwerke, E-Mail und Daten: Firewalls, Berechtigungen, Malware-Schutz und Wiederherstellungsplanung.
+
+Ergebnis: Maßnahmen zum Schutz von Zugängen, Daten und der Betriebsfähigkeit.
+
+#### IT-Audit & Verbesserungsplan
+
+Bewertung von IT-Infrastruktur, Konfigurationen, Sicherheit und Backups. Sie erhalten einen Bericht mit Risiken, Prioritäten und konkreten Verbesserungsschritten.
+
+Ergebnis: ein Überblick über den aktuellen Stand und ein Verbesserungsplan mit klaren Prioritäten.
+
+### KI-Agenten
+
+Agenten für Anfragen, Dokumente und wiederkehrende Aufgaben, mit klaren Regeln und Freigaben durch Ihr Team.
+
+### Kreativ
+
+Visuelle Identität, Inhalte und Kampagnen, die Ihre Marke klar vermitteln.
+
+#### Branding & visuelle Identität
+
+Logos, Farben, Typografie und Geschäftsmaterialien für eine einheitliche Identität. Grafikdesign für Websites, Präsentationen, Print und Social Media.
+
+Ergebnis: eine einheitliche visuelle Identität über die Materialien und Kanäle Ihrer Marke hinweg.
+
+#### Digitales Marketing
+
+Digitales Marketing für Unternehmen im Kosovo: Kampagnen, Inhalte, Werbebotschaften und Performance-Berichte. Wir verbinden Kommunikation mit Ihrer Website und Kundenanfragen.
+
+Ergebnis: Inhalte und Kampagnen, abgestimmt auf Zielgruppen, Kanäle und Ziele.
+
+IT SUPPORT
+
+### Monatlicher IT-Support
+
+Das endgültige Angebot und der Leistungsumfang werden nach der Bedarfsanalyse bestätigt.
+
+Starter
+
+#### Basis-IT-Support
+
+€99/ Monat
+
+Business
+
+#### Vollständige operative Betreuung
+
+€299/ Monat
+
+Enterprise
+
+#### Dedizierte Infrastruktur
+
+€779/ Monat
+
+SO ARBEITEN WIR
+
+### Klar, vom ersten Gespräch an.
+
+ANALYSE
+
+#### Verstehen
+
+Wir beginnen mit den Hindernissen in Ihrem Arbeitsalltag.
+
+PLANUNG
+
+#### Planen
+
+Wir legen Umfang, Zeitplan und Zuständigkeiten fest.
+
+UMSETZUNG
+
+#### Umsetzen
+
+Wir entwickeln, testen und übergeben die Lösung an Ihr Team.
+
+WEITERENTWICKLUNG
+
+#### Verbessern
+
+Wir sammeln Rückmeldungen, lernen daraus und entwickeln die Lösung weiter.
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/projects-de.html>
+
+PROJEKTE / VERÖFFENTLICHTE ARBEITEN
+
+## Projekte, die wir umgesetzt haben.
+
+Eine Auswahl unserer Websites und Lösungen. Öffnen Sie das jeweilige Projekt, um es genauer anzusehen.
+
+### verkaufeimmobilie.de
+
+### RATA Solar
+
+### KoBags Group
+
+### Paketoje
+
+### Optika Miftari
+
+### Kalkulatori
+
+MÖGLICHKEITEN
+
+### Die passende Form für Ihre Arbeit.
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/partners-de.html>
+
+Partner
+
+## Partner, mit denen wir Lösungen entwickeln.
+
+Lernen Sie die Partner und Technologien kennen, mit denen wir arbeiten, von der Infrastruktur bis zu digitalen Diensten.
+
+PARTNER
+
+### Cisco
+
+Netzwerke und Infrastruktur.
+
+PARTNER
+
+### Hostinger
+
+Hosting und Online-Präsenz.
+
+PARTNER
+
+### MikroTik
+
+Netzwerkgeräte und -lösungen.
+
+PARTNER
+
+### Adobe
+
+Design und Kreativität.
+
+PARTNER
+
+### KoBags Group
+
+Produktion und Personalisierung.
+
+PARTNER
+
+### Paysera
+
+Zahlungen und Integrationen.
+
+PARTNER
+
+### Optika Miftari
+
+Optik, Labor und Klinik.
+
+PARTNER
+
+### Raiffeisen Bank
+
+Banklösungen für Unternehmen.
+
+PARTNER
+
+### Human+
+
+Diagnosezentrum.
+
+Die Nennung bedeutet keine Zertifizierung oder offiziellen Partnerstatus.
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/creative-de.html>
+
+IT DEPARTMENT / CREATIVE STUDIO
+
+## Ideen, die auffallen. Botschaften, die bleiben.
+
+Visuelle Identität, Inhalte und digitale Kampagnen, vom Konzept bis zu den Materialien, die Ihre Marke täglich nutzt.
+
+Visuelles Konzept · NEXUS / HYPERLINK
+
+AUS DEM STUDIO
+
+### Identitäten mit Charakter.
+
+Visuelles Konzept
+
+#### NEXUS
+
+Visuelles Konzept
+
+#### HYPERLINK
+
+Kreativ
+
+### Von der Idee zum fertigen Material.
+
+#### Branding & visuelle Identität
+
+Logo, Farben, Typografie, Nutzungsregeln und Kernmaterialien für die Marke.
+
+#### Social Media
+
+Posts, Storys, Reels, Redaktionsplan und konsistente Visuals für Social Channels.
+
+#### Animation & Motion
+
+Kurzvideos, Motion Graphics, Intros, Ads und animiertes Präsentationsmaterial.
+
+#### Digitales Marketing
+
+Kampagnen, Werbebotschaften, Landingpages und klare Performance-Messung.
+
+#### Foto- & Videoinhalte
+
+Konzept, visuelle Richtung und Platz für echte Inhalte aus dem Unternehmen.
+
+#### Werbematerial
+
+Poster, Präsentationen, Kataloge, Banner und Assets für Events oder Verkauf.
+
+#### Richtung
+
+#### Design
+
+#### Bewegung
+
+#### Veröffentlichen
+
+#### Messen
+
+### Eine Sprache. An jedem Kontaktpunkt.
+
+Ihre Identität verbindet Website, System und Kampagne. So wirkt Ihre Marke überall einheitlich.
+
+DER ERSTE SCHRITT
+
+### Erzählen Sie uns Ihre Idee.
+
+Ein kurzes Briefing ist ein guter Anfang.
+
+Beim Senden werden die Angaben Ihrer Anfrage über Formspree an IT Department übermittelt. Datenschutz
+
+<https://ariongj.github.io/ITD2027/ai-agents-de.html>
+
+IT DEPARTMENT / AI AGENTS
+
+## Wählen Sie die Aufgabe. Wir verbinden den Agenten.
+
+KI-Agenten für Anfragen, Support, Dokumente und Berichte, eingebunden in Ihre Abläufe, mit klaren Regeln und Kontrolle durch Ihr Team.
+
+Demo-Ansicht
+
+Demo-Ansicht: Der Agent nimmt die Anfrage auf, bearbeitet sie und gibt sie zur Freigabe weiter; die Aktion folgt nach menschlicher Prüfung.
+
+AI AGENTS
+
+### Jeder mit einer klaren Rolle.
+
+Telefonat
+
+Anfrage erfasst.
+
+Demo-Ansicht: Ari nimmt einen Anruf entgegen und erfasst die Anfrage für das Team.
+
+Ari
+
+#### Anfragen
+
+Beantwortet Anfragen, sammelt Details und bereitet die nächsten Schritte für Ihr Team vor.
+
+Nur für den Pilot genehmigte Quellen und Zugänge.
+
+Quellen, Zugänge und Aktionen werden je Projekt festgelegt. Der Versand von Antworten und Änderungen mit Auswirkungen folgen dem Freigabeprozess Ihres Teams.
+
+Daten
+
+Die Übersicht ist fertig.
+
+Demo-Ansicht: Dita tippt, ordnet die Daten und erstellt die Übersicht.
+
+Dita
+
+#### Daten
+
+Liest Tabellen, CRM-Daten und Dokumente und erstellt verständliche Zusammenfassungen für Ihr Team.
+
+Nur für den Pilot genehmigte Quellen und Zugänge.
+
+Quellen, Zugänge und Aktionen werden je Projekt festgelegt. Der Versand von Antworten und Änderungen mit Auswirkungen folgen dem Freigabeprozess Ihres Teams.
+
+Support
+
+Die Schritte sind gesendet.
+
+Demo-Ansicht: Nora liest die Nachricht des Kunden und sendet die Schritte.
+
+Nora
+
+#### Support
+
+Beantwortet häufige Fragen und leitet Fälle, die eine Entscheidung erfordern, an Ihr Team weiter.
+
+Nur für den Pilot genehmigte Quellen und Zugänge.
+
+Quellen, Zugänge und Aktionen werden je Projekt festgelegt. Der Versand von Antworten und Änderungen mit Auswirkungen folgen dem Freigabeprozess Ihres Teams.
+
+Aufgaben
+
+Bereit zur Freigabe.
+
+Demo-Ansicht: Leo ordnet die Aufgabe ein und gibt sie zur Freigabe weiter.
+
+Leo
+
+#### Ablauf
+
+Verfolgt Aufgaben, Fristen und Freigaben, damit die Arbeit organisiert bleibt.
+
+Nur für den Pilot genehmigte Quellen und Zugänge.
+
+Quellen, Zugänge und Aktionen werden je Projekt festgelegt. Der Versand von Antworten und Änderungen mit Auswirkungen folgen dem Freigabeprozess Ihres Teams.
+
+Dokumente
+
+Der Abschnitt ist gefunden.
+
+Demo-Ansicht: Mira durchsucht das Dokument und findet den passenden Abschnitt.
+
+Mira
+
+#### Wissen
+
+Macht Informationen aus Dokumenten und Abläufen für Ihr Team leichter zugänglich.
+
+Nur für den Pilot genehmigte Quellen und Zugänge.
+
+Quellen, Zugänge und Aktionen werden je Projekt festgelegt. Der Versand von Antworten und Änderungen mit Auswirkungen folgen dem Freigabeprozess Ihres Teams.
+
+Bericht
+
+Der Bericht ist erstellt.
+
+Demo-Ansicht: Fin berechnet die Zahlen und erstellt den Bericht.
+
+Fin
+
+#### Berichte
+
+Fasst Kennzahlen, Zahlungen und Projektstände in übersichtlichen Berichten zusammen.
+
+Nur für den Pilot genehmigte Quellen und Zugänge.
+
+Quellen, Zugänge und Aktionen werden je Projekt festgelegt. Der Versand von Antworten und Änderungen mit Auswirkungen folgen dem Freigabeprozess Ihres Teams.
+
+### Verbunden mit Ihren Abläufen.
+
+Integrationen werden je Projekt mit den erforderlichen Zugängen und Freigaben eingerichtet.
+
+#### Analyse
+
+#### Anwendungsfall
+
+#### Pilot
+
+#### Integration
+
+#### Monitoring
+
+### Ihr Team behält die Kontrolle.
+
+Wir definieren Datenquellen, Berechtigungen, Freigaben und Aktivitätsprotokolle. Wir beginnen mit einem kontrollierten Pilotprojekt.
+
+DER ERSTE SCHRITT
+
+### Welche Aufgabe können wir erleichtern?
+
+Wir wählen einen klaren Anwendungsfall und testen ihn mit Ihrem Team.
+
+Beim Senden werden die Angaben Ihrer Anfrage über Formspree an IT Department übermittelt. Datenschutz
+
+<https://ariongj.github.io/ITD2027/about-de.html>
+
+IT DEPARTMENT / Über uns
+
+## Ein Team an der Seite Ihres Unternehmens.
+
+Wir sind IT Department, ein Technologieteam in Prishtina. Wir verbinden Websites, Software, Kreativarbeit und IT-Support mit den Anforderungen Ihres Unternehmens.
+
+### Klarheit
+
+Wir erklären, was wir entwickeln, warum und was als Nächstes kommt.
+
+### Verantwortung
+
+Wir klären Zuständigkeit, Termine und die weitere Betreuung.
+
+### Zusammenarbeit
+
+Wir arbeiten mit Ihrem Team, nah am tatsächlichen Bedarf.
+
+### Klar, vom ersten Gespräch an.
+
+ANALYSE
+
+#### Verstehen
+
+Wir beginnen mit den Hindernissen in Ihrem Arbeitsalltag.
+
+PLANUNG
+
+#### Planen
+
+Wir legen Umfang, Zeitplan und Zuständigkeiten fest.
+
+UMSETZUNG
+
+#### Umsetzen
+
+Wir entwickeln, testen und übergeben die Lösung an Ihr Team.
+
+WEITERENTWICKLUNG
+
+#### Verbessern
+
+Wir sammeln Rückmeldungen, lernen daraus und entwickeln die Lösung weiter.
+
+IT DEPARTMENT
+
+### Für die Menschen hinter jedem Ablauf.
+
+Team, Kunden, Daten und tägliche Arbeit — als Teile eines Systems gedacht.
+
+FAQ
+
+### Häufige Fragen
+
+#### Zusammenarbeit
+
+#### Leistungen
+
+#### Ablauf
+
+#### Support
+
+Kontakt aufnehmen
+
+### Sprechen wir über Ihr Vorhaben.
+
+Erzählen Sie uns, was Sie verbessern möchten. Gemeinsam legen wir den ersten Schritt fest.
+
+<https://ariongj.github.io/ITD2027/contact-de.html>
+
+Kontakt
+
+## Sprechen wir über Ihr Projekt.
+
+Wählen Sie den passenden Weg. Alles Weitere klären wir gemeinsam.
+
+### 30-Minuten-Gespräch
+
+Wählen Sie einen passenden Termin.
+
+### WhatsApp
+
+Ein direktes Gespräch.
+
+### Schriftliche Anfrage
+
+Geben Sie uns etwas Kontext zu Ihrem Bedarf.
+
+### Erzählen Sie uns von Ihrem Projekt.
+
+Etwas Kontext hilft uns, an der richtigen Stelle zu beginnen.
+
+Beim Senden werden die Angaben Ihrer Anfrage über Formspree an IT Department übermittelt. Datenschutz
+
+### Lieber schriftlich?
+
+Kontaktieren Sie uns direkt per E-Mail oder Telefon.
+
+Prishtina, Kosovo / Montag–Freitag, 09:00–18:00
+
+### Sie finden uns in Prishtina.
+
+#### Prishtina, Kosovo
+
+Ungefähre Lage in Prishtina, Kosovo. Bitte kontaktieren Sie uns vor einem Besuch, um die Adresse zu bestätigen.
+
+<https://ariongj.github.io/ITD2027/krakenos-de.html>
+
+ITD LABS / KRAKEN OS
+
+## Viele Abläufe. Ein System.
+
+Verbinden Sie Kunden, Projekte und Finanzen auf einer Plattform, mit gemeinsamen Informationen und klaren Teamrollen.
+
+Offizielle Website: krakenos.cloud
+
+KRAKENOS
+
+### Ein System. Die Teile, die Sie brauchen.
+
+#### CRM & Vertrieb
+
+Vom ersten Kontakt zur Kundenbeziehung.
+
+#### Workspace
+
+Projekte und Aufgaben in einem Arbeitsablauf.
+
+#### Finanzen & Buchhaltung
+
+Alle Finanzen im Überblick.
+
+#### Dokumente & Kommunikation
+
+Informationen nah am Ablauf.
+
+#### Inventar
+
+Inventar im Zusammenhang mit Ihren Unternehmensabläufen. Felder, Zugänge und Verbindungen zu weiteren Modulen werden bei der Einrichtung festgelegt.
+
+PASSEND ZUM UNTERNEHMEN
+
+### Raum für Ihre Arbeitsweise.
+
+Module, Verwaltung, Rollen und branchenspezifische Anpassungen werden je Projekt festgelegt und in der Demo geprüft.
+
+Ansicht aus der Produktpräsentation
+
+### So greifen die Teile ineinander.
+
+#### Übersicht
+
+#### Workspace
+
+#### Finanzen
+
+### Sehen wir es in Ihrem Kontext.
+
+Beschreiben Sie Team und Ablauf. Wir beginnen die Demo mit dem, was für Sie zählt.
+
+Ansichten aus der Produktpräsentation. Verfügbare Module und Kanäle hängen von Konfiguration, Berechtigungen und freigegebenen Integrationen ab.
+
+<https://ariongj.github.io/ITD2027/terms-de.html>
+
+IT DEPARTMENT
+
+## Nutzungsbedingungen
+
+Die Regeln für die Nutzung von itdks.tech und wie unsere Leistungen beginnen.
+
+Aktualisiert am 21. Oktober 2026
+
+### Auf dieser Seite
+
+### Wer wir sind und Geltungsbereich
+
+IT Department mit Sitz in Prishtina, Kosovo · info@itdks.tech · +383 49 573 570
+
+itdks.tech stellt unsere Leistungen in Web, Software, IT, Sicherheit, KI und Kreativ vor und ermöglicht Ihnen, uns zu kontaktieren. Diese Bedingungen gelten für alle, die die Website nutzen; für beauftragte Leistungen gilt das jeweilige Angebot oder der Vertrag. Die Inhalte der Website dienen der Information.
+
+### Angebote und Leistungen
+
+Jede Zusammenarbeit beginnt mit Ihrer Anfrage: Wir prüfen den Bedarf, senden Ihnen ein Angebot, und die Arbeit beginnt nach der Vereinbarung. Grundlage ist stets eine klare Absprache über Umfang, Zeitplan und Zuständigkeiten.
+
+Preis, Frist, Zahlung, Lieferung und Änderungen werden im Angebot oder Vertrag festgelegt. Preise und Pakete auf der Website dienen der Orientierung; Preise, Zeitplan und die endgültige Lösung werden nach Prüfung der Anfrage bestätigt. Änderungen werden vor der Umsetzung bestätigt.
+
+### Inhalte und Rechte
+
+Wir bemühen uns um korrekte und aktuelle Informationen und können sie bei Bedarf anpassen. Als Beispiel gekennzeichnete Inhalte sind Illustrationen, keine umgesetzten Projekte.
+
+Texte, Design und Grafiken dieser Website gehören IT Department, sofern nicht anders angegeben; bitte kopieren Sie sie nicht ohne unsere Zustimmung. Logos und Namen Dritter gehören ihren Inhabern; die Nennung eines Partners bedeutet keine Zertifizierung und keinen offiziellen Partnerstatus.
+
+### Nutzung und Links
+
+Externe Links (etwa Calendly, WhatsApp, Google Maps und soziale Netzwerke) öffnen Dienste mit eigenen Bedingungen und Richtlinien, auf die wir keinen Einfluss haben. Zu personenbezogenen Daten siehe unsere Datenschutzerklärung.
+
+### Haftung
+
+Die Informationen auf der Website sind allgemein und ersetzen weder ein Angebot noch eine Beratung für Ihren Fall. Die Haftung für beauftragte Arbeiten regelt das Angebot oder der Vertrag.
+
+Wir achten darauf, dass die Website funktioniert, können aber keinen unterbrechungsfreien Zugang garantieren. Nichts in diesen Bedingungen beschränkt eine Haftung, die gesetzlich nicht beschränkt werden kann, oder Ihre zwingenden Rechte.
+
+### Fragen, Beschwerden und Änderungen
+
+Für Fragen oder Beschwerden schreiben Sie an info@itdks.tech; Meinungsverschiedenheiten möchten wir zunächst einvernehmlich lösen.
+
+Wenn wir diese Bedingungen ändern, veröffentlichen wir die neue Fassung auf dieser Seite mit dem Aktualisierungsdatum.
+
+<https://ariongj.github.io/ITD2027/project/verkaufeimmobilie-de.html>
+
+Immobilien
+
+## verkaufe­immobilie.de
+
+Immobilienplattform
+
+### Überblick
+
+Eine Immobilienplattform für Eigentümer in Deutschland: mit orientierender Bewertung, strukturierten Objektdaten und einem klaren Weg zur Expertenanfrage.
+
+### Ziel
+
+Ziel ist ein verständlicher erster Schritt: welche Immobilie der Nutzer hat, welche Angaben er machen sollte und wie er einen Experten um Hilfe bitten kann.
+
+### Lösung
+
+Die Oberfläche führt von der Wahl der Immobilienart über das ausführliche Formular bis zur Terminanfrage. Erklärende Inhalte, häufige Fragen und die Navigation auf Deutsch und Englisch unterstützen den Ablauf.
+
+### Was es umfasst
+
+Visuelle Richtung: Immobilienbilder, ruhige Farben und Formulare mit klaren Schritten.
+
+Die Website zeigt eine Kundenvorschau: Die Beispielbewertungen und -objekte dienen der Veranschaulichung und sind keine echten Daten.
+
+### Ansichten des Projekts
+
+ALLE PROJEKTE
+
+### Ähnliche Projekte
+
+#### RATA Solar
+
+#### Kalkulatori
+
+#### KoBags Group
+
+### Haben Sie ein ähnliches Projekt?
+
+Erzählen Sie uns von Ihrer Idee, und wir planen gemeinsam den ersten Schritt.
+
+<https://ariongj.github.io/ITD2027/project/rata-solar-de.html>
+
+Solarenergie
+
+## RATA Solar
+
+Website & Rechentool
+
+### Überblick
+
+Eine Website für Solarenergie, die Systeminformationen, Geräte und realisierte Anlagen mit einem orientierenden Rechner und Angebotsanfragen verbindet.
+
+### Ziel
+
+Ein technisches Angebot muss auch ohne Fachwissen verständlich sein. Ziel ist es, Besuchern beim Vergleich der Lösungen zu helfen und eine passende Anfrage für ihr Objekt vorzubereiten.
+
+### Lösung
+
+Die Website unterscheidet On-Grid-, Hybrid- und Off-Grid-Systeme, zeigt realisierte Anlagen und erklärt das Zusammenspiel von Modulen, Wechselrichter, Batterie und Gebäude. Der Rechner macht aus dem Verbrauch einen Ausgangspunkt für das Gespräch mit dem Team.
+
+### Was es umfasst
+
+Visuelle Richtung: Solarfotografie, dunkler Kontrast mit Gelb und erklärende Schemata.
+
+### Ansichten des Projekts
+
+ALLE PROJEKTE
+
+### Ähnliche Projekte
+
+#### verkaufeimmobilie.de
+
+#### KoBags Group
+
+#### Kalkulatori
+
+### Haben Sie ein ähnliches Projekt?
+
+Erzählen Sie uns von Ihrer Idee, und wir planen gemeinsam den ersten Schritt.
+
+<https://ariongj.github.io/ITD2027/project/kobags-group-de.html>
+
+B2B-Produktion & Verpackung
+
+## KoBags Group
+
+B2B-Website & Katalog
+
+### Überblick
+
+Eine B2B-Website für individuell bedruckte Non-Woven-Taschen, die Produktfamilien, Spezifikationen und Fertigungsinformationen mit Angebotsanfragen verbindet.
+
+### Ziel
+
+Einkäufer sollen das Produkt verstehen, bevor sie über eine Bestellung sprechen: Material, Größe, Druck und Einsatz. Eine Anfrage soll mit strukturierten Angaben beginnen, nicht nur mit einer allgemeinen Nachricht.
+
+### Lösung
+
+Der Katalog gliedert die Produktfamilien und zeigt Abmessungen, Materialgewicht und Druckmöglichkeiten. Inhalte zu Fertigung, Verantwortung und Unternehmensdokumenten ergänzen die Präsentation auf Albanisch und Englisch.
+
+### Was es umfasst
+
+Visuelle Richtung: Bilder aus Produktion und Sortiment mit klarer industrieller Identität.
+
+### Ansichten des Projekts
+
+ALLE PROJEKTE
+
+### Ähnliche Projekte
+
+#### Paketoje
+
+#### RATA Solar
+
+#### Optika Miftari
+
+### Haben Sie ein ähnliches Projekt?
+
+Erzählen Sie uns von Ihrer Idee, und wir planen gemeinsam den ersten Schritt.
+
+<https://ariongj.github.io/ITD2027/project/paketoje-de.html>
+
+Lebensmittel- & Getränkeverpackungen
+
+## Paketoje
+
+E-Commerce-Oberfläche
+
+### Überblick
+
+Eine E-Commerce-Oberfläche für Lebensmittel- und Getränkeverpackungen mit Produktkatalog, Mengenauswahl, Warenkorb und Anfragen zur Personalisierung.
+
+### Ziel
+
+Ein Unternehmen soll schnell das passende Produkt finden: Kategorie, Größe, passender Deckel und Menge pro Packung oder Karton. Die Personalisierung braucht einen eigenen Kommunikationsweg.
+
+### Lösung
+
+Die Oberfläche verbindet Produktkategorien, Suche, Favoriten und Warenkorb. Bereiche für Logodruck, Großhandelsangebote und Muster trennen klar zwischen dem Kauf von Produkten und der Anfrage nach einer individuellen Lösung.
+
+### Was es umfasst
+
+Visuelle Richtung: Kräftige Farben, Produktfotos und ein klarer kommerzieller Aufbau.
+
+Demoprojekt: Bestellungen und Zahlungen auf dieser Website sind simuliert.
+
+### Ansichten des Projekts
+
+ALLE PROJEKTE
+
+### Ähnliche Projekte
+
+#### KoBags Group
+
+#### Optika Miftari
+
+#### RATA Solar
+
+### Haben Sie ein ähnliches Projekt?
+
+Erzählen Sie uns von Ihrer Idee, und wir planen gemeinsam den ersten Schritt.
+
+<https://ariongj.github.io/ITD2027/project/optika-miftari-de.html>
+
+Optik, Labor & Klinik
+
+## Optika Miftari
+
+Katalog & Optikleistungen
+
+### Überblick
+
+Eine Optik-Website, die Brillenkollektionen, virtuelle Anprobe und Linseninformationen mit Laborleistungen, Klinikangebot und Terminwegen verbindet.
+
+### Ziel
+
+Ein Angebot mit mehreren Schwerpunkten braucht eine klare Navigation: Produkte für Endkunden, Linseninformationen und professionelle Zusammenarbeit dürfen sich nicht auf demselben Weg vermischen.
+
+### Lösung
+
+Die Plattform gibt Kollektionen, Optical Lab und Klinik jeweils einen eigenen Einstieg. Virtuelle Anprobe und Lens Focus bereichern die Produktsuche, während Kontakt- und B2B-Partnerseiten klare nächste Schritte bieten.
+
+### Was es umfasst
+
+Visuelle Richtung: Redaktionelle Fotografie, viel Raum und eine zurückhaltende Identität.
+
+### Ansichten des Projekts
+
+ALLE PROJEKTE
+
+### Ähnliche Projekte
+
+#### Paketoje
+
+#### Kalkulatori
+
+#### KoBags Group
+
+### Haben Sie ein ähnliches Projekt?
+
+Erzählen Sie uns von Ihrer Idee, und wir planen gemeinsam den ersten Schritt.
+
+<https://ariongj.github.io/ITD2027/project/kalkulatori-de.html>
+
+Fachdienstleistungen & Finanzen
+
+## Kalkulatori
+
+Website & Gehaltsrechner
+
+### Überblick
+
+Eine Website für Buchhaltung, Unternehmensgründung und öffentliche Beschaffung mit Fachartikeln, Beratungsanfragen und einem Gehaltsrechner.
+
+### Ziel
+
+Besucher sollen verstehen, welche Leistung sie brauchen und wie sie das Team erreichen, ohne sich in Fachbegriffen zu verlieren. Ziel ist eine geordnete Präsentation und eine Anfrage, die mit dem richtigen Kontext beginnt.
+
+### Lösung
+
+Die Website gliedert sich in drei Leistungsbereiche mit erklärenden Seiten. Das Formular trennt Standort und gewünschte Leistung; Artikel, das Partnernetz und der Gehaltsrechner bieten weitere Einstiege.
+
+### Was es umfasst
+
+Visuelle Richtung: Blau-grüne Identität, klare Illustrationen und eine professionelle Hierarchie.
+
+### Ansichten des Projekts
+
+ALLE PROJEKTE
+
+### Ähnliche Projekte
+
+#### verkaufeimmobilie.de
+
+#### RATA Solar
+
+#### Optika Miftari
+
+### Haben Sie ein ähnliches Projekt?
+
+Erzählen Sie uns von Ihrer Idee, und wir planen gemeinsam den ersten Schritt.
+
+<https://ariongj.github.io/ITD2027/articles-de.html>
+
+## Artikel
+
+Praktische Anleitungen zu KI-Automatisierung, Marketing, Gestaltung und Markenidentität.
+
+### KI-Automatisierung
+
+#### Anfragen im gemeinsamen Postfach richtig zuordnen
+
+Eine Preisanfrage, eine Rechnung und eine Beschwerde können denselben Betreff haben: „Hallo“. Entscheidend für die Zuordnung ist der nächste Arbeitsschritt.
+
+#### Von der Angebotsanfrage zum brauchbaren Briefing
+
+„Wir brauchen bis zum Wochenende 500 Taschen“ nennt Menge und Wunschtermin. Für die Kalkulation fehlen noch Maße, Material und Lieferort.
+
+#### So prüfen Sie eine per KI ausgelesene Rechnung
+
+Auf einer Rechnung stehen mehrere richtige Beträge: Nettosumme, Steuer und Zahlbetrag. Der Fehler entsteht oft, wenn eine richtige Zahl im falschen Feld landet.
+
+#### Was bei der Übergabe eines KI-Chats an den Service zählt
+
+Zum dritten Mal meldet ein Kunde eine Falschlieferung. Muss die übernehmende Kollegin erneut nach der Bestellnummer fragen, ist die wichtigste Angabe bei der Übergabe verloren gegangen.
+
+#### Wann sich die Ausweitung eines Automatisierungspiloten lohnt
+
+Eine kurze Vorführung zeigt, dass ein Ablauf technisch funktioniert. Für den Einsatz im Alltag zählt, wie viel Arbeit anschließend beim Team verbleibt.
+
+### Marketing
+
+#### Das Versprechen der Anzeige auf der Zielseite einlösen
+
+Wer auf „Materialmuster ansehen“ tippt, erwartet Muster. Eine allgemeine Unternehmensvorstellung zwingt Interessierte, die Suche von vorn zu beginnen.
+
+#### Kampagnenlinks verständlich benennen
+
+Wird derselbe Newsletter einmal als „newsletter“ und einmal als „email-list“ bezeichnet, kann eine Quelle im Bericht auf zwei Zeilen verteilt sein.
+
+#### Die Qualität von Anfragen neben ihren Kosten bewerten
+
+Zwei Anzeigen können gleich viele Formulare einbringen. Wie gut die Anfragen passen, zeigt sich oft erst bei der Bearbeitung im Vertrieb.
+
+#### Einen Redaktionsplan aus Vertriebsfragen entwickeln
+
+„Kann ich ein einzelnes Muster bestellen?“ hilft einem Käufer als Einstieg mehr als ein weiterer Beitrag über das Qualitätsversprechen eines Unternehmens.
+
+#### Ein Angebot testen und die Ursache erkennen
+
+Ändern sich Preis, Bilder und Zielgruppe gleichzeitig, bleibt ein Anstieg der Anfragen schwer zu erklären.
+
+### Gestaltung
+
+#### Ein Kreativbriefing mit einer klaren Aufgabe schreiben
+
+Ein Laden wünscht sich ein „modernes“ Plakat. Eine Gestalterin denkt an große Schrift, ein anderer an reduzierte Fotografie. Was Passanten tun sollen, bleibt offen.
+
+#### Einen Produktfilm von fünfzehn Sekunden vorzeichnen
+
+Ein kurzer Film über eine Tasche kann mehr zeigen als eine gesprochene Merkmalliste. Entscheiden Sie zuerst, welche Eigenschaft das Publikum selbst erkennen soll.
+
+#### Die Struktur eines weißen Produkts fotografieren
+
+Vor weißem Hintergrund können Kanten und Falze eines weißen Kartons verschwinden. Oft genügt eine schmale Schattenlinie, um die Form wieder erkennbar zu machen.
+
+#### Ein Querformat für den vertikalen Bildschirm neu setzen
+
+Ein mittiger Beschnitt kann eine Hand von dem Gegenstand trennen, auf den sie zeigt. Hochformat braucht eine eigene Bildaufteilung.
+
+#### Gestaltungsfeedback geben, das sich umsetzen lässt
+
+„Bitte stärker machen“ kann mehr Kontrast, eine klarere Überschrift oder ein anderes Foto bedeuten. Entscheidend ist, an welcher Stelle die Botschaft verloren geht.
+
+### Markenidentität
+
+#### Eine Markenposition mit einem konkreten Beleg stützen
+
+„Verlässlicher Partner“ könnte auf fast jeder Unternehmensseite stehen. Ein Käufer möchte verstehen, für welches Problem sich die Wahl dieses Anbieters lohnt.
+
+#### Die Markenstimme anhand von drei Antworten festlegen
+
+Eigenschaften wie „freundlich“ und „professionell“ helfen einer neuen Kollegin kaum bei der Antwort an einen enttäuschten Kunden.
+
+#### Das Logo am tatsächlichen Einsatzort prüfen
+
+Ein Logo kann auf einer Präsentationsfolie überzeugen und auf einem Stempel, App-Symbol oder schmalen Etikett seine Details verlieren.
+
+#### Eine Marke in drei Sprachen wiedererkennbar halten
+
+Ein albanischer Schaltflächentext kann auf Deutsch zwei Zeilen brauchen. Beim Kürzen verschwindet leicht genau der Hinweis, den Käufer benötigen.
+
+#### Eine neue Markenidentität entlang der Bestellung einführen
+
+Das neue Logo auf der Startseite ist nur ein Berührungspunkt. Ein Angebot vom selben Nachmittag kann noch den bisherigen Namen tragen.
+
+<https://ariongj.github.io/ITD2027/article-inbox-triage-de.html>
+
+## Anfragen im gemeinsamen Postfach richtig zuordnen
+
+Eine Preisanfrage, eine Rechnung und eine Beschwerde können denselben Betreff haben: „Hallo“. Entscheidend für die Zuordnung ist der nächste Arbeitsschritt.
+
+Lassen Sie zwei Kollegen unabhängig voneinander anonymisierte Nachrichten einer Arbeitswoche zuordnen. Entscheidet sich einer für Vertrieb und der andere für Service, fehlt eine Regel. Fragt etwa ein Kunde mit laufender Bestellung nach einem Preis, kann die Anfrage bei der Person bleiben, die den Auftrag bereits betreut.
+
+Lassen Sie die KI zunächst einige Tage im Hintergrund Vorschläge machen. Vergleichen Sie diese mit den Entscheidungen des Teams und zählen Sie falsche Übergaben. Nachrichten mit zwei Anliegen oder unklarer Zuständigkeit gehören in eine sichtbare Warteschlange. Automatisieren Sie zuerst die Kategorien, bei denen sich die Mitarbeitenden einig sind.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-quote-intake-de.html>
+
+## Von der Angebotsanfrage zum brauchbaren Briefing
+
+„Wir brauchen bis zum Wochenende 500 Taschen“ nennt Menge und Wunschtermin. Für die Kalkulation fehlen noch Maße, Material und Lieferort.
+
+Übernehmen Sie die Angaben in einzelne Felder und speichern Sie jeweils die ursprüngliche Formulierung. „Am Wochenende“ bleibt im Wortlaut stehen, bis das Datum geklärt ist. Ein leeres Feld macht die Rückfrage sichtbar. Ein geschätzter Wert kann unbemerkt ins Angebot gelangen.
+
+Lassen Sie einen Entwurf mit den bekannten Angaben und einer kurzen Rückfrage erstellen. Preise stammen aus der freigegebenen Liste, Lieferzusagen aus der tatsächlichen Kapazitätsplanung. Zählen Sie während der Erprobung, wie oft eine zweite Rückfrage nötig ist. Wiederkehrende Fragen lassen sich schon im Anfrageformular stellen.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-invoice-extraction-de.html>
+
+## So prüfen Sie eine per KI ausgelesene Rechnung
+
+Auf einer Rechnung stehen mehrere richtige Beträge: Nettosumme, Steuer und Zahlbetrag. Der Fehler entsteht oft, wenn eine richtige Zahl im falschen Feld landet.
+
+Testen Sie je Lieferant eine normale Rechnung und ein Beispiel mit Rabatt oder Gutschrift. Prüfen Sie Währung, Belegnummer und Endbetrag am Original. Erklären Positionen und ausgewiesene Rundung die Summe nicht, bekommt die zuständige Person den Beleg samt konkretem Prüfhinweis.
+
+Verknüpfen Sie den Datensatz mit der Quelldatei und prüfen Sie Lieferant und Rechnungsnummer gemeinsam auf Dubletten. Eine erneut gesendete Rechnung sollte denselben Vorgang öffnen. Das Auslesen bereitet die Buchung vor. Die Zahlungsfreigabe bleibt ein eigener Schritt mit klarer Verantwortung.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-human-handover-de.html>
+
+## Was bei der Übergabe eines KI-Chats an den Service zählt
+
+Zum dritten Mal meldet ein Kunde eine Falschlieferung. Muss die übernehmende Kollegin erneut nach der Bestellnummer fragen, ist die wichtigste Angabe bei der Übergabe verloren gegangen.
+
+Erstellen Sie eine kurze Notiz mit Anliegen, bestätigten Fakten, bereits gemachten Zusagen und der offenen Frage. Verknüpfen Sie die Originalnachricht mit der Bestellung. Unterscheiden Sie Angaben des Kunden von Informationen, die bereits im Auftragssystem geprüft wurden.
+
+Sobald ein Mensch übernimmt, pausieren die automatischen Antworten für diesen Vorgang. Testen Sie zwei kurz aufeinanderfolgende Nachrichten und öffnen Sie den Chat anschließend auf dem Telefon eines Kollegen. Zuständigkeit und nächster Schritt sollten dort sofort erkennbar sein.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-automation-pilot-de.html>
+
+## Wann sich die Ausweitung eines Automatisierungspiloten lohnt
+
+Eine kurze Vorführung zeigt, dass ein Ablauf technisch funktioniert. Für den Einsatz im Alltag zählt, wie viel Arbeit anschließend beim Team verbleibt.
+
+Messen Sie einen Prozess zunächst eine Woche lang im bisherigen Betrieb. Trennen Sie für jeden Fall Bearbeitungszeit, Wartezeit und Nacharbeit. Im Pilotbetrieb gehören auch das Lesen von Entwürfen, Fehlerkorrekturen und Wartung in die Rechnung. Zehn gesparte Schreibminuten können bei der Prüfung wieder verloren gehen.
+
+Klären Sie vorab, wer den Versuch anhalten darf und wie offene Vorgänge zurück ins Team gelangen. Vergleichen Sie danach ähnlich schwierige Fälle. Entsteht der Vorteil nur bei Standardanfragen, führen Sie zunächst diese Kategorie ein und behalten Sie für Ausnahmen das bisherige Verfahren bei.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-landing-page-promise-de.html>
+
+## Das Versprechen der Anzeige auf der Zielseite einlösen
+
+Wer auf „Materialmuster ansehen“ tippt, erwartet Muster. Eine allgemeine Unternehmensvorstellung zwingt Interessierte, die Suche von vorn zu beginnen.
+
+Legen Sie die Anzeige neben die erste mobile Ansicht der Zielseite. Markieren Sie Angebot, Bedingungen und Handlung in beiden Ansichten. Zeigen Sie bei einem Verpackungskatalog zuerst Muster, Maße und Bestellmöglichkeit. Die Geschichte der Fabrik kann später folgen. Beschriften Sie die Schaltfläche so, wie ein Käufer nach dem Muster fragen würde.
+
+Geben Sie das Handy jemandem, der die Kampagne noch nicht kennt. Fragen Sie nach dem Klick, was erhältlich ist und wie man es bekommt. Wird der Katalog gesucht, ändern Sie die Reihenfolge, bevor Sie das Werbebudget erhöhen.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-campaign-links-de.html>
+
+## Kampagnenlinks verständlich benennen
+
+Wird derselbe Newsletter einmal als „newsletter“ und einmal als „email-list“ bezeichnet, kann eine Quelle im Bericht auf zwei Zeilen verteilt sein.
+
+Erfassen Sie Zieladresse, Quelle, Kanal und Kampagne in einer Tabelle. Ein Dezemberversand könnte utm_source=customer_newsletter, utm_medium=email und utm_campaign=winter_samples verwenden. Zwei Schaltflächen innerhalb der E-Mail lassen sich über utm_content unterscheiden. Kundennamen und E-Mail-Adressen gehören nicht in diese Felder.
+
+Öffnen Sie den fertigen Link auf einem Handy. Folgen Sie den Weiterleitungen bis zum Angebot und speichern Sie den geprüften Link in der Tabelle. Beim nächsten Versand kann das Team das Muster übernehmen und die Kampagnen später ohne aufwendige Bereinigung vergleichen.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-lead-quality-de.html>
+
+## Die Qualität von Anfragen neben ihren Kosten bewerten
+
+Zwei Anzeigen können gleich viele Formulare einbringen. Wie gut die Anfragen passen, zeigt sich oft erst bei der Bearbeitung im Vertrieb.
+
+Legen Sie die Kriterien vor dem Start fest. Für einen Verpackungslieferanten könnten Produktart, ungefähre Menge und Liefergebiet zählen. Erfassen Sie Dubletten, fachlich unpassende Anfragen und noch ausstehende Antworten getrennt. Ein unbeantworteter Anruf lässt kaum Rückschlüsse auf den Bedarf zu.
+
+Vergleichen Sie die Kosten je passender Anfrage nach derselben Nachfassfrist. Lesen Sie auch einige unpassende Nachrichten. Verspricht eine Anzeige individuelle Geschenkverpackung, obwohl das Unternehmen Kartons im Großhandel verkauft, liefert der Wortlaut bereits einen konkreten Ansatz zur Korrektur.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-editorial-calendar-de.html>
+
+## Einen Redaktionsplan aus Vertriebsfragen entwickeln
+
+„Kann ich ein einzelnes Muster bestellen?“ hilft einem Käufer als Einstieg mehr als ein weiterer Beitrag über das Qualitätsversprechen eines Unternehmens.
+
+Sammeln Sie wiederkehrende Fragen, entfernen Sie personenbezogene Angaben und ordnen Sie die Fragen nach der anstehenden Kaufentscheidung. Eine Materialfrage lässt sich in einem Vergleichsvideo beantworten. Für Lieferfristen eignet sich ein Beispielauftrag, an dem die Folgen verschiedener Ausstattungswünsche sichtbar werden.
+
+Bestimmen Sie pro Thema eine Person für die fachliche Prüfung und einen Termin zur Aktualisierung. Fragen Sie den Vertrieb, welcher Beitrag tatsächlich in einem Kundengespräch verschickt wurde. Diese Rückmeldung zeigt, welche Inhalte im Alltag gebraucht werden.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-offer-experiment-de.html>
+
+## Ein Angebot testen und die Ursache erkennen
+
+Ändern sich Preis, Bilder und Zielgruppe gleichzeitig, bleibt ein Anstieg der Anfragen schwer zu erklären.
+
+Formulieren Sie eine einzelne Frage. Erleichtert ein Muster vor dem Großhandelsangebot den nächsten Schritt? Bereiten Sie zwei Varianten mit gleichem Bild, gleicher Beschreibung und gleicher Zielgruppe vor. Ändern Sie nur den angebotenen nächsten Schritt. Legen Sie vorab fest, was als brauchbare Anfrage zählt.
+
+Geben Sie beiden Gruppen dieselbe Antwortfrist. Bei wenigen Fällen bleibt das Ergebnis ein erster Hinweis. Halten Sie fest, was das Team gelernt hat, welchen zusätzlichen Aufwand die Muster verursacht haben und welche Frage sich für den nächsten Versuch lohnt.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-creative-brief-de.html>
+
+## Ein Kreativbriefing mit einer klaren Aufgabe schreiben
+
+Ein Laden wünscht sich ein „modernes“ Plakat. Eine Gestalterin denkt an große Schrift, ein anderer an reduzierte Fotografie. Was Passanten tun sollen, bleibt offen.
+
+Beschreiben Sie zuerst Standort, Betrachtungsabstand und gewünschte Handlung. Auf einer Messe sollen Besucher vielleicht schon vom Gang das Material erkennen und den Tisch mit den Mustern finden. Liefern Sie Maße, freigegebene Fotos und den Wortlaut, der lesbar bleiben muss.
+
+Nutzen Sie dieselbe Situation bei der Entwurfsbesprechung. Drucken Sie den Entwurf maßstabsgetreu und treten Sie zurück. Ist das Material kaum zu erkennen, gibt es einen konkreten Anlass, die Komposition zu überarbeiten.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-short-film-de.html>
+
+## Einen Produktfilm von fünfzehn Sekunden vorzeichnen
+
+Ein kurzer Film über eine Tasche kann mehr zeigen als eine gesprochene Merkmalliste. Entscheiden Sie zuerst, welche Eigenschaft das Publikum selbst erkennen soll.
+
+Für das Öffnen einer formstabilen Tasche reichen drei Skizzen. Die erste zeigt die geschlossene Silhouette. In der zweiten hebt eine Hand den Deckel von der Seite an. Im dritten Bild macht ein eingelegter Gegenstand die Größe deutlich. Markieren Sie, welche Teile im Hochformat sichtbar bleiben müssen.
+
+Filmen Sie die Probe mit dem Handy und schauen Sie sie ohne Ton an. Wirkt das Öffnen wie ein Bildsprung, halten Sie die Bewegung länger. Planen Sie auch Zeit zum Lesen des Produktnamens ein.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-material-photography-de.html>
+
+## Die Struktur eines weißen Produkts fotografieren
+
+Vor weißem Hintergrund können Kanten und Falze eines weißen Kartons verschwinden. Oft genügt eine schmale Schattenlinie, um die Form wieder erkennbar zu machen.
+
+Fixieren Sie die Kamera und verändern Sie nur die Beleuchtung. Probieren Sie frontales und seitliches Licht. Platzieren Sie dunklen Karton knapp außerhalb des Bildes neben der verschwindenden Kante. Vergleichen Sie Oberflächenstruktur, Papierfarbe und Umriss mit dem echten Muster.
+
+Wählen Sie eine Gesamtansicht und eine Detailaufnahme desselben Produkts. Prüfen Sie beide in der Größe einer mobilen Katalogkarte. Ist die Struktur erst beim Zoomen erkennbar, hilft ein anderer Winkel oder die Detailaufnahme neben dem Hauptbild.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-vertical-crop-de.html>
+
+## Ein Querformat für den vertikalen Bildschirm neu setzen
+
+Ein mittiger Beschnitt kann eine Hand von dem Gegenstand trennen, auf den sie zeigt. Hochformat braucht eine eigene Bildaufteilung.
+
+Benennen Sie drei Elemente, die auf einem kleinen Bildschirm erhalten bleiben müssen, etwa Gesicht, Produkt und Preis. Ordnen Sie diese in der gewünschten Lesereihenfolge an. Fehlt im Foto der Platz, wählen Sie eine andere Aufnahme derselben Serie und setzen Sie den Text in eine ruhige Fläche.
+
+Prüfen Sie das Ergebnis in der tatsächlichen Veröffentlichungsansicht. Untertitel, Kontoname und Schaltflächen verdecken Bildbereiche. Kontrollieren Sie das erste Bild und den Moment, in dem die Handlungsaufforderung erscheint.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-design-feedback-de.html>
+
+## Gestaltungsfeedback geben, das sich umsetzen lässt
+
+„Bitte stärker machen“ kann mehr Kontrast, eine klarere Überschrift oder ein anderes Foto bedeuten. Entscheidend ist, an welcher Stelle die Botschaft verloren geht.
+
+Bitten Sie bei der Besprechung alle Beteiligten, unabhängig aufzuschreiben, was zuerst auffiel und welches Angebot sie verstanden haben. Vergleichen Sie die Antworten mit dem Briefing. Erinnern sich alle an das Model und kaum jemand an das Produkt, besprechen Sie das Verhältnis beider Motive.
+
+Trennen Sie Sachkorrekturen von Gestaltungsentscheidungen. Ein falscher Preis lässt sich direkt berichtigen. Bei unklarer Hierarchie können zwei Lösungswege und eine benannte Entscheidungsperson helfen. So beginnt die nächste Runde mit einer konkreten Frage.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-brand-positioning-de.html>
+
+## Eine Markenposition mit einem konkreten Beleg stützen
+
+„Verlässlicher Partner“ könnte auf fast jeder Unternehmensseite stehen. Ein Käufer möchte verstehen, für welches Problem sich die Wahl dieses Anbieters lohnt.
+
+Greifen Sie eine echte Kaufentscheidung heraus. Für ein Restaurant zählt bei Verpackungen vielleicht, ob der Deckel während der Lieferung hält. Verbinden Sie diese Situation in einem Satz mit Ihrem Angebot. Suchen Sie dann einen vorzeigbaren Beleg, etwa ein echtes Muster oder eine Vorführung unter benannten Bedingungen.
+
+Lesen Sie den Satz jemandem aus dem Vertrieb vor. Kann die Person weder einen passenden Anwendungsfall noch eine Grenze nennen, grenzen Sie die Aussage ein. Ein präzises Versprechen lässt sich im Alltag leichter einhalten.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-brand-voice-de.html>
+
+## Die Markenstimme anhand von drei Antworten festlegen
+
+Eigenschaften wie „freundlich“ und „professionell“ helfen einer neuen Kollegin kaum bei der Antwort an einen enttäuschten Kunden.
+
+Wählen Sie eine Preisfrage, eine Verzögerung und eine Dankesnachricht. Schreiben Sie für jeden Fall eine Musterantwort. Nennen Sie bei der Verzögerung den bekannten Stand, den nächsten Schritt und den Zeitpunkt der nächsten Rückmeldung. Versprechen Sie nur Liefertermine, die das Team bestätigen kann.
+
+Lesen Sie die Antworten laut. Markieren Sie natürliche Formulierungen und ersetzen Sie Passagen, die wie allgemeine Bekanntmachungen klingen. Drei kommentierte Beispiele helfen einem neuen Teammitglied mitten im Kundengespräch.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-logo-tests-de.html>
+
+## Das Logo am tatsächlichen Einsatzort prüfen
+
+Ein Logo kann auf einer Präsentationsfolie überzeugen und auf einem Stempel, App-Symbol oder schmalen Etikett seine Details verlieren.
+
+Wählen Sie drei echte Anwendungen. Zeigen Sie das Logo in Symbolgröße auf einem Handy, drucken Sie es in Etikettenbreite und testen Sie es einfarbig auf dem Verpackungsmaterial. Prüfen Sie Buchstabeninnenräume, feine Linien und die Lesbarkeit des Namens. Bitten Sie den Lieferanten vor der Produktion um ein physisches Muster.
+
+Braucht die kleine Marke weniger Details, speichern Sie eine benannte Variante. Ergänzen Sie beim freigegebenen Beispiel Dateiname und Verwendungszweck. Die nächste Person kann dann die passende Datei wählen, ohne das Zeichen neu aufzubauen.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-multilingual-brand-de.html>
+
+## Eine Marke in drei Sprachen wiedererkennbar halten
+
+Ein albanischer Schaltflächentext kann auf Deutsch zwei Zeilen brauchen. Beim Kürzen verschwindet leicht genau der Hinweis, den Käufer benötigen.
+
+Halten Sie fest, welche Produktnamen unverändert bleiben und welche Ausdrücke sinngemäß übersetzt werden. Bei „Muster anfordern“ muss klar sein, dass ein physischer Artikel verschickt wird. Zeigen Sie den Übersetzenden neben dem Ausgangstext auch den zugehörigen Bildschirm.
+
+Prüfen Sie alle drei Fassungen auf einem Handy, einschließlich der Bestätigung nach dem Klick. Lassen Sie Muttersprachler beschreiben, was sie als Nächstes erwarten. Die Antworten sollten trotz unterschiedlicher Satzlängen auf denselben praktischen Schritt verweisen.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/article-brand-rollout-de.html>
+
+## Eine neue Markenidentität entlang der Bestellung einführen
+
+Das neue Logo auf der Startseite ist nur ein Berührungspunkt. Ein Angebot vom selben Nachmittag kann noch den bisherigen Namen tragen.
+
+Verfolgen Sie eine Bestellung von der Anzeige bis zur Rechnung. Erfassen Sie alle sichtbaren Materialien, ihre Verantwortlichen und die Zeit für den Austausch. Unterscheiden Sie direkt änderbare Dateien von gedruckten Beständen, die einen geplanten Übergang brauchen.
+
+Führen Sie eine Testbestellung durch und öffnen Sie jede Nachricht und jedes Dokument aus Kundensicht. Zeigen E-Mail-Signatur und Angebot unterschiedliche Identitäten, vergeben Sie Zuständigkeit und Frist. Dokumentieren Sie zum Abschluss, wann jede neue Fassung tatsächlich im Einsatz gesehen wurde.
+
+### Mehr zum Thema
+
+<https://ariongj.github.io/ITD2027/privacy-de.html>
+
+IT DEPARTMENT
+
+## Datenschutzerklärung
+
+Wie wir Ihre Daten verwenden und schützen, wenn Sie itdks.tech besuchen und uns kontaktieren.
+
+Aktualisiert am 21. Oktober 2026
+
+### Auf dieser Seite
+
+### Wer wir sind
+
+Verantwortlich für die Daten dieser Website ist:
+
+IT Department mit Sitz in Prishtina, Kosovo · info@itdks.tech · +383 49 573 570
+
+Diese Erklärung gilt für itdks.tech und für Anfragen, die Sie uns darüber senden. Rechtsgrundlage ist das Gesetz Nr. 06/L-082 über den Schutz personenbezogener Daten.
+
+### Daten, Zwecke und Speicherdauer
+
+Wir verarbeiten nur die Daten, die für den jeweiligen Zweck nötig sind. Für jeden Ablauf:
+
+#### Anfrageformular
+
+#### Entwurf im Browser
+
+#### E-Mail, Telefon und WhatsApp
+
+#### Terminbuchung
+
+#### Technische Serverdaten
+
+#### Karte und Schriften
+
+In dieser Version der Website ist Google Analytics nicht aktiv; es werden keine Mess-Cookies gesetzt.
+
+Bitte senden Sie keine Passwörter oder sensiblen Daten, etwa Gesundheitsdaten, über das Formular oder Nachrichten.
+
+### Externe Dienste
+
+Für einige Funktionen nutzen wir externe Anbieter. Jeder erhält nur die Daten, die sein Dienst benötigt, und hat eine eigene Datenschutzerklärung:
+
+Die sozialen Netzwerke am Seitenende öffnen sich erst, wenn Sie sie anklicken. Einige dieser Anbieter verarbeiten Daten außerhalb des Kosovo, auch in der Europäischen Union und in den USA, nach ihren eigenen Bedingungen und Schutzmaßnahmen.
+
+### Ihre Rechte
+
+Nach dem Gesetz Nr. 06/L-082 können Sie Auskunft über Ihre Daten, deren Berichtigung oder Löschung, die Einschränkung der Verarbeitung und, soweit anwendbar, die Datenübertragbarkeit verlangen sowie einer Verarbeitung auf Grundlage berechtigter Interessen widersprechen.
+
+Zur Ausübung dieser Rechte schreiben Sie an info@itdks.tech. Wenn Sie meinen, dass Ihre Rechte verletzt wurden, können Sie sich bei der Agentur für Information und Datenschutz (AIP) beschweren.
+
+### Cookies und Messung
+
+Diese Version der Website setzt keine Mess-Cookies.
+
+Calendly und Google Maps können erst dann eigene Cookies setzen, wenn Sie sie öffnen.
+
+### Kontakt und Änderungen
+
+Fragen zum Datenschutz: info@itdks.tech oder +383 49 573 570. Wenn wir diese Erklärung ändern, veröffentlichen wir die neue Fassung auf dieser Seite mit dem Aktualisierungsdatum.
