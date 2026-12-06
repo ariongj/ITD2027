@@ -18,6 +18,7 @@
 - [Partnerët](https://ariongj.github.io/ITD2027/partners.html)
 - [Rreth nesh](https://ariongj.github.io/ITD2027/about.html)
 - [Kontakt](https://ariongj.github.io/ITD2027/contact.html)
+- [Artikuj](https://ariongj.github.io/ITD2027/articles.html)
 
 ## English (en)
 
@@ -35,6 +36,7 @@
 - [Partners](https://ariongj.github.io/ITD2027/partners-en.html)
 - [About us](https://ariongj.github.io/ITD2027/about-en.html)
 - [Contact](https://ariongj.github.io/ITD2027/contact-en.html)
+- [Articles](https://ariongj.github.io/ITD2027/articles-en.html)
 
 ## Deutsch (de)
 
@@ -52,3 +54,4 @@
 - [Partner](https://ariongj.github.io/ITD2027/partners-de.html)
 - [Über uns](https://ariongj.github.io/ITD2027/about-de.html)
 - [Kontakt](https://ariongj.github.io/ITD2027/contact-de.html)
+- [Artikel](https://ariongj.github.io/ITD2027/articles-de.html)

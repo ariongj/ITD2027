@@ -1,0 +1,69 @@
+@creative-brief|creative
+SQ|Një udhëzim krijues që i jep dizajnerit drejtim
+Dyqani kërkon një poster “modern”. Një dizajner mendon për germa të mëdha, tjetri për fotografi minimaliste. Asnjëri ende nuk di çfarë duhet të bëjë kalimtari.
+Shkruani fillimisht ku shihet posteri, nga çfarë largësie dhe çfarë veprimi prisni. Për një mostër në panair, kërkoni që vizitori ta kuptojë materialin nga korridori dhe ta gjejë tavolinën ku mund ta prekë. Jepni përmasat, fotografinë e miratuar dhe tekstin që duhet të mbetet i lexueshëm.
+Në vlerësimin e skicës kthehuni tek i njëjti skenar. Printojeni në shkallë dhe largohuni disa hapa. Nëse materiali nuk dallohet, tani ekipi ka një arsye konkrete për ta ndryshuar kompozimin.
+EN|Write a creative brief a designer can act on
+A shop asks for a “modern” poster. One designer pictures large type, another imagines minimal photography. Neither knows what the passer-by should do.
+Start with where the poster will appear, the viewing distance and the action you want. At a trade fair you might need visitors to recognise the material from the aisle and find the table where they can touch it. Supply dimensions, approved photography and the words that must stay legible.
+Use that same scene when reviewing the sketch. Print it to scale and step back. If the material is hard to identify, everyone now has a concrete reason to revisit the composition.
+DE|Ein Kreativbriefing mit einer klaren Aufgabe schreiben
+Ein Laden wünscht sich ein „modernes“ Plakat. Eine Gestalterin denkt an große Schrift, ein anderer an reduzierte Fotografie. Was Passanten tun sollen, bleibt offen.
+Beschreiben Sie zuerst Standort, Betrachtungsabstand und gewünschte Handlung. Auf einer Messe sollen Besucher vielleicht schon vom Gang das Material erkennen und den Tisch mit den Mustern finden. Liefern Sie Maße, freigegebene Fotos und den Wortlaut, der lesbar bleiben muss.
+Nutzen Sie dieselbe Situation bei der Entwurfsbesprechung. Drucken Sie den Entwurf maßstabsgetreu und treten Sie zurück. Ist das Material kaum zu erkennen, gibt es einen konkreten Anlass, die Komposition zu überarbeiten.
+
+@short-film|creative
+SQ|Planifikoni një video 15-sekondëshe para xhirimit
+Një video e shkurtër për një çantë mund të tregojë shumë pa lexuar një listë veçorish. Mjafton të zgjedhë një gjë për ta dëshmuar.
+Për të treguar si hapet një çantë kuti, vizatoni tri kuadro. Në të parin shihet forma e mbyllur. Në të dytin, një dorë hap kapakun në profil. Në të tretin vendoset një produkt brenda, që të kuptohet madhësia. Shënoni pranë secilit kuadër çfarë duhet të mbetet brenda pamjes vertikale.
+Xhirojeni provën me telefon dhe shikojeni pa zë. Nëse hapja duket si prerje montazhi, zgjateni lëvizjen para se të rezervoni xhirimin final. Lini kohë që emri i produktit të lexohet.
+EN|Storyboard a fifteen-second product film before shooting
+A short film about a bag can demonstrate more than a spoken list of features. First choose one thing the viewer should be able to see for themselves.
+To show how a box bag opens, sketch three frames. The first shows its closed silhouette. In the second, a hand lifts the lid in profile. In the third, an item goes inside to establish scale. Beside each frame, mark what must remain inside the vertical crop.
+Shoot the rehearsal on a phone and watch it muted. If the opening looks like a jump cut, hold the movement longer before booking the final shoot. Leave enough time to read the product name.
+DE|Einen Produktfilm von fünfzehn Sekunden vorzeichnen
+Ein kurzer Film über eine Tasche kann mehr zeigen als eine gesprochene Merkmalliste. Entscheiden Sie zuerst, welche Eigenschaft das Publikum selbst erkennen soll.
+Für das Öffnen einer formstabilen Tasche reichen drei Skizzen. Die erste zeigt die geschlossene Silhouette. In der zweiten hebt eine Hand den Deckel von der Seite an. Im dritten Bild macht ein eingelegter Gegenstand die Größe deutlich. Markieren Sie, welche Teile im Hochformat sichtbar bleiben müssen.
+Filmen Sie die Probe mit dem Handy und schauen Sie sie ohne Ton an. Wirkt das Öffnen wie ein Bildsprung, halten Sie die Bewegung länger. Planen Sie auch Zeit zum Lesen des Produktnamens ein.
+
+@material-photography|creative
+SQ|Si të fotografoni teksturën e një produkti të bardhë
+Në një sfond të bardhë, skajet dhe palosjet e një kutie të bardhë mund të zhduken. Një vijë e hollë hijeje shpesh e bën formën të lexueshme.
+Mbajeni kamerën në të njëjtën pikë dhe lëvizni vetëm burimin e dritës. Provoni dritë nga përpara dhe pastaj nga anash. Vendosni një karton të errët jashtë kuadrit, pranë skajit që po humbet. Krahasoni si duken relievi, ngjyra e letrës dhe skajet, pranë mostrës fizike.
+Zgjidhni një pamje të plotë dhe një detaj nga i njëjti produkt. Kontrollojini në madhësinë e kartelës së katalogut në telefon. Nëse tekstura dallohet vetëm gjatë zmadhimit, ndryshoni këndin ose përfshini fotografinë e detajit.
+EN|Photograph texture on a white product
+On a white background the folds and edges of a white carton can disappear. A thin line of shadow often makes the shape readable again.
+Fix the camera position and move only the light. Try frontal light, then side light. Place a dark card just outside the frame beside the disappearing edge. Compare the surface relief, paper colour and outline against the physical sample before choosing a setup.
+Select a full view and a detail of the same item. Review both at the size of a catalogue card on a phone. If the texture is visible only when zoomed in, adjust the angle or include the detail shot alongside the main image.
+DE|Die Struktur eines weißen Produkts fotografieren
+Vor weißem Hintergrund können Kanten und Falze eines weißen Kartons verschwinden. Oft genügt eine schmale Schattenlinie, um die Form wieder erkennbar zu machen.
+Fixieren Sie die Kamera und verändern Sie nur die Beleuchtung. Probieren Sie frontales und seitliches Licht. Platzieren Sie dunklen Karton knapp außerhalb des Bildes neben der verschwindenden Kante. Vergleichen Sie Oberflächenstruktur, Papierfarbe und Umriss mit dem echten Muster.
+Wählen Sie eine Gesamtansicht und eine Detailaufnahme desselben Produkts. Prüfen Sie beide in der Größe einer mobilen Katalogkarte. Ist die Struktur erst beim Zoomen erkennbar, hilft ein anderer Winkel oder die Detailaufnahme neben dem Hauptbild.
+
+@vertical-crop|creative
+SQ|Përshtateni një dizajn horizontal për ekran vertikal
+Prerja në mes e një fotografie të gjerë mund të ndajë dorën nga produkti që ajo po tregon. Formati i ri kërkon një kompozim më vete.
+Përcaktoni tri elementet që duhet të mbijetojnë në ekranin e vogël, për shembull fytyra, objekti dhe çmimi. Vendosini sipas rendit në të cilin duhet të lexohen. Nëse fotografia nuk ka hapësirë, përdorni një pamje tjetër nga e njëjta seancë dhe vendoseni tekstin në një zonë të qetë.
+Shikojeni materialin brenda ndërfaqes reale të publikimit. Titulli i aplikacionit, titrat dhe butonat e mbulojnë një pjesë të kuadrit. Provoni si pamjen e parë ashtu edhe kuadrin ku shfaqet thirrja për veprim.
+EN|Recompose a landscape design for a vertical screen
+A centre crop can cut a hand away from the object it is pointing to. A vertical placement needs its own composition.
+List the three elements that must survive on a small screen, such as a face, the product and its price. Place them in the order the viewer should read them. If the original photograph has no room, use another frame from the same shoot and give the words a quiet area of their own.
+Preview the result inside the actual publishing interface. Captions, buttons and the account name can cover parts of the frame. Check the opening image and the moment the call to action appears.
+DE|Ein Querformat für den vertikalen Bildschirm neu setzen
+Ein mittiger Beschnitt kann eine Hand von dem Gegenstand trennen, auf den sie zeigt. Hochformat braucht eine eigene Bildaufteilung.
+Benennen Sie drei Elemente, die auf einem kleinen Bildschirm erhalten bleiben müssen, etwa Gesicht, Produkt und Preis. Ordnen Sie diese in der gewünschten Lesereihenfolge an. Fehlt im Foto der Platz, wählen Sie eine andere Aufnahme derselben Serie und setzen Sie den Text in eine ruhige Fläche.
+Prüfen Sie das Ergebnis in der tatsächlichen Veröffentlichungsansicht. Untertitel, Kontoname und Schaltflächen verdecken Bildbereiche. Kontrollieren Sie das erste Bild und den Moment, in dem die Handlungsaufforderung erscheint.
+
+@design-feedback|creative
+SQ|Jepni komente që e çojnë përpara një koncept
+“Bëjeni më të fortë” mund të nënkuptojë kontrast më të lartë, titull më të qartë ose fotografi tjetër. Dizajneri ka nevojë ta dijë ku humbet mesazhi.
+Gjatë prezantimit, kërkojini secilit ta përshkruajë veçmas atë që pa së pari dhe çfarë mendoi se ofrohej. Krahasojini përgjigjet me udhëzimin fillestar. Nëse shumica mbajnë mend modelin por jo produktin, diskutoni marrëdhënien mes tyre në pamje.
+Ndajini korrigjimet faktike nga sugjerimet për stilin. Një çmim i gabuar duhet rregulluar drejtpërdrejt. Për një hierarki të paqartë, kërkoni dy zgjidhje dhe caktoni kush merr vendimin final. Kështu raundi tjetër fillon nga një pyetje e qartë.
+EN|Give feedback that moves a creative concept forward
+“Make it stronger” might mean more contrast, a clearer headline or a different photograph. The designer needs to know where the message gets lost.
+During a review, ask each person to write down what they saw first and what they thought was on offer. Compare the answers with the brief. If everyone remembers the model but few recall the product, discuss their relationship in the composition.
+Separate factual corrections from matters of judgement. An incorrect price has a direct fix. For an unclear hierarchy, ask for two possible solutions and agree who will choose. The next round then begins with a question the designer can actually answer.
+DE|Gestaltungsfeedback geben, das sich umsetzen lässt
+„Bitte stärker machen“ kann mehr Kontrast, eine klarere Überschrift oder ein anderes Foto bedeuten. Entscheidend ist, an welcher Stelle die Botschaft verloren geht.
+Bitten Sie bei der Besprechung alle Beteiligten, unabhängig aufzuschreiben, was zuerst auffiel und welches Angebot sie verstanden haben. Vergleichen Sie die Antworten mit dem Briefing. Erinnern sich alle an das Model und kaum jemand an das Produkt, besprechen Sie das Verhältnis beider Motive.
+Trennen Sie Sachkorrekturen von Gestaltungsentscheidungen. Ein falscher Preis lässt sich direkt berichtigen. Bei unklarer Hierarchie können zwei Lösungswege und eine benannte Entscheidungsperson helfen. So beginnt die nächste Runde mit einer konkreten Frage.

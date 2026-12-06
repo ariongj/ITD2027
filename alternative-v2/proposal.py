@@ -260,6 +260,10 @@ def share_tags(page,l,title,description):
  site={'@type':'WebSite','@id':PUBLIC_BASE+'/#website','url':PUBLIC_BASE+'/','name':'IT Department','inLanguage':['sq','en','de'],'publisher':{'@id':org['@id']}}
  webpage={'@type':'WebPage','@id':url+'#webpage','url':url,'name':title,'description':description,'inLanguage':l,'isPartOf':{'@id':site['@id']},'about':{'@id':org['@id']},'primaryImageOfPage':image}
  graph=[org,site,webpage]
+ if page.startswith('article-'):
+  tags=tags.replace('content="website"', 'content="article"', 1)
+  graph.append({'@type':'Article','headline':title,'description':description,'inLanguage':l,'image':image,
+                'mainEntityOfPage':{'@id':webpage['@id']},'author':{'@id':org['@id']},'publisher':{'@id':org['@id']}})
  if page!='index':
   trail=[('index',labels(l)[0])]+([(PARENTS[page],dict(zip(PAGES,labels(l))).get(PARENTS[page],'ITD Labs'))] if page in PARENTS else [])+[(page,title)]
   graph.append({'@type':'BreadcrumbList','@id':url+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':name,'item':f'{PUBLIC_BASE}/{public_path(p,l)}'} for i,(p,name) in enumerate(trail)]})
@@ -268,6 +272,8 @@ def share_tags(page,l,title,description):
  return tags+f'<script type="application/ld+json">{data}</script>'
 
 builders={"itd-labs":labs,"kraken-communications":communications,"aura":aura,"web-software":web_software,"ai-automation":ai_automation,"index":home,"services":services,"projects":projects,"partners":partners,"creative":creative,"ai-agents":ai,"about":about,"contact":contact,"krakenos":krakenos,"project-detail":case_detail,"terms":terms,**PROJECT_BUILDERS}
+if THEME!='m':
+ exec(compile((BASE/'articles.py').read_text(encoding='utf-8'),str(BASE/'articles.py'),'exec'))
 for l,t in T.items():
  c=copy(l)
  for page in [*builders,'privacy','404']:
@@ -289,6 +295,8 @@ for l,t in T.items():
   robots="index,follow" if INDEXABLE and page!="404" and page not in NOINDEX else "noindex,follow"
   share=share_tags(page,l,title,description) if page!='404' else ''
   html=f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | IT Department</title><meta name="description" content="{esc(description)}"><meta name="robots" content="{robots}"><meta name="theme-color" content="#0b0d10"><link rel="icon" href="assets/brand/favicon.png"><link rel="apple-touch-icon" href="assets/brand/logo-shield.png"><link rel="manifest" href="site.webmanifest">{alternates}{share}{M_FONTS if THEME=="m" else '<link rel="preload" href="assets/fonts/outfit/outfit-wght.woff2" as="font" type="font/woff2" crossorigin>'}<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/revision.css">{'<link rel="stylesheet" href="assets/m/m.css">' if THEME=="m" else '<link rel="stylesheet" href="assets/report06.css"><link rel="stylesheet" href="assets/report07.css"><link rel="stylesheet" href="assets/report08.css"><link rel="stylesheet" href="assets/report09.css"><link rel="stylesheet" href="assets/report10.css"><link rel="stylesheet" href="assets/report11.css">'}{'<link rel="stylesheet" href="assets/projects.css"><link rel="stylesheet" href="assets/themes.css">' if THEME!='m' else ''}<script type="application/json" id="site-copy">{data}</script><script src="assets/measurement-config.js" defer></script><script src="assets/measurement.js" defer></script><script src="assets/site.js" defer></script><script src="assets/booking.js" defer></script>{'' if THEME=='m' else '<script src="assets/report08.js" defer></script>'}{'<script src="assets/report10.js" defer></script>' if THEME!='m' and page in ('ai-agents','privacy','terms') else ''}{'<script src="assets/report11.js" defer></script>' if THEME!='m' and page=='ai-agents' else ''}{('<script src="assets/slider.js" defer></script>' if THEME=='m' else '<script src="assets/orbit.js" defer></script>') if page=='index' else ''}</head><body data-page="{page}"{' data-theme="m"' if THEME=="m" else ''}{' data-axis="center"' if THEME!="m" and page in CENTER_PAGES else ''}>{header(page,l,t)}<main id="main">{body}</main>{footer(l,t,page)}<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-toolbar"><strong id="lightbox-title"></strong><button class="lightbox-close" type="button">{t['close']}<span aria-hidden="true">×</span></button></div><img id="lightbox-image" alt=""></dialog></body></html>'''
+  if page=='articles' or page.startswith('article-'):
+   html=html.replace('</head>','<link rel="stylesheet" href="assets/articles.css"></head>',1)
   if PRODUCTION:
    for linked_page in [*builders,'privacy','404']:
     for linked_lang in T:
@@ -316,6 +324,7 @@ LLMS=[('index','Kreu','Home','Startseite'),('services','Shërbimet','Services','
  ('projects','Projektet','Projects','Projekte'),('itd-labs','ITD Labs','ITD Labs','ITD Labs'),('krakenos','Kraken OS','Kraken OS','Kraken OS'),
  ('kraken-communications','Kraken Assistant','Kraken Assistant','Kraken Assistant'),('aura','AURA','AURA','AURA'),('partners','Partnerët','Partners','Partner'),
  ('about','Rreth nesh','About us','Über uns'),('contact','Kontakt','Contact','Kontakt')]
+if THEME!='m': LLMS.append(('articles',*ARTICLE_LABEL))
 (OUT/'llms.txt').write_text('# IT Department\n\n> Web development, software and AI automation, with IT support, security and creative services. In Albanian, English and German.\n'
  +''.join(f'\n## {head} ({l})\n\n'+''.join(f'- [{tr(l,sq,en,de)}]({PUBLIC_BASE}/{public_path(p,l)})\n' for p,sq,en,de in LLMS) for l,head in (('sq','Shqip'),('en','English'),('de','Deutsch'))),encoding='utf-8')
 if PRODUCTION:

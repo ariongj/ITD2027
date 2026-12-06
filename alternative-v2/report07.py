@@ -113,6 +113,7 @@ def footer(l,t,page='index'):
  names=dict(zip(PAGES,labels(l)))
  col=lambda title,items:f'<div class="r7-footer-col"><p class="r7-footer-label">{title}</p><ul>'+''.join(f'<li><a href="{route(p,l)}">{n}</a></li>' for p,n in items)+'</ul></div>'
  company=[(p,names[p]) for p in ['index','services','projects','partners']]
+ company.append(('articles',names['articles']))
  units=[('itd-labs','ITD Labs')]+[(p,names[p]) for p in ['creative','ai-agents','about','contact']]
  lab=[('krakenos','Kraken OS'),('kraken-communications','Kraken Assistant'),('aura','AURA')]
  # The shield beside the name, as in the report (ITD Labs green, Creative and AI in their own colours).

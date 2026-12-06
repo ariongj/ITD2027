@@ -1,0 +1,69 @@
+@brand-positioning|branding
+SQ|Pozicionimi i markës fillon me një provë konkrete
+“Partner i besueshëm” mund të shkruhet në faqen e pothuajse çdo kompanie. Blerësi ka nevojë të kuptojë për cilin problem ia vlen t’ju zgjedhë.
+Merrni një vendim real blerjeje. Për një restorant që porosit ambalazh, mund të ketë rëndësi nëse kapaku mbyllet mirë gjatë dërgesës. Shkruani një fjali që lidh këtë situatë me ofertën tuaj. Pastaj gjeni provën që mund ta tregoni, si një mostër reale ose një demonstrim me kushtet e shënuara.
+Lexojani fjalinë një personi të shitjeve. Nëse nuk mund të përmendë një rast kur pohimi vlen dhe një rast kur ka kufizime, ngushtojeni formulimin. Një premtim i saktë është më i lehtë për ekipin ta mbajë.
+EN|Give a brand position something concrete to stand on
+“Trusted partner” could sit on almost any company's homepage. A buyer needs to understand which problem makes this supplier worth choosing.
+Take a real purchase decision. A restaurant ordering packaging might care most about whether a lid stays closed during delivery. Write a sentence connecting that situation to the offer. Then find the evidence you can show, such as a physical sample or a demonstration with its conditions stated.
+Read the sentence to someone in sales. If they cannot name a situation where the claim holds and one where it has limits, narrow the wording. A precise promise is easier for the whole team to keep.
+DE|Eine Markenposition mit einem konkreten Beleg stützen
+„Verlässlicher Partner“ könnte auf fast jeder Unternehmensseite stehen. Ein Käufer möchte verstehen, für welches Problem sich die Wahl dieses Anbieters lohnt.
+Greifen Sie eine echte Kaufentscheidung heraus. Für ein Restaurant zählt bei Verpackungen vielleicht, ob der Deckel während der Lieferung hält. Verbinden Sie diese Situation in einem Satz mit Ihrem Angebot. Suchen Sie dann einen vorzeigbaren Beleg, etwa ein echtes Muster oder eine Vorführung unter benannten Bedingungen.
+Lesen Sie den Satz jemandem aus dem Vertrieb vor. Kann die Person weder einen passenden Anwendungsfall noch eine Grenze nennen, grenzen Sie die Aussage ein. Ein präzises Versprechen lässt sich im Alltag leichter einhalten.
+
+@brand-voice|branding
+SQ|Përcaktoni zërin e markës me tri përgjigje reale
+Një listë me fjalët “miqësor” dhe “profesional” rrallë i tregon një kolegu të ri si t’i përgjigjet një klienti të zhgënjyer.
+Zgjidhni një pyetje për çmim, një vonesë dhe një falënderim. Shkruani nga një përgjigje shembull për secilën. Te vonesa, niseni me atë që dini, shpjegoni hapin që po ndërmerrni dhe tregoni kur do të ketë lajm tjetër. Mos premtoni një datë dorëzimi që ende nuk e keni verifikuar.
+Lexojini përgjigjet me zë. Nënvizoni shprehjet që stafi do t’i përdorte natyrshëm dhe hiqni ato që tingëllojnë si njoftim i përgjithshëm. Tre shembuj të komentuar e bëjnë udhëzuesin më të lehtë për t’u përdorur gjatë punës.
+EN|Define a brand voice through three real replies
+A list of adjectives such as “friendly” and “professional” rarely tells a new colleague how to answer a disappointed customer.
+Choose a price question, a delay and a thank-you. Write one example reply for each. For the delay, start with what is known, explain the next action and say when another update will come. Leave out delivery promises that the team cannot yet verify.
+Read the replies aloud. Underline phrases staff would use naturally and replace passages that sound like a general announcement. Three annotated examples give a new colleague something they can use during a real conversation.
+DE|Die Markenstimme anhand von drei Antworten festlegen
+Eigenschaften wie „freundlich“ und „professionell“ helfen einer neuen Kollegin kaum bei der Antwort an einen enttäuschten Kunden.
+Wählen Sie eine Preisfrage, eine Verzögerung und eine Dankesnachricht. Schreiben Sie für jeden Fall eine Musterantwort. Nennen Sie bei der Verzögerung den bekannten Stand, den nächsten Schritt und den Zeitpunkt der nächsten Rückmeldung. Versprechen Sie nur Liefertermine, die das Team bestätigen kann.
+Lesen Sie die Antworten laut. Markieren Sie natürliche Formulierungen und ersetzen Sie Passagen, die wie allgemeine Bekanntmachungen klingen. Drei kommentierte Beispiele helfen einem neuen Teammitglied mitten im Kundengespräch.
+
+@logo-tests|branding
+SQ|Testojeni logon aty ku do të përdoret
+Një logo që duket mirë në prezantim mund të humbasë detajet në një vulë, ikonë ose etiketë të vogël.
+Merrni tri përdorime reale nga biznesi. Vendoseni logon në madhësinë e ikonës në telefon, printojeni në gjerësinë e etiketës dhe provojeni në një ngjyrë mbi materialin e paketimit. Shikoni hapësirat mes shkronjave, vijat e holla dhe lexueshmërinë e emrit. Për prodhim, kërkoni një provë nga furnizuesi.
+Nëse shenja e vogël ka nevojë për më pak detaje, ruajeni si variant të përcaktuar. Shënoni emrin e skedarit dhe përdorimin e tij pranë shembullit. Kështu punonjësi i radhës e zgjedh variantin e duhur pa e rindërtuar logon vetë.
+EN|Test a logo where people will actually see it
+A logo that works on a presentation slide can lose its detail on a stamp, a phone icon or a narrow label.
+Take three real applications from the business. Render the logo at phone-icon size, print it at label width and try a single colour on the packaging material. Look at counters in the letters, fine strokes and how easily the name can be read. Ask the supplier for a physical proof before production.
+If a small mark needs fewer details, keep it as a named variant. Put its filename and intended use beside the approved example. The next person can select the correct artwork without rebuilding the logo themselves.
+DE|Das Logo am tatsächlichen Einsatzort prüfen
+Ein Logo kann auf einer Präsentationsfolie überzeugen und auf einem Stempel, App-Symbol oder schmalen Etikett seine Details verlieren.
+Wählen Sie drei echte Anwendungen. Zeigen Sie das Logo in Symbolgröße auf einem Handy, drucken Sie es in Etikettenbreite und testen Sie es einfarbig auf dem Verpackungsmaterial. Prüfen Sie Buchstabeninnenräume, feine Linien und die Lesbarkeit des Namens. Bitten Sie den Lieferanten vor der Produktion um ein physisches Muster.
+Braucht die kleine Marke weniger Details, speichern Sie eine benannte Variante. Ergänzen Sie beim freigegebenen Beispiel Dateiname und Verwendungszweck. Die nächste Person kann dann die passende Datei wählen, ohne das Zeichen neu aufzubauen.
+
+@multilingual-brand|branding
+SQ|Si ta ruani identitetin e markës në tri gjuhë
+Një titull që përshtatet në një buton shqip mund të zërë dy rreshta gjermanisht. Shkurtimi i verbër mund të heqë pikërisht fjalën që ndihmon blerësin.
+Bëni një listë të emrave të produkteve që mbeten të pandryshuar dhe të shprehjeve që duhen përkthyer sipas kuptimit. Për “Kërko mostër”, secili përkthyes duhet ta dijë se klienti po kërkon dërgimin e një mostre fizike. Jepini edhe ekranin ku do të shfaqet teksti.
+Kontrolloni të tri versionet në telefon, përfshirë mesazhin pas klikimit. Kërkojini një folësi të secilës gjuhë të përshkruajë çfarë mendon se do të ndodhë. Përgjigjet duhet të tregojnë të njëjtin hap praktik, edhe kur fjalitë kanë gjatësi të ndryshme.
+EN|Keep a brand recognisable across three languages
+A label that fits an Albanian button may take two lines in German. Cutting words to fit can remove exactly the clue a buyer needs.
+List product names that stay fixed and expressions that should be translated by meaning. For “Request a sample”, every translator needs to know the customer is asking for a physical item to be sent. Provide the screen where the words will appear, alongside the source text.
+Review all three versions on a phone, including the confirmation after the click. Ask a speaker of each language to describe what they expect to happen. Their answers should point to the same practical next step even when the sentences have different lengths.
+DE|Eine Marke in drei Sprachen wiedererkennbar halten
+Ein albanischer Schaltflächentext kann auf Deutsch zwei Zeilen brauchen. Beim Kürzen verschwindet leicht genau der Hinweis, den Käufer benötigen.
+Halten Sie fest, welche Produktnamen unverändert bleiben und welche Ausdrücke sinngemäß übersetzt werden. Bei „Muster anfordern“ muss klar sein, dass ein physischer Artikel verschickt wird. Zeigen Sie den Übersetzenden neben dem Ausgangstext auch den zugehörigen Bildschirm.
+Prüfen Sie alle drei Fassungen auf einem Handy, einschließlich der Bestätigung nach dem Klick. Lassen Sie Muttersprachler beschreiben, was sie als Nächstes erwarten. Die Antworten sollten trotz unterschiedlicher Satzlängen auf denselben praktischen Schritt verweisen.
+
+@brand-rollout|branding
+SQ|Planifikoni kalimin te marka e re sipas pikave të kontaktit
+Publikimi i logos së re në faqen kryesore është vetëm një nga momentet kur klienti e sheh ndryshimin. Oferta e dërguar të njëjtën ditë mund të mbajë ende emrin e vjetër.
+Ndiqni rrugën e një porosie nga reklama te fatura. Shënoni çdo material që klienti sheh, personin që e kontrollon dhe kohën e zëvendësimit. Ndajini skedarët që ndryshohen menjëherë nga paketimet e shtypura që përdoren sipas një plani kalimi.
+Bëni një porosi provë dhe hapni çdo mesazh e dokument si klient. Nëse nënshkrimi i emailit dhe oferta tregojnë dy identitete të ndryshme, caktoni pronar dhe afat. Përfundojeni listën me datën kur u pa versioni i ri në përdorim real.
+EN|Roll out a new identity along the customer journey
+Publishing a new homepage logo is one moment in a customer's experience. A quotation sent the same afternoon might still carry the previous name.
+Follow an order from advertisement to invoice. Record every item the customer sees, who controls it and how long replacement takes. Separate files that can change immediately from printed stock that needs a planned transition.
+Place a test order and open each message and document as a customer would. If the email signature and quotation show two different identities, assign an owner and a deadline. Finish the inventory by recording when someone actually saw each new version in use.
+DE|Eine neue Markenidentität entlang der Bestellung einführen
+Das neue Logo auf der Startseite ist nur ein Berührungspunkt. Ein Angebot vom selben Nachmittag kann noch den bisherigen Namen tragen.
+Verfolgen Sie eine Bestellung von der Anzeige bis zur Rechnung. Erfassen Sie alle sichtbaren Materialien, ihre Verantwortlichen und die Zeit für den Austausch. Unterscheiden Sie direkt änderbare Dateien von gedruckten Beständen, die einen geplanten Übergang brauchen.
+Führen Sie eine Testbestellung durch und öffnen Sie jede Nachricht und jedes Dokument aus Kundensicht. Zeigen E-Mail-Signatur und Angebot unterschiedliche Identitäten, vergeben Sie Zuständigkeit und Frist. Dokumentieren Sie zum Abschluss, wann jede neue Fassung tatsächlich im Einsatz gesehen wurde.

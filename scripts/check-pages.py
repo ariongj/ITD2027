@@ -31,8 +31,8 @@ class Page(HTMLParser):
 pages = {path.resolve(): Page(path.read_text(encoding="utf-8-sig"))
          for path in ROOT.rglob("*.html")}
 errors, checked = [], 0
-# 54 pages, plus the 18 project pages in project/ on the main version.
-EXPECTED = 72 if (ROOT / "project").is_dir() else 54
+# The main version includes 18 project pages and 63 editorial pages.
+EXPECTED = 135 if (ROOT / "project").is_dir() else 54
 if len(pages) != EXPECTED or not (ROOT / "index.html").is_file():
     errors.append(f"Expected the complete newer website with {EXPECTED} HTML pages.")
 # The site's base path from the home page's canonical URL (/ITD2027/ on GitHub, / on the domain).

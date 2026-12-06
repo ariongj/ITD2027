@@ -1,0 +1,69 @@
+@inbox-triage|automation
+SQ|Si të organizoni kërkesat që vijnë në një inbox të përbashkët
+Një kërkesë për ofertë, një faturë dhe një ankesë mund të kenë të njëjtin subjekt: “Përshëndetje”. Për të vendosur kush përgjigjet, lexoni çfarë kërkon dërguesi.
+Merrni një grup mesazhesh të anonimizuara nga një javë pune. Kërkojini dy kolegëve t’i ndajnë sipas veprimit të radhës. Nëse njëri zgjedh “shitje” dhe tjetri “mbështetje” për të njëjtin mesazh, shkruani rregullin që mungon. Një kërkesë për çmim nga një klient me porosi të hapur, për shembull, mund t’i takojë personit që po merret me porosinë.
+Provojeni klasifikimin me AI në heshtje për disa ditë. Krahasoni sugjerimin me vendimin e stafit dhe numëroni transferimet e gabuara. Mesazhet me dy kërkesa ose pa pronar të qartë duhen të mbeten të dukshme për ekipin. Aktivizoni caktimin automatik vetëm për kategoritë ku ekipi bie dakord.
+EN|How to route requests from a shared inbox
+A quote request, an invoice and a complaint can all arrive with “Hello” as their subject. Routing starts with the action the sender needs someone to take.
+Take a week of anonymised messages and ask two colleagues to assign the next action independently. Where one picks sales and the other picks support, write down the rule that would settle it. A price question from someone with an open order, for example, may belong to the person already handling that order.
+Run the AI classifier silently for a few days. Compare its suggestions with staff decisions and count incorrect handoffs. Keep messages with two requests or no clear owner visible to the team. Switch on automatic assignment only for categories where people agree on who should act.
+DE|Anfragen im gemeinsamen Postfach richtig zuordnen
+Eine Preisanfrage, eine Rechnung und eine Beschwerde können denselben Betreff haben: „Hallo“. Entscheidend für die Zuordnung ist der nächste Arbeitsschritt.
+Lassen Sie zwei Kollegen unabhängig voneinander anonymisierte Nachrichten einer Arbeitswoche zuordnen. Entscheidet sich einer für Vertrieb und der andere für Service, fehlt eine Regel. Fragt etwa ein Kunde mit laufender Bestellung nach einem Preis, kann die Anfrage bei der Person bleiben, die den Auftrag bereits betreut.
+Lassen Sie die KI zunächst einige Tage im Hintergrund Vorschläge machen. Vergleichen Sie diese mit den Entscheidungen des Teams und zählen Sie falsche Übergaben. Nachrichten mit zwei Anliegen oder unklarer Zuständigkeit gehören in eine sichtbare Warteschlange. Automatisieren Sie zuerst die Kategorien, bei denen sich die Mitarbeitenden einig sind.
+
+@quote-intake|automation
+SQ|Nga kërkesa me email te një ofertë e përgatitur mirë
+“Na duhen 500 qese për fundjavë” jep një sasi dhe një afat. Para se të llogaritet çmimi, duhen kuptuar përmasat, materiali dhe vendi i dorëzimit.
+Ndajeni emailin në fusha dhe ruani pranë secilës shprehjen nga mesazhi origjinal. Për “fundjavë” mbani tekstin e klientit derisa të sqarohet data. Një fushë bosh i tregon shitësit çfarë të pyesë; një vlerë e hamendësuar mund të përfundojë në ofertë.
+Le të përgatisë sistemi një draft me të dhënat e njohura dhe një pyetje të shkurtër për pjesën që mungon. Çmimi dhe afati i premtuar merren nga lista e miratuar dhe kapaciteti real. Gjatë provës kontrolloni sa kërkesa kanë nevojë për një email të dytë dhe cilat pyetje mund të përfshihen që në formular.
+EN|Turn a quote request into a usable brief
+“We need 500 bags by the weekend” gives you a quantity and a deadline. Dimensions, material and delivery destination still determine what the team can quote.
+Extract the email into fields and keep the original phrase alongside each value. Preserve “the weekend” until the customer gives a date. An empty field tells the salesperson what to ask next. A plausible guess can travel unnoticed into the quote.
+Have the system prepare a draft with the known details and one short question covering the gap. Pull prices from the approved price list and delivery commitments from actual capacity. During a trial, count how often a second clarification email is needed. Repeat questions are good candidates for the enquiry form.
+DE|Von der Angebotsanfrage zum brauchbaren Briefing
+„Wir brauchen bis zum Wochenende 500 Taschen“ nennt Menge und Wunschtermin. Für die Kalkulation fehlen noch Maße, Material und Lieferort.
+Übernehmen Sie die Angaben in einzelne Felder und speichern Sie jeweils die ursprüngliche Formulierung. „Am Wochenende“ bleibt im Wortlaut stehen, bis das Datum geklärt ist. Ein leeres Feld macht die Rückfrage sichtbar. Ein geschätzter Wert kann unbemerkt ins Angebot gelangen.
+Lassen Sie einen Entwurf mit den bekannten Angaben und einer kurzen Rückfrage erstellen. Preise stammen aus der freigegebenen Liste, Lieferzusagen aus der tatsächlichen Kapazitätsplanung. Zählen Sie während der Erprobung, wie oft eine zweite Rückfrage nötig ist. Wiederkehrende Fragen lassen sich schon im Anfrageformular stellen.
+
+@invoice-extraction|automation
+SQ|Si të kontrolloni një faturë të lexuar nga AI
+Një PDF mund të ketë disa shuma të sakta: nëntotalin, tatimin dhe totalin për pagesë. Gabimi ndodh kur shuma e duhur vendoset në fushën e gabuar.
+Për çdo furnitor provoni një faturë të zakonshme dhe një shembull me zbritje ose notë krediti. Krahasoni monedhën, numrin e dokumentit dhe totalin me burimin. Nëse rezultati nuk përputhet me rreshtat dhe rrumbullakimin e faturës, kalojeni dokumentin te një person dhe shënoni arsyen.
+Ruani lidhjen me skedarin origjinal dhe kontrolloni dublikatat sipas furnitorit dhe numrit të faturës. Kështu, një faturë e ridërguar plotëson të njëjtën dosje. Leximi i dokumentit mund të përgatisë regjistrimin; miratimi i pagesës mbetet një veprim më vete.
+EN|How to check an invoice read by AI
+A PDF can contain several correct amounts: subtotal, tax and amount due. Extraction goes wrong when the right number lands in the wrong field.
+Test an ordinary invoice and one with a discount or credit note for each supplier. Check the currency, document number and final amount against the original. If the line items and documented rounding do not explain the total, send the invoice to a reviewer with the reason for the exception.
+Keep a link to the source file and check for duplicates using supplier and invoice number together. A resent invoice should reopen the same record. Reading the document can prepare a bookkeeping entry; approving a payment is a separate action with its own owner.
+DE|So prüfen Sie eine per KI ausgelesene Rechnung
+Auf einer Rechnung stehen mehrere richtige Beträge: Nettosumme, Steuer und Zahlbetrag. Der Fehler entsteht oft, wenn eine richtige Zahl im falschen Feld landet.
+Testen Sie je Lieferant eine normale Rechnung und ein Beispiel mit Rabatt oder Gutschrift. Prüfen Sie Währung, Belegnummer und Endbetrag am Original. Erklären Positionen und ausgewiesene Rundung die Summe nicht, bekommt die zuständige Person den Beleg samt konkretem Prüfhinweis.
+Verknüpfen Sie den Datensatz mit der Quelldatei und prüfen Sie Lieferant und Rechnungsnummer gemeinsam auf Dubletten. Eine erneut gesendete Rechnung sollte denselben Vorgang öffnen. Das Auslesen bereitet die Buchung vor. Die Zahlungsfreigabe bleibt ein eigener Schritt mit klarer Verantwortung.
+
+@human-handover|automation
+SQ|Çfarë duhet të marrë kolegu kur ndërhyn në një bisedë me AI
+Klienti shkruan për herë të tretë se porosia ka ardhur gabim. Nëse kolegu që merr bisedën duhet të pyesë sërish për numrin e porosisë, dorëzimi ka humbur informacionin më të dobishëm.
+Përgatitni një përmbledhje me kërkesën, faktet e verifikuara, çfarë është premtuar dhe pyetjen ende të hapur. Lidhni mesazhin burimor me numrin e porosisë. Shënoni qartë kur një pohim vjen nga klienti dhe kur është kontrolluar në sistem.
+Kur punonjësi merr përgjegjësinë, ndaloni përgjigjet automatike për atë bisedë. Provojeni me dy mesazhe të shpejta, pastaj hapeni bisedën nga telefoni i një kolegu tjetër. Ai duhet të shohë të njëjtin pronar dhe të kuptojë menjëherë cili është hapi i radhës.
+EN|What a colleague needs when taking over an AI conversation
+A customer says for the third time that the wrong item arrived. If the colleague taking over must ask for the order number again, the handover has lost its most useful detail.
+Prepare a short note with the request, verified facts, promises already made and the outstanding question. Link the original message to the order reference. Make it clear which statements came from the customer and which have been checked against the order system.
+Pause automatic replies as soon as a person takes ownership. Test with two messages arriving close together, then open the conversation on a colleague’s phone. The same owner should be visible, and the colleague should know the next action without reading the entire exchange.
+DE|Was bei der Übergabe eines KI-Chats an den Service zählt
+Zum dritten Mal meldet ein Kunde eine Falschlieferung. Muss die übernehmende Kollegin erneut nach der Bestellnummer fragen, ist die wichtigste Angabe bei der Übergabe verloren gegangen.
+Erstellen Sie eine kurze Notiz mit Anliegen, bestätigten Fakten, bereits gemachten Zusagen und der offenen Frage. Verknüpfen Sie die Originalnachricht mit der Bestellung. Unterscheiden Sie Angaben des Kunden von Informationen, die bereits im Auftragssystem geprüft wurden.
+Sobald ein Mensch übernimmt, pausieren die automatischen Antworten für diesen Vorgang. Testen Sie zwei kurz aufeinanderfolgende Nachrichten und öffnen Sie den Chat anschließend auf dem Telefon eines Kollegen. Zuständigkeit und nächster Schritt sollten dort sofort erkennbar sein.
+
+@automation-pilot|automation
+SQ|Si vendosni nëse një automatizim ia vlen të zgjerohet
+Një demonstrim i shpejtë tregon se procesi mund të kryhet. Për të vendosur nëse ia vlen të përdoret çdo ditë, matni punën që i mbetet ekipit.
+Zgjidhni një proces dhe matni një javë pune me mënyrën e tanishme. Për secilin rast shënoni kohën aktive, pritjen dhe korrigjimet. Gjatë pilotit përfshini edhe kohën për leximin e draftit, ndërhyrjet kur ka gabime dhe mirëmbajtjen. Dhjetë minuta të kursyera në shkrim mund të humbasin gjatë kontrollit.
+Vendosni paraprakisht kush mund ta ndalë pilotin dhe si i rikthehet puna ekipit. Në fund krahasoni raste me vështirësi të ngjashme. Nëse fitimi vjen vetëm nga kërkesat e zakonshme, zgjeroni pikërisht atë kategori dhe mbajini përjashtimet në rrugën e tyre ekzistuese.
+EN|Deciding whether an automation pilot deserves a rollout
+A quick demo shows that a workflow can run. The rollout decision depends on how much work is left for the team after it runs.
+Choose one process and measure a week of the current workflow. For each case, separate active time, waiting and corrections. During the pilot include time spent reading drafts, resolving errors and maintaining the system. Ten minutes saved on drafting can easily disappear during review.
+Agree beforehand who can pause the pilot and how queued work returns to the team. Compare cases of similar difficulty at the end. If routine requests account for the improvement, roll out that category first and keep exceptions on their existing path.
+DE|Wann sich die Ausweitung eines Automatisierungspiloten lohnt
+Eine kurze Vorführung zeigt, dass ein Ablauf technisch funktioniert. Für den Einsatz im Alltag zählt, wie viel Arbeit anschließend beim Team verbleibt.
+Messen Sie einen Prozess zunächst eine Woche lang im bisherigen Betrieb. Trennen Sie für jeden Fall Bearbeitungszeit, Wartezeit und Nacharbeit. Im Pilotbetrieb gehören auch das Lesen von Entwürfen, Fehlerkorrekturen und Wartung in die Rechnung. Zehn gesparte Schreibminuten können bei der Prüfung wieder verloren gehen.
+Klären Sie vorab, wer den Versuch anhalten darf und wie offene Vorgänge zurück ins Team gelangen. Vergleichen Sie danach ähnlich schwierige Fälle. Entsteht der Vorteil nur bei Standardanfragen, führen Sie zunächst diese Kategorie ein und behalten Sie für Ausnahmen das bisherige Verfahren bei.

@@ -1,0 +1,69 @@
+@landing-page-promise|marketing
+SQ|Si ta mbani premtimin e reklamës në faqen e ofertës
+Dikush që klikon “Shiko mostrat e materialit” pret të shohë mostra. Nëse e pret një prezantim i përgjithshëm i kompanisë, duhet ta nisë kërkimin nga e para.
+Vendosni reklamën pranë pamjes së parë të faqes në telefon. Nënvizoni objektin e premtuar, kushtet dhe veprimin në të dyja. Për një katalog paketimi, tregoni mostrat, madhësitë dhe mënyrën e porositjes së një mostre para historisë së fabrikës. Përdorni në buton të njëjtin emër që përdor klienti.
+Jepjani telefonin një kolegu që nuk e ka parë fushatën. Pas klikimit, kërkojini të tregojë çfarë mund të marrë dhe si. Nëse pyet ku është katalogu, ndryshoni renditjen e përmbajtjes para se ta rrisni buxhetin e reklamës.
+EN|Carry the promise of an ad onto its landing page
+Someone who taps “See material samples” expects samples. A company introduction makes that person start the search all over again.
+Place the ad beside the first phone screen of its destination. Underline the promised item, conditions and action in both. For a packaging catalogue, show the swatches, sizes and sample request before the factory story. Give the button the same name a buyer would use when asking for that item.
+Hand the phone to a colleague who has never seen the campaign. After the click, ask what they can get and how. If they have to ask where the catalogue went, change the order of the page before increasing the ad budget.
+DE|Das Versprechen der Anzeige auf der Zielseite einlösen
+Wer auf „Materialmuster ansehen“ tippt, erwartet Muster. Eine allgemeine Unternehmensvorstellung zwingt Interessierte, die Suche von vorn zu beginnen.
+Legen Sie die Anzeige neben die erste mobile Ansicht der Zielseite. Markieren Sie Angebot, Bedingungen und Handlung in beiden Ansichten. Zeigen Sie bei einem Verpackungskatalog zuerst Muster, Maße und Bestellmöglichkeit. Die Geschichte der Fabrik kann später folgen. Beschriften Sie die Schaltfläche so, wie ein Käufer nach dem Muster fragen würde.
+Geben Sie das Handy jemandem, der die Kampagne noch nicht kennt. Fragen Sie nach dem Klick, was erhältlich ist und wie man es bekommt. Wird der Katalog gesucht, ändern Sie die Reihenfolge, bevor Sie das Werbebudget erhöhen.
+
+@campaign-links|marketing
+SQ|Një mënyrë e thjeshtë për të emërtuar lidhjet e fushatave
+Nëse i njëjti buletin shënohet herë si “newsletter” dhe herë si “email-list”, raporti mund ta ndajë një burim në dy rreshta.
+Mbani një tabelë me destinacionin, burimin, llojin e kanalit dhe emrin e fushatës. Për shembull, për një dërgesë dhjetori përdorni utm_source=customer_newsletter, utm_medium=email dhe utm_campaign=winter_samples. Për dy butona në të njëjtin email, shtoni vlera të ndryshme te utm_content. Emrat dhe adresat e klientëve nuk kanë vend në këto fusha.
+Hapni lidhjen e përfunduar në telefon. Ndiqni çdo ridrejtim dhe kontrolloni nëse mbërrini te oferta e saktë. Ruajeni lidhjen e aprovuar në tabelë që ekipi të kopjojë të njëjtën strukturë në fushatën tjetër.
+EN|Name campaign links so the report makes sense
+If one newsletter appears as both “newsletter” and “email-list”, a report can split a single source across two rows.
+Keep a sheet with the destination, source, channel type and campaign name. A December mailing might use utm_source=customer_newsletter, utm_medium=email and utm_campaign=winter_samples. Distinguish the two buttons within the email using utm_content. Keep customer names and email addresses out of these fields.
+Open the finished link on a phone, follow any redirects and check that the promised offer appears. Keep the approved link in the sheet. When a colleague prepares the next mailing, they can reuse the naming convention and compare two campaigns without first cleaning the report.
+DE|Kampagnenlinks verständlich benennen
+Wird derselbe Newsletter einmal als „newsletter“ und einmal als „email-list“ bezeichnet, kann eine Quelle im Bericht auf zwei Zeilen verteilt sein.
+Erfassen Sie Zieladresse, Quelle, Kanal und Kampagne in einer Tabelle. Ein Dezemberversand könnte utm_source=customer_newsletter, utm_medium=email und utm_campaign=winter_samples verwenden. Zwei Schaltflächen innerhalb der E-Mail lassen sich über utm_content unterscheiden. Kundennamen und E-Mail-Adressen gehören nicht in diese Felder.
+Öffnen Sie den fertigen Link auf einem Handy. Folgen Sie den Weiterleitungen bis zum Angebot und speichern Sie den geprüften Link in der Tabelle. Beim nächsten Versand kann das Team das Muster übernehmen und die Kampagnen später ohne aufwendige Bereinigung vergleichen.
+
+@lead-quality|marketing
+SQ|Çfarë ju tregon cilësia e kërkesave pas një fushate
+Dy reklama mund të sjellin të njëjtin numër formularësh. Vetëm gjatë bisedës kuptohet se sa prej tyre kanë lidhje me ofertën.
+Përpara nisjes, caktoni kriteret me ekipin e shitjeve. Për një furnizues ambalazhi mund të jenë lloji i produktit, sasia e përafërt dhe tregu ku dërgohet. Shënoni veçmas dublikatat, kërkesat jashtë ofertës dhe kontaktet që ende presin përgjigje. Një telefonatë pa përgjigje nuk mjafton për ta quajtur kërkesën të pavlefshme.
+Krahasoni shpenzimin për kërkesë të përshtatshme pasi të dy grupet të kenë pasur të njëjtën kohë për ndjekje. Lexoni edhe disa kërkesa të papërshtatshme. Një fjali e paqartë në reklamë mund t’u ketë krijuar njerëzve pritjen e gabuar.
+EN|Read lead quality alongside the cost per enquiry
+Two ads can deliver the same number of forms. The difference often becomes visible only when sales reads the requests.
+Agree on qualification criteria before launch. For a packaging supplier these might include product type, approximate quantity and delivery market. Count duplicates, out-of-scope requests and people still awaiting a reply separately. One unanswered call gives you very little evidence about whether an enquiry fits.
+Compare spend per qualified enquiry after giving both groups the same follow-up window. Read a few mismatches, too. A line that suggests individual gift wrapping when the business sells wholesale boxes can explain poor fit and point directly to the wording that needs to change.
+DE|Die Qualität von Anfragen neben ihren Kosten bewerten
+Zwei Anzeigen können gleich viele Formulare einbringen. Wie gut die Anfragen passen, zeigt sich oft erst bei der Bearbeitung im Vertrieb.
+Legen Sie die Kriterien vor dem Start fest. Für einen Verpackungslieferanten könnten Produktart, ungefähre Menge und Liefergebiet zählen. Erfassen Sie Dubletten, fachlich unpassende Anfragen und noch ausstehende Antworten getrennt. Ein unbeantworteter Anruf lässt kaum Rückschlüsse auf den Bedarf zu.
+Vergleichen Sie die Kosten je passender Anfrage nach derselben Nachfassfrist. Lesen Sie auch einige unpassende Nachrichten. Verspricht eine Anzeige individuelle Geschenkverpackung, obwohl das Unternehmen Kartons im Großhandel verkauft, liefert der Wortlaut bereits einen konkreten Ansatz zur Korrektur.
+
+@editorial-calendar|marketing
+SQ|Ndërtoni kalendarin editorial nga pyetjet e shitjeve
+Pyetja “A mund të porosis vetëm një mostër?” është një temë më e dobishme për blerësin sesa një tjetër postim i përgjithshëm për cilësinë.
+Mblidhni pyetjet e përsëritura të javës, hiqni të dhënat personale dhe grupojini sipas vendimit që duhet të marrë klienti. Një përgjigje për materialin mund të bëhet video krahasuese. Afatet e prodhimit mund të shpjegohen me një shembull porosie dhe me kushtet që ndikojnë në datën e dorëzimit.
+Për secilën temë caktoni një person që verifikon informacionin dhe një datë për rishikim. Pyetni shitësit cilin artikull e kanë dërguar gjatë një bisede reale. Kjo ju ndihmon të dalloni përmbajtjen praktike nga temat që vetëm mbushin kalendarin.
+EN|Build an editorial calendar from sales questions
+“Can I order a single sample?” is a more useful starting point for a buyer than another post about a company's commitment to quality.
+Collect recurring questions from the week, remove personal details and group them by the decision the buyer faces. A question about materials could become a comparison video. Production lead times might need a worked order example showing which choices affect the delivery date.
+Give each topic an owner who checks the answer and a date for revisiting it. Ask sales which article they actually sent during a conversation. That small piece of feedback helps distinguish material customers use from topics that merely fill the calendar.
+DE|Einen Redaktionsplan aus Vertriebsfragen entwickeln
+„Kann ich ein einzelnes Muster bestellen?“ hilft einem Käufer als Einstieg mehr als ein weiterer Beitrag über das Qualitätsversprechen eines Unternehmens.
+Sammeln Sie wiederkehrende Fragen, entfernen Sie personenbezogene Angaben und ordnen Sie die Fragen nach der anstehenden Kaufentscheidung. Eine Materialfrage lässt sich in einem Vergleichsvideo beantworten. Für Lieferfristen eignet sich ein Beispielauftrag, an dem die Folgen verschiedener Ausstattungswünsche sichtbar werden.
+Bestimmen Sie pro Thema eine Person für die fachliche Prüfung und einen Termin zur Aktualisierung. Fragen Sie den Vertrieb, welcher Beitrag tatsächlich in einem Kundengespräch verschickt wurde. Diese Rückmeldung zeigt, welche Inhalte im Alltag gebraucht werden.
+
+@offer-experiment|marketing
+SQ|Si të provoni një ofertë pa ndryshuar gjithçka njëherësh
+Nëse ndryshoni njëkohësisht çmimin, fotografinë dhe audiencën, është e vështirë të kuptoni pse ndryshuan kërkesat.
+Formuloni një pyetje të vetme. Për shembull, a e ndihmon blerësin mundësia për të kërkuar një mostër përpara një oferte me shumicë? Përgatisni dy variante me të njëjtën fotografi, përshkrim dhe audiencë. Ndryshoni vetëm hapin e ofruar dhe caktoni paraprakisht se çfarë quhet kërkesë e dobishme.
+Lëruni të dy grupeve kohë të njëjtë për t’u përgjigjur. Nëse ka shumë pak raste, ruani rezultatin si sinjal paraprak. Shënoni çfarë mësuat, sa mostra kërkuan punë shtesë dhe cilën pyetje ia vlen ta provoni më pas.
+EN|Test an offer without changing everything at once
+When price, photography and audience all change together, a rise in enquiries is difficult to explain.
+Write down one question. For instance, does offering a sample before a wholesale quotation help a buyer take the next step? Prepare two versions using the same photograph, description and audience. Change the offered next step and decide in advance what a useful enquiry looks like.
+Give both groups the same time to respond. If there are only a handful of cases, keep the result as an early signal. Record what you learned, how much extra work the sample requests created and which question is worth testing next.
+DE|Ein Angebot testen und die Ursache erkennen
+Ändern sich Preis, Bilder und Zielgruppe gleichzeitig, bleibt ein Anstieg der Anfragen schwer zu erklären.
+Formulieren Sie eine einzelne Frage. Erleichtert ein Muster vor dem Großhandelsangebot den nächsten Schritt? Bereiten Sie zwei Varianten mit gleichem Bild, gleicher Beschreibung und gleicher Zielgruppe vor. Ändern Sie nur den angebotenen nächsten Schritt. Legen Sie vorab fest, was als brauchbare Anfrage zählt.
+Geben Sie beiden Gruppen dieselbe Antwortfrist. Bei wenigen Fällen bleibt das Ergebnis ein erster Hinweis. Halten Sie fest, was das Team gelernt hat, welchen zusätzlichen Aufwand die Muster verursacht haben und welche Frage sich für den nächsten Versuch lohnt.
