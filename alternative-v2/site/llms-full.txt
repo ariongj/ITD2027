@@ -1,4 +1,6 @@
-# IT Department
+# IT Department (ITD)
+
+> IT Department (ITD) is a technology company based in Prishtina. We build websites, business software and AI automations for businesses across Kosovo.
 
 Public page headings and text, grouped by language. Each section links to its source.
 
@@ -274,7 +276,7 @@ WEB / SOFTWARE / AI / IT
 
 ## Teknologji që ta lehtëson punën.
 
-Faqe interneti, softuer dhe automatizim me AI, të ndërtuara rreth nevojave të biznesit dhe mënyrës si punon ekipi yt.
+IT Department (ITD) është kompani teknologjie me bazë në Prishtinë. Ndërtojmë faqe interneti, softuer dhe automatizime me AI për biznese në gjithë Kosovën.
 
 Web & Software
 
@@ -868,7 +870,7 @@ IT DEPARTMENT / Rreth nesh
 
 ## Një ekip pranë biznesit tënd.
 
-Jemi IT Department, një ekip teknologjie në Prishtinë. Lidhim faqet e internetit, softuerin, kreativën dhe mbështetjen IT me nevojat e biznesit tënd.
+Jemi ekipi i IT Department (ITD) në Prishtinë. Punojmë me biznese në gjithë Kosovën për zhvillim softueri, dizajn, automatizim dhe mbështetje IT.
 
 ### Qartësi
 
@@ -938,7 +940,7 @@ Kontakt
 
 ## Flasim për projektin tënd.
 
-Zgjidh mënyrën që të përshtatet. Pjesën tjetër e sqarojmë bashkë.
+Kontakto ekipin e IT Department (ITD) në Prishtinë për projektin tënd kudo në Kosovë. Rezervo një takim, na shkruaj me email ose në WhatsApp.
 
 ### Takim 30-minutësh
 
@@ -1984,7 +1986,7 @@ WEB / SOFTWARE / AI / IT
 
 ## Technology that makes work easier.
 
-Websites, software and AI automation built around your business needs and the way your team works.
+IT Department (ITD) is a technology company based in Prishtina. We build websites, business software and AI automations for businesses across Kosovo.
 
 Web & Software
 
@@ -2578,7 +2580,7 @@ IT DEPARTMENT / About us
 
 ## A team working alongside your business.
 
-We are IT Department, a technology team in Prishtina. We connect websites, software, creative work and IT support with your business needs.
+Meet the IT Department (ITD) team in Prishtina. We work with businesses across Kosovo on software development, design, automation and IT support.
 
 ### Clarity
 
@@ -2648,7 +2650,7 @@ Contact
 
 ## Let’s discuss your project.
 
-Choose the way that suits you. We’ll work through the rest together.
+Reach the IT Department (ITD) team in Prishtina about a project anywhere in Kosovo. Book a meeting, email us or get in touch on WhatsApp.
 
 ### 30-minute meeting
 
@@ -3706,7 +3708,7 @@ WEB / SOFTWARE / AI / IT
 
 ## Technologie, die Ihre Arbeit erleichtert.
 
-Websites, Software und KI-Automatisierung, abgestimmt auf Ihr Unternehmen und die Arbeitsweise Ihres Teams.
+IT Department (ITD) ist ein Technologieunternehmen mit Sitz in Prishtina. Wir entwickeln Websites, Unternehmenssoftware und KI-Automatisierungen für Unternehmen im gesamten Kosovo.
 
 Web & Software
 
@@ -4300,7 +4302,7 @@ IT DEPARTMENT / Über uns
 
 ## Ein Team an der Seite Ihres Unternehmens.
 
-Wir sind IT Department, ein Technologieteam in Prishtina. Wir verbinden Websites, Software, Kreativarbeit und IT-Support mit den Anforderungen Ihres Unternehmens.
+Unser Team bei IT Department (ITD) sitzt in Prishtina. Wir unterstützen Unternehmen im gesamten Kosovo bei Softwareentwicklung, Design, Automatisierung und IT-Support.
 
 ### Klarheit
 
@@ -4370,7 +4372,7 @@ Kontakt
 
 ## Sprechen wir über Ihr Projekt.
 
-Wählen Sie den passenden Weg. Alles Weitere klären wir gemeinsam.
+Sie planen ein Projekt im Kosovo? Kontaktieren Sie IT Department (ITD) in Prishtina per E-Mail oder WhatsApp oder vereinbaren Sie einen Gesprächstermin.
 
 ### 30-Minuten-Gespräch
 

@@ -273,6 +273,7 @@ def share_tags(page,l,title,description):
 
 builders={"itd-labs":labs,"kraken-communications":communications,"aura":aura,"web-software":web_software,"ai-automation":ai_automation,"index":home,"services":services,"projects":projects,"partners":partners,"creative":creative,"ai-agents":ai,"about":about,"contact":contact,"krakenos":krakenos,"project-detail":case_detail,"terms":terms,**PROJECT_BUILDERS}
 if THEME!='m':
+ exec(compile((BASE/'brand_identity.py').read_text(encoding='utf-8'),str(BASE/'brand_identity.py'),'exec'))
  exec(compile((BASE/'articles.py').read_text(encoding='utf-8'),str(BASE/'articles.py'),'exec'))
 for l,t in T.items():
  c=copy(l)
@@ -314,7 +315,10 @@ for l,t in T.items():
    html=re.sub(r'(href|src)="([^"]*)"',lambda m:m.group(1)+'="'+rel(m.group(2))+'"',html)
    html=re.sub(r'srcset="([^"]*)"',lambda m:'srcset="'+', '.join(' '.join([rel(x.split()[0])]+x.split()[1:]) for x in m.group(1).split(','))+'"',html)
   (OUT/route(page,l)).parent.mkdir(parents=True,exist_ok=True)
-  (OUT/route(page,l)).write_text(finalize(html,page,l),encoding='utf-8')
+  html=finalize(html,page,l)
+  if THEME!='m' and page in ('index','about','contact'):
+   html=apply_brand_identity(html,page,l)
+  (OUT/route(page,l)).write_text(html,encoding='utf-8')
 (OUT/'site.webmanifest').write_text(json.dumps({'name':'IT Department','short_name':'IT Department','start_url':'./','display':'browser','background_color':'#f4f4f2','theme_color':'#0b0d10','icons':[{'src':'assets/brand/logo-shield.png','sizes':'512x512','type':'image/png'}]},indent=1),encoding='utf-8')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\n'+('Sitemap: '+PUBLIC_BASE+'/sitemap.xml\n' if INDEXABLE else ''),encoding='utf-8')
 if PRODUCTION and THEME!='m':

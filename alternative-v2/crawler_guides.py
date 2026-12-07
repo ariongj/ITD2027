@@ -36,7 +36,10 @@ class PublicCopy(HTMLParser):
 def write_crawler_guides():
     directory = OUT / 'llms.txt'
     guide = directory.read_text(encoding='utf-8').rstrip()
-    full = ['# IT Department', 'Public page headings and text, grouped by language. Each section links to its source.']
+    _, sections = guide.split('\n## ', 1)
+    identity = '# IT Department (ITD)\n\n> ' + BRAND_COPY['en']['index'][1]
+    guide = identity + '\n\n## ' + sections
+    full = [identity, 'Public page headings and text, grouped by language. Each section links to its source.']
     for lang, name in [('sq', 'Shqip'), ('en', 'English'), ('de', 'Deutsch')]:
         guide += f'\n\n## {tr(lang,*ARTICLE_LABEL)} ({lang})\n\n'
         guide += '\n'.join(f'- [{translation[lang][0]}]({PUBLIC_BASE}/{public_path(page,lang)})'
